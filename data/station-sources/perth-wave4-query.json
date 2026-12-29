@@ -1,0 +1,16 @@
+{
+  "url": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+  "where": "(Full_AddNum='141' AND UPPER(Full_Add) LIKE '%ARTHUR%') OR (Full_AddNum='620' AND UPPER(Full_Add) LIKE '%WALLACE%') OR (Full_AddNum='215' AND UPPER(Full_Add) LIKE '%NELSON%') OR (Full_AddNum='21' AND UPPER(Full_Add) LIKE '%YOST%') OR (Full_AddNum='66' AND UPPER(Full_Add) LIKE '%130%') OR (Full_AddNum='2174' AND UPPER(Full_Add) LIKE '%34%') OR (Full_AddNum='160' AND UPPER(Full_Add) LIKE '%WELLINGTON%') OR (Full_AddNum='388' AND UPPER(Full_Add) LIKE '%ERIE%') OR (Full_AddNum='44' AND UPPER(Full_Add) LIKE '%MCCARTHY%') OR (Full_AddNum='172' AND UPPER(Full_Add) LIKE '%JAMES%')",
+  "outFields": [
+    "OBJECTID",
+    "Full_AddNum",
+    "Full_Add",
+    "Unit",
+    "Longitude",
+    "Latitude",
+    "Addtl_Loc",
+    "Inc_Muni"
+  ],
+  "expectedFeatures": 7,
+  "fetchedOn": "2026-12-29"
+}

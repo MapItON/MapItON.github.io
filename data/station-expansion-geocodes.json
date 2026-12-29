@@ -2823,5 +2823,101 @@
     },
     "reviewedOn": "2026-12-23",
     "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "stratford-1": {
+    "address": "388 Erie Street",
+    "accepted": true,
+    "query": "388 Erie Street, Stratford, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Stratford Fire Department, 388, Erie Street",
+      "province": "Ontario",
+      "category": "Building",
+      "lat": 43.3626853,
+      "lng": -80.9905732,
+      "bbox": [
+        -80.9907491,
+        43.3625635,
+        -80.9903679,
+        43.3628414
+      ],
+      "tag": [
+        "building"
+      ]
+    },
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction, municipality and returned address/venue against the official municipal station list. Label as an address-based pin; directions use the municipal address."
+  },
+  "stratford-2": {
+    "address": "44 McCarthy Road",
+    "accepted": true,
+    "query": "44 McCarthy Road, Stratford, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Fire Station Number Two, 44, McCarthy Road West",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.3851989,
+      "lng": -80.9731635,
+      "bbox": [
+        -80.9733548,
+        43.3850575,
+        -80.9729712,
+        43.3853401
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction, municipality and returned address/venue against the official municipal station list. Label as an address-based pin; directions use the municipal address."
+  },
+  "st-marys-main": {
+    "address": "172 James Street South",
+    "accepted": true,
+    "query": "172 James Street South, St. Marys, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "172, James Street South, St. Marys",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.2538773,
+      "lng": -81.1359468,
+      "bbox": [
+        -81.1359968,
+        43.2538273,
+        -81.1358968,
+        43.2539273
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction, municipality and returned address/venue against the official municipal station list. Label as an address-based pin; directions use the municipal address."
+  },
+  "north-middlesex-ailsa-craig": {
+    "address": "159 William Street",
+    "accepted": true,
+    "query": "159 William Street, North Middlesex, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "North Middlesex Fire Department - Ailsa Craig Station, 159, William Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.1450823,
+      "lng": -81.5360764,
+      "bbox": [
+        -81.5361907,
+        43.1449662,
+        -81.5359622,
+        43.1451985
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction, municipality and returned address/venue against the official municipal station list. Label as an address-based pin; directions use the municipal address."
   }
 }

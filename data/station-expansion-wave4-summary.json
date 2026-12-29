@@ -1,0 +1,174 @@
+[
+  {
+    "city": "North Perth",
+    "area": "Perth",
+    "source": "https://www.northperth.ca/home-property-roads/emergency-services-and-safety/fire-department/",
+    "stations": 3,
+    "reviewNote": "The current municipal station list gives Monkton as 215 Nelson Street; the historical facility report's 209 Nelson Street is not used."
+  },
+  {
+    "city": "Perth East",
+    "area": "Perth",
+    "source": "https://www.pertheast.ca/municipal-services/fire-department/",
+    "stations": 3
+  },
+  {
+    "city": "West Perth",
+    "area": "Perth",
+    "source": "https://www.westperth.com/resident-services/fire-department/",
+    "stations": 1,
+    "reviewNote": "The department web page gives 160 Wellington Street, but the municipal 2025 Spring Newsletter explicitly distinguishes the municipal office at 160 from the firehall at 170. Current county NG911 records identify 170 as West Perth Fire Department and 160 as West Perth Municipal Office. Publish the physical hall at 170, consistent with the municipal facility report."
+  },
+  {
+    "city": "Stratford",
+    "area": "Perth",
+    "source": "https://www.stratford.ca/live-here/emergency-services/fire/",
+    "stations": 2
+  },
+  {
+    "city": "St. Marys",
+    "area": "Perth",
+    "source": "https://www.townofstmarys.com/home-property-roads/fire-department/",
+    "stations": 1
+  },
+  {
+    "city": "Adelaide-Metcalfe",
+    "area": "Middlesex",
+    "source": "https://www.adelaidemetcalfe.on.ca/services/fire-emergency-services",
+    "stations": 1
+  },
+  {
+    "city": "Lucan Biddulph",
+    "area": "Middlesex",
+    "source": "https://www.lucanbiddulph.on.ca/municipal-services/fire-services",
+    "stations": 2
+  },
+  {
+    "city": "Middlesex Centre",
+    "area": "Middlesex",
+    "source": "https://www.middlesexcentre.ca/services/residents/fire-emergency-services",
+    "stations": 5
+  },
+  {
+    "city": "North Middlesex",
+    "area": "Middlesex",
+    "source": "https://www.northmiddlesex.on.ca/services/fire-emergency-services",
+    "stations": 2
+  },
+  {
+    "city": "Southwest Middlesex",
+    "area": "Middlesex",
+    "source": "https://www.southwestmiddlesex.ca/services/fire-services-and-emergency-management",
+    "stations": 2
+  },
+  {
+    "city": "Thames Centre",
+    "area": "Middlesex",
+    "source": "https://www.thamescentre.on.ca/home-property-and-utilities/fire-services/",
+    "stations": 2
+  },
+  {
+    "city": "Newbury",
+    "area": "Middlesex",
+    "source": "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations",
+    "stations": 1
+  },
+  {
+    "city": "Bluewater",
+    "area": "Huron",
+    "source": "https://www.municipalityofbluewater.ca/living-in-bluewater/fire-and-emergency-services/",
+    "stations": 4,
+    "reviewNote": "Use the department page's Bayfield 4 Municipal Street and Brucefield 25 Mill Road West addresses rather than the incomplete or differing road names in the historical facility report."
+  },
+  {
+    "city": "South Huron",
+    "area": "Huron",
+    "source": "https://www.southhuron.ca/services/fire-emergency-services/",
+    "stations": 2,
+    "reviewNote": "The current department page explicitly lists two response stations, Exeter and Dashwood. The historical Huron Park fire-station property is not part of that current roster and is excluded. Addresses are cross-referenced to the municipal facility report and current county civic records."
+  },
+  {
+    "city": "Huron East",
+    "area": "Huron",
+    "source": "https://www.huroneast.com/emergency-services/fire-services/",
+    "stations": 3
+  },
+  {
+    "city": "North Huron",
+    "area": "Huron",
+    "source": "https://www.northhuron.ca/living-here/fire-department/",
+    "stations": 2,
+    "reviewNote": "The current department lists Wingham and Blyth. It also serves neighbouring municipalities, but the two physical halls are not duplicated for those service areas. Addresses are cross-referenced to the municipal facility report and current county civic records."
+  },
+  {
+    "city": "Howick",
+    "area": "Huron",
+    "source": "https://www.howick.ca/living-here/fire-department",
+    "stations": 1
+  },
+  {
+    "city": "Goderich",
+    "area": "Huron",
+    "source": "https://www.goderich.ca/living-here/fire-and-emergency-management/fire-services/",
+    "stations": 1
+  },
+  {
+    "city": "Central Huron",
+    "area": "Huron",
+    "source": "https://www.centralhuron.ca/fire-and-emergency-services",
+    "stations": 1,
+    "reviewNote": "The operating Clinton hall is cross-referenced to the municipal facility report, county civic record and department location listing. Neighbouring Goderich and North Huron halls also serve parts of Central Huron but are not duplicated as physical Central Huron stations."
+  },
+  {
+    "city": "Arran-Elderslie",
+    "area": "Bruce",
+    "source": "https://www.arran-elderslie.ca/living-here/fire-and-emergency-services/fire-department/",
+    "stations": 3,
+    "reviewNote": "The current municipal roster gives three halls. The 7 December 2026 municipal construction update says work on the replacement Paisley hall is beginning; it is not yet an operating replacement. Retain the current Station 80 at 382 Goldie Street."
+  },
+  {
+    "city": "Brockton",
+    "area": "Bruce",
+    "source": "https://www.brockton.ca/living-here/fire-and-emergency-services/",
+    "stations": 2,
+    "reviewNote": "The county civic record places the joint Elmwood hall in Brockton. Publish it once here, not again under West Grey. County data spells the road DIRSTIEN; retain the municipal spelling Dirstein Street South and select the south-side 25 address, not 25 Dirstien Street North."
+  },
+  {
+    "city": "Huron-Kinloss",
+    "area": "Bruce",
+    "source": "https://www.huronkinloss.com/live-here/fire-and-emergency-services/fire-services/",
+    "stations": 2,
+    "reviewNote": "The municipal page gives both current hall addresses. Lucknow also serves part of Ashfield-Colborne-Wawanosh; list the physical hall once, not once per service municipality."
+  },
+  {
+    "city": "Kincardine",
+    "area": "Bruce",
+    "source": "https://www.kincardine.ca/our-services/fire-and-emergency/",
+    "stations": 2
+  },
+  {
+    "city": "Northern Bruce Peninsula",
+    "area": "Bruce",
+    "source": "https://www.northbrucepeninsula.ca/community/fire-emergency-services/",
+    "stations": 2,
+    "reviewNote": "The current department page identifies Station 10 Tobermory and Station 20 Lion’s Head. Their addresses are cross-referenced to the municipal 2024 facility report and county civic records."
+  },
+  {
+    "city": "Saugeen Shores",
+    "area": "Bruce",
+    "source": "https://www.saugeenshores.ca/health-safety-and-community-support/fire-department/",
+    "stations": 2
+  },
+  {
+    "city": "South Bruce",
+    "area": "Bruce",
+    "source": "https://www.southbruce.ca/fire-and-emergency-services/",
+    "stations": 2
+  },
+  {
+    "city": "South Bruce Peninsula",
+    "area": "Bruce",
+    "source": "https://southbrucepeninsula.com/neighbourhood-services/fire-emergency-services/",
+    "stations": 2
+  }
+]

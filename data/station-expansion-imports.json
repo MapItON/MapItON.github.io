@@ -88,5 +88,84 @@
       "Province"
     ],
     "expectedFeatures": 7
+  },
+  {
+    "key": "perth-county-civic-stations",
+    "file": "perth-wave4-civic.geojson",
+    "url": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+    "where": "(Full_AddNum='141' AND UPPER(Full_Add) LIKE '%ARTHUR%') OR (Full_AddNum='620' AND UPPER(Full_Add) LIKE '%WALLACE%') OR (Full_AddNum='215' AND UPPER(Full_Add) LIKE '%NELSON%') OR (Full_AddNum='21' AND UPPER(Full_Add) LIKE '%YOST%') OR (Full_AddNum='66' AND UPPER(Full_Add) LIKE '%130%') OR (Full_AddNum='2174' AND UPPER(Full_Add) LIKE '%34%') OR (Full_AddNum='160' AND UPPER(Full_Add) LIKE '%WELLINGTON%') OR (Full_AddNum='388' AND UPPER(Full_Add) LIKE '%ERIE%') OR (Full_AddNum='44' AND UPPER(Full_Add) LIKE '%MCCARTHY%') OR (Full_AddNum='172' AND UPPER(Full_Add) LIKE '%JAMES%')",
+    "outFields": [
+      "OBJECTID",
+      "Full_AddNum",
+      "Full_Add",
+      "Unit",
+      "Longitude",
+      "Latitude",
+      "Addtl_Loc",
+      "Inc_Muni"
+    ],
+    "expectedFeatures": 7
+  },
+  {
+    "key": "middlesex-county-civic-stations",
+    "file": "middlesex-wave4-civic.geojson",
+    "url": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+    "where": "(MUNNUMBER='27817' AND UPPER(FULLADDRES) LIKE '%KERWOOD%') OR (MUNNUMBER='216' AND UPPER(FULLADDRES) LIKE '%MAIN%') OR (MUNNUMBER='511' AND UPPER(FULLADDRES) LIKE '%STATION%') OR (MUNNUMBER='14352' AND UPPER(FULLADDRES) LIKE '%MEDWAY%') OR (MUNNUMBER='15321' AND UPPER(FULLADDRES) LIKE '%PLOVER%') OR (MUNNUMBER='10227' AND UPPER(FULLADDRES) LIKE '%ILDERTON%') OR (MUNNUMBER='11563' AND UPPER(FULLADDRES) LIKE '%LONGWOODS%') OR (MUNNUMBER='22531' AND UPPER(FULLADDRES) LIKE '%HYDE PARK%') OR (MUNNUMBER='159' AND UPPER(FULLADDRES) LIKE '%WILLIAM%') OR (MUNNUMBER='194' AND UPPER(FULLADDRES) LIKE '%MAIN%') OR (MUNNUMBER='71' AND UPPER(FULLADDRES) LIKE '%MAIN%') OR (MUNNUMBER='1784' AND UPPER(FULLADDRES) LIKE '%LONGWOODS%') OR (MUNNUMBER='220' AND UPPER(FULLADDRES) LIKE '%CENTRE%') OR (MUNNUMBER='688' AND UPPER(FULLADDRES) LIKE '%BOWAN%') OR (MUNNUMBER='21912' AND UPPER(FULLADDRES) LIKE '%MELBOURNE%') OR (MUNNUMBER='2156' AND UPPER(FULLADDRES) LIKE '%DORCHESTER%') OR (MUNNUMBER='17198' AND UPPER(FULLADDRES) LIKE '%THORNDALE%') OR (MUNNUMBER='22902' AND UPPER(FULLADDRES) LIKE '%HAGERTY%')",
+    "outFields": [
+      "OBJECTID_12",
+      "MUNNUMBER",
+      "STREET_NAM",
+      "STREET_TYP",
+      "FULLADDRES"
+    ],
+    "expectedFeatures": 20
+  },
+  {
+    "key": "huron-county-civic-stations",
+    "file": "huron-wave4-civic.geojson",
+    "url": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+    "where": "(StreetNumber='4' AND UPPER(FullAddress) LIKE '%MUNICIPAL%') OR (StreetNumber='25' AND UPPER(FullAddress) LIKE '%MILL%') OR (StreetNumber='103' AND UPPER(FullAddress) LIKE '%QUEEN%') OR (StreetNumber='19' AND UPPER(FullAddress) LIKE '%MILL%') OR (StreetNumber='55' AND UPPER(FullAddress) LIKE '%WILLIAM%') OR (StreetNumber='145' AND UPPER(FullAddress) LIKE '%ROLAND%') OR (StreetNumber='51' AND UPPER(FullAddress) LIKE '%CN%') OR (StreetNumber='44358' AND UPPER(FullAddress) LIKE '%BRANDON%') OR (StreetNumber='31' AND UPPER(FullAddress) LIKE '%BIRCH%') OR (StreetNumber='369' AND UPPER(FullAddress) LIKE '%JOSEPHINE%') OR (StreetNumber='685' AND UPPER(FullAddress) LIKE '%QUEEN%') OR (StreetNumber='2005' AND UPPER(FullAddress) LIKE '%NELSON%') OR (StreetNumber='248' AND UPPER(FullAddress) LIKE '%SUNCOAST%') OR (StreetNumber='401' AND UPPER(FullAddress) LIKE '%BEECH%')",
+    "outFields": [
+      "OBJECTID",
+      "FullAddress",
+      "StreetNumber",
+      "StreetName",
+      "Mun",
+      "FullAddress_Mun",
+      "Status"
+    ],
+    "expectedFeatures": 19
+  },
+  {
+    "key": "bruce-county-civic-stations",
+    "file": "bruce-wave4-civic.geojson",
+    "url": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+    "where": "(AddrNum='211' AND UPPER(CivicAddress) LIKE '%AVE%') OR (AddrNum='382' AND UPPER(CivicAddress) LIKE '%GOLDIE%') OR (AddrNum='72' AND UPPER(CivicAddress) LIKE '%YONGE%') OR (AddrNum='510' AND UPPER(CivicAddress) LIKE '%NAPIER%') OR (AddrNum='25' AND UPPER(CivicAddress) LIKE '%DIRST%') OR (AddrNum='725' AND UPPER(CivicAddress) LIKE '%CAMPBELL%') OR (AddrNum='74' AND UPPER(CivicAddress) LIKE '%HURON%') OR (AddrNum='15' AND UPPER(CivicAddress) LIKE '%MCLAREN%') OR (AddrNum='127' AND UPPER(CivicAddress) LIKE '%MAHOOD%') OR (AddrNum='7' AND UPPER(CivicAddress) LIKE '%NICHOLAS%') OR (AddrNum='90' AND UPPER(CivicAddress) LIKE '%MAIN%') OR (AddrNum='50' AND UPPER(CivicAddress) LIKE '%VICTORIA%') OR (AddrNum='612' AND UPPER(CivicAddress) LIKE '%EMMA%') OR (AddrNum='22' AND UPPER(CivicAddress) LIKE '%CLINTON%') OR (AddrNum='9' AND UPPER(CivicAddress) LIKE '%ABSALOM%') OR (AddrNum='382' AND UPPER(CivicAddress) LIKE '%GEORGE%') OR (AddrNum='21' AND UPPER(CivicAddress) LIKE '%SAUBLE%')",
+    "outFields": [
+      "OBJECTID",
+      "CivicAddress",
+      "Municipality",
+      "AddrNum",
+      "RoadName",
+      "Unit"
+    ],
+    "expectedFeatures": 25
+  },
+  {
+    "key": "west-perth-civic-hall",
+    "file": "west-perth-wave4-address-review.geojson",
+    "url": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+    "where": "OBJECTID=548799",
+    "outFields": [
+      "OBJECTID",
+      "Full_AddNum",
+      "Full_Add",
+      "Unit",
+      "Longitude",
+      "Latitude",
+      "Addtl_Loc",
+      "Inc_Muni"
+    ],
+    "expectedFeatures": 1
   }
 ]

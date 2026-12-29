@@ -1,0 +1,62 @@
+[
+  {
+    "city": "Strathroy-Caradoc",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.strathroy-caradoc.ca/living-in-strathroy-caradoc/emergency-services/strathroy-caradoc-fire-department/",
+    "operator": "Strathroy-Caradoc Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "reviewNote": "Do not publish until Station 1 is reconciled: the current municipal page and county directory give 220 East Centre Street, while the municipal facility report and 2023 insurance recognition record give 23 Zimmerman Street. NRCan returns 220 Front Street East for both Centre Street query variants; that different street is rejected. Mount Brydges also differs between 688 on the current page and 686 in the historical facility report. Keep all three draft stations pending rather than claim a complete reviewed municipality.",
+    "stations": [
+      {
+        "number": "1",
+        "name": "Strathroy Fire Station",
+        "locality": "Strathroy",
+        "address": "220 East Centre Street",
+        "addressKeyword": "CENTRE",
+        "geocodeQuery": "220 Centre Street East, Strathroy, Ontario"
+      },
+      {
+        "number": "2",
+        "name": "Mount Brydges Fire Station",
+        "locality": "Mount Brydges",
+        "address": "688 Bowan Street",
+        "addressKeyword": "BOWAN",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 22861,
+          "expectedProperties": {
+            "MUNNUMBER": "688",
+            "STREET_NAM": "BOWAN",
+            "STREET_TYP": "ST",
+            "FULLADDRES": "688 BOWAN ST  "
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "3",
+        "name": "Melbourne Fire Station",
+        "locality": "Melbourne",
+        "address": "21912 Melbourne Road",
+        "addressKeyword": "MELBOURNE",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 21589,
+          "expectedProperties": {
+            "MUNNUMBER": "21912",
+            "STREET_NAM": "MELBOURNE",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "21912 MELBOURNE RD  "
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  }
+]

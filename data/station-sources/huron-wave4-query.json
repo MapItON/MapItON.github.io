@@ -1,0 +1,15 @@
+{
+  "url": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+  "where": "(StreetNumber='4' AND UPPER(FullAddress) LIKE '%MUNICIPAL%') OR (StreetNumber='25' AND UPPER(FullAddress) LIKE '%MILL%') OR (StreetNumber='103' AND UPPER(FullAddress) LIKE '%QUEEN%') OR (StreetNumber='19' AND UPPER(FullAddress) LIKE '%MILL%') OR (StreetNumber='55' AND UPPER(FullAddress) LIKE '%WILLIAM%') OR (StreetNumber='145' AND UPPER(FullAddress) LIKE '%ROLAND%') OR (StreetNumber='51' AND UPPER(FullAddress) LIKE '%CN%') OR (StreetNumber='44358' AND UPPER(FullAddress) LIKE '%BRANDON%') OR (StreetNumber='31' AND UPPER(FullAddress) LIKE '%BIRCH%') OR (StreetNumber='369' AND UPPER(FullAddress) LIKE '%JOSEPHINE%') OR (StreetNumber='685' AND UPPER(FullAddress) LIKE '%QUEEN%') OR (StreetNumber='2005' AND UPPER(FullAddress) LIKE '%NELSON%') OR (StreetNumber='248' AND UPPER(FullAddress) LIKE '%SUNCOAST%') OR (StreetNumber='401' AND UPPER(FullAddress) LIKE '%BEECH%')",
+  "outFields": [
+    "OBJECTID",
+    "FullAddress",
+    "StreetNumber",
+    "StreetName",
+    "Mun",
+    "FullAddress_Mun",
+    "Status"
+  ],
+  "expectedFeatures": 19,
+  "fetchedOn": "2026-12-29"
+}

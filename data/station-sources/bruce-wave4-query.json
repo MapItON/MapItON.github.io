@@ -1,0 +1,14 @@
+{
+  "url": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+  "where": "(AddrNum='211' AND UPPER(CivicAddress) LIKE '%AVE%') OR (AddrNum='382' AND UPPER(CivicAddress) LIKE '%GOLDIE%') OR (AddrNum='72' AND UPPER(CivicAddress) LIKE '%YONGE%') OR (AddrNum='510' AND UPPER(CivicAddress) LIKE '%NAPIER%') OR (AddrNum='25' AND UPPER(CivicAddress) LIKE '%DIRST%') OR (AddrNum='725' AND UPPER(CivicAddress) LIKE '%CAMPBELL%') OR (AddrNum='74' AND UPPER(CivicAddress) LIKE '%HURON%') OR (AddrNum='15' AND UPPER(CivicAddress) LIKE '%MCLAREN%') OR (AddrNum='127' AND UPPER(CivicAddress) LIKE '%MAHOOD%') OR (AddrNum='7' AND UPPER(CivicAddress) LIKE '%NICHOLAS%') OR (AddrNum='90' AND UPPER(CivicAddress) LIKE '%MAIN%') OR (AddrNum='50' AND UPPER(CivicAddress) LIKE '%VICTORIA%') OR (AddrNum='612' AND UPPER(CivicAddress) LIKE '%EMMA%') OR (AddrNum='22' AND UPPER(CivicAddress) LIKE '%CLINTON%') OR (AddrNum='9' AND UPPER(CivicAddress) LIKE '%ABSALOM%') OR (AddrNum='382' AND UPPER(CivicAddress) LIKE '%GEORGE%') OR (AddrNum='21' AND UPPER(CivicAddress) LIKE '%SAUBLE%')",
+  "outFields": [
+    "OBJECTID",
+    "CivicAddress",
+    "Municipality",
+    "AddrNum",
+    "RoadName",
+    "Unit"
+  ],
+  "expectedFeatures": 25,
+  "fetchedOn": "2026-12-29"
+}

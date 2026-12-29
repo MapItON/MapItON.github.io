@@ -1,0 +1,158 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 533051,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8336032719999,
+          43.3697186700001
+        ]
+      },
+      "properties": {
+        "OBJECTID": 533051,
+        "Full_AddNum": "2174",
+        "Full_Add": "2174 LINE 34",
+        "Unit": null,
+        "Longitude": -80.83359945,
+        "Latitude": 43.3697102,
+        "Addtl_Loc": null,
+        "Inc_Muni": "Perth East"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 534319,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.021816869,
+          43.666949609
+        ]
+      },
+      "properties": {
+        "OBJECTID": 534319,
+        "Full_AddNum": "141",
+        "Full_Add": "141 ARTHUR STREET WEST ATWOOD",
+        "Unit": null,
+        "Longitude": -81.02181296,
+        "Latitude": 43.6669411,
+        "Addtl_Loc": null,
+        "Inc_Muni": "North Perth"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 534590,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0840922469999,
+          43.58855213
+        ]
+      },
+      "properties": {
+        "OBJECTID": 534590,
+        "Full_AddNum": "215",
+        "Full_Add": "215 NELSON STREET",
+        "Unit": null,
+        "Longitude": -81.08408833,
+        "Latitude": 43.58854364,
+        "Addtl_Loc": null,
+        "Inc_Muni": "North Perth"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 539805,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0443249909999,
+          43.404112512
+        ]
+      },
+      "properties": {
+        "OBJECTID": 539805,
+        "Full_AddNum": "66",
+        "Full_Add": "66 ROAD 130",
+        "Unit": null,
+        "Longitude": -81.0443211,
+        "Latitude": 43.40410405,
+        "Addtl_Loc": null,
+        "Inc_Muni": "Perth East"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 546991,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.95616996,
+          43.7265263130001
+        ]
+      },
+      "properties": {
+        "OBJECTID": 546991,
+        "Full_AddNum": "620",
+        "Full_Add": "620 WALLACE AVENUE SOUTH",
+        "Unit": null,
+        "Longitude": -80.95616607,
+        "Latitude": 43.72651779,
+        "Addtl_Loc": null,
+        "Inc_Muni": "North Perth"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 547446,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9200228829999,
+          43.5637254860001
+        ]
+      },
+      "properties": {
+        "OBJECTID": 547446,
+        "Full_AddNum": "21",
+        "Full_Add": "21 YOST COURT",
+        "Unit": null,
+        "Longitude": -80.92001902,
+        "Latitude": 43.56371699,
+        "Addtl_Loc": null,
+        "Inc_Muni": "Perth East"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 548800,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.190292756,
+          43.46822595
+        ]
+      },
+      "properties": {
+        "OBJECTID": 548800,
+        "Full_AddNum": "160",
+        "Full_Add": "160 WELLINGTON STREET",
+        "Unit": null,
+        "Longitude": -81.19028882,
+        "Latitude": 43.46821748,
+        "Addtl_Loc": "West Perth Municipal Office",
+        "Inc_Muni": "West Perth"
+      }
+    }
+  ]
+}

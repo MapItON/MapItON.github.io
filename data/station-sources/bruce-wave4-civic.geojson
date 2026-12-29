@@ -1,0 +1,480 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 810,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.51947642949827,
+          43.96301731839831
+        ]
+      },
+      "properties": {
+        "OBJECTID": 810,
+        "CivicAddress": "725 CAMPBELL ST",
+        "Municipality": "Huron-Kinloss",
+        "AddrNum": "725",
+        "RoadName": "CAMPBELL ST",
+        "Unit": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5284,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.26770266724503,
+          44.62774961762939
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5284,
+        "CivicAddress": "211 THIRD AVE S",
+        "Municipality": "South Bruce Peninsula",
+        "AddrNum": "211",
+        "RoadName": "THIRD AVE S",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5445,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.26386023410416,
+          44.63137416880613
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5445,
+        "CivicAddress": "21 SAUBLE FALLS PKWY",
+        "Municipality": "South Bruce Peninsula",
+        "AddrNum": "21",
+        "RoadName": "SAUBLE FALLS PKWY",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5545,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.25566347920578,
+          44.632965957077744
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5545,
+        "CivicAddress": "21 SAUBLE WOODS CR",
+        "Municipality": "South Bruce Peninsula",
+        "AddrNum": "21",
+        "RoadName": "SAUBLE WOODS CR",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5727,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.26798002946515,
+          44.63681236042368
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5727,
+        "CivicAddress": "211 THIRD AVE N",
+        "Municipality": "South Bruce Peninsula",
+        "AddrNum": "211",
+        "RoadName": "THIRD AVE N",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8799,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.13871583778712,
+          44.74224135286351
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8799,
+        "CivicAddress": "382 GEORGE ST",
+        "Municipality": "South Bruce Peninsula",
+        "AddrNum": "382",
+        "RoadName": "GEORGE ST",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11933,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0970187588661,
+          44.30569587178204
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11933,
+        "CivicAddress": "211 1ST AVE N",
+        "Municipality": "Arran-Elderslie",
+        "AddrNum": "211",
+        "RoadName": "1ST AVE N",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12927,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.27133389886212,
+          44.30726814900877
+        ]
+      },
+      "properties": {
+        "OBJECTID": 12927,
+        "CivicAddress": "382 GOLDIE ST",
+        "Municipality": "Arran-Elderslie",
+        "AddrNum": "382",
+        "RoadName": "GOLDIE ST",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13859,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.14676806242616,
+          44.48066807193563
+        ]
+      },
+      "properties": {
+        "OBJECTID": 13859,
+        "CivicAddress": "72 YONGE ST N",
+        "Municipality": "Arran-Elderslie",
+        "AddrNum": "72",
+        "RoadName": "YONGE ST N",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15893,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.05651364700886,
+          44.2385027831703
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15893,
+        "CivicAddress": "25 DIRSTIEN ST S",
+        "Municipality": "Brockton",
+        "AddrNum": "25",
+        "RoadName": "DIRSTIEN ST S",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15979,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.05794406609445,
+          44.24313020395099
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15979,
+        "CivicAddress": "25 DIRSTIEN ST N",
+        "Municipality": "Brockton",
+        "AddrNum": "25",
+        "RoadName": "DIRSTIEN ST N",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16705,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.14430605411494,
+          44.12810783750602
+        ]
+      },
+      "properties": {
+        "OBJECTID": 16705,
+        "CivicAddress": "510 NAPIER ST E",
+        "Municipality": "Brockton",
+        "AddrNum": "510",
+        "RoadName": "NAPIER ST E",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19249,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.11772233573669,
+          44.04416428737014
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19249,
+        "CivicAddress": "9 ABSALOM ST E",
+        "Municipality": "South Bruce",
+        "AddrNum": "9",
+        "RoadName": "ABSALOM ST E",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19488,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.11990378834957,
+          44.04103983096103
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19488,
+        "CivicAddress": "9 ABSALOM ST W",
+        "Municipality": "South Bruce",
+        "AddrNum": "9",
+        "RoadName": "ABSALOM ST W",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20338,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.28670824521453,
+          43.99719401517884
+        ]
+      },
+      "properties": {
+        "OBJECTID": 20338,
+        "CivicAddress": "22 CLINTON ST S",
+        "Municipality": "South Bruce",
+        "AddrNum": "22",
+        "RoadName": "CLINTON ST S",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24933,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.57899535710321,
+          44.069913617801376
+        ]
+      },
+      "properties": {
+        "OBJECTID": 24933,
+        "CivicAddress": "74 HURON ST",
+        "Municipality": "Huron-Kinloss",
+        "AddrNum": "74",
+        "RoadName": "HURON ST",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29258,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.65018220836328,
+          44.16130586575603
+        ]
+      },
+      "properties": {
+        "OBJECTID": 29258,
+        "CivicAddress": "127 MAHOOD-JOHNSTON DR",
+        "Municipality": "Kincardine",
+        "AddrNum": "127",
+        "RoadName": "MAHOOD-JOHNSTON DR",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30753,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.53817714971619,
+          44.26680704154953
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30753,
+        "CivicAddress": "15 MCLAREN ST",
+        "Municipality": "Kincardine",
+        "AddrNum": "15",
+        "RoadName": "MCLAREN ST",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33194,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.25537380811588,
+          44.988387730078905
+        ]
+      },
+      "properties": {
+        "OBJECTID": 33194,
+        "CivicAddress": "90 MAIN ST",
+        "Municipality": "Northern Bruce Peninsula",
+        "AddrNum": "90",
+        "RoadName": "MAIN ST",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35875,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.66243800966951,
+          45.252676999786715
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35875,
+        "CivicAddress": "7 NICHOLAS ST",
+        "Municipality": "Northern Bruce Peninsula",
+        "AddrNum": "7",
+        "RoadName": "NICHOLAS ST",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37886,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.38938638979661,
+          44.43454207333556
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37886,
+        "CivicAddress": "612 EMMA ST",
+        "Municipality": "Saugeen Shores",
+        "AddrNum": "612",
+        "RoadName": "EMMA ST",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41305,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3700422967611,
+          44.49324651745515
+        ]
+      },
+      "properties": {
+        "OBJECTID": 41305,
+        "CivicAddress": "50 VICTORIA ST S",
+        "Municipality": "Saugeen Shores",
+        "AddrNum": "50",
+        "RoadName": "VICTORIA ST S",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41728,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.37651682208991,
+          44.49449937639307
+        ]
+      },
+      "properties": {
+        "OBJECTID": 41728,
+        "CivicAddress": "74 HURON ST S",
+        "Municipality": "Saugeen Shores",
+        "AddrNum": "74",
+        "RoadName": "HURON ST S",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45294,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.28507416944605,
+          44.592739344614756
+        ]
+      },
+      "properties": {
+        "OBJECTID": 45294,
+        "CivicAddress": "211 THOMPSON AVE",
+        "Municipality": "Saugeen First Nation",
+        "AddrNum": "211",
+        "RoadName": "THOMPSON AVE",
+        "Unit": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50134,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.16425925220412,
+          44.126485830666745
+        ]
+      },
+      "properties": {
+        "OBJECTID": 50134,
+        "CivicAddress": "211 DEVINWOOD AVE",
+        "Municipality": "Brockton",
+        "AddrNum": "211",
+        "RoadName": "DEVINWOOD AVE",
+        "Unit": null
+      }
+    }
+  ]
+}

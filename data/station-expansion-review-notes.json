@@ -115,10 +115,12 @@
   {
     "municipality": "West Grey",
     "area": "Grey",
-    "reviewedOn": "2026-12-23",
-    "note": "West Grey also participates in joint Elmwood Fire Department coverage. Reconcile that hall with Brockton using its physical location; do not duplicate it as a second West Grey point.",
+    "reviewedOn": "2026-12-29",
+    "note": "West Grey participates in the joint Elmwood Fire Department. The Bruce County civic record places 25 Dirstien Street South in Brockton, matching Brockton’s published Elmwood hall address (Dirstein spelling). The shared physical hall is published once under Brockton, separately from West Grey’s three physical halls.",
     "sources": [
-      "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf"
+      "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf",
+      "https://www.brockton.ca/living-here/about-brockton/communities/elmwood/",
+      "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3"
     ]
   },
   {
@@ -287,6 +289,109 @@
     "sources": [
       "https://www.ingersoll.ca/residential-services/emergency-services/",
       "https://www.doorsopenontario.on.ca/oxford-ingersoll/ingersoll-fire-station-and-safety-village"
+    ]
+  },
+  {
+    "municipality": "North Perth",
+    "area": "Perth",
+    "reviewedOn": "2026-12-29",
+    "note": "The current municipal station list gives Monkton as 215 Nelson Street; the historical facility report's 209 Nelson Street is not used.",
+    "sources": [
+      "https://www.northperth.ca/home-property-roads/emergency-services-and-safety/fire-department/"
+    ]
+  },
+  {
+    "municipality": "West Perth",
+    "area": "Perth",
+    "reviewedOn": "2026-12-29",
+    "note": "The department web page gives 160 Wellington Street, but the municipal 2025 Spring Newsletter explicitly distinguishes the municipal office at 160 from the firehall at 170. Current county NG911 records identify 170 as West Perth Fire Department and 160 as West Perth Municipal Office. Publish the physical hall at 170, consistent with the municipal facility report.",
+    "sources": [
+      "https://www.westperth.com/resident-services/fire-department/",
+      "https://www.westperth.com/media/vzbiex2l/2025-spring-newsletter.pdf"
+    ]
+  },
+  {
+    "municipality": "Bluewater",
+    "area": "Huron",
+    "reviewedOn": "2026-12-29",
+    "note": "Use the department page's Bayfield 4 Municipal Street and Brucefield 25 Mill Road West addresses rather than the incomplete or differing road names in the historical facility report.",
+    "sources": [
+      "https://www.municipalityofbluewater.ca/living-in-bluewater/fire-and-emergency-services/"
+    ]
+  },
+  {
+    "municipality": "South Huron",
+    "area": "Huron",
+    "reviewedOn": "2026-12-29",
+    "note": "The current department page explicitly lists two response stations, Exeter and Dashwood. The historical Huron Park fire-station property is not part of that current roster and is excluded. Addresses are cross-referenced to the municipal facility report and current county civic records.",
+    "sources": [
+      "https://www.southhuron.ca/services/fire-emergency-services/"
+    ]
+  },
+  {
+    "municipality": "North Huron",
+    "area": "Huron",
+    "reviewedOn": "2026-12-29",
+    "note": "The current department lists Wingham and Blyth. It also serves neighbouring municipalities, but the two physical halls are not duplicated for those service areas. Addresses are cross-referenced to the municipal facility report and current county civic records.",
+    "sources": [
+      "https://www.northhuron.ca/living-here/fire-department/"
+    ]
+  },
+  {
+    "municipality": "Central Huron",
+    "area": "Huron",
+    "reviewedOn": "2026-12-29",
+    "note": "The operating Clinton hall is cross-referenced to the municipal facility report, county civic record and department location listing. Neighbouring Goderich and North Huron halls also serve parts of Central Huron but are not duplicated as physical Central Huron stations.",
+    "sources": [
+      "https://www.centralhuron.ca/fire-and-emergency-services"
+    ]
+  },
+  {
+    "municipality": "Arran-Elderslie",
+    "area": "Bruce",
+    "reviewedOn": "2026-12-29",
+    "note": "The current municipal roster gives three halls. The 7 December 2026 municipal construction update says work on the replacement Paisley hall is beginning; it is not yet an operating replacement. Retain the current Station 80 at 382 Goldie Street.",
+    "sources": [
+      "https://www.arran-elderslie.ca/living-here/fire-and-emergency-services/fire-department/",
+      "https://www.arran-elderslie.ca/news/posts/construction-moving-forward-on-new-paisley-firehall/"
+    ]
+  },
+  {
+    "municipality": "Brockton",
+    "area": "Bruce",
+    "reviewedOn": "2026-12-29",
+    "note": "The county civic record places the joint Elmwood hall in Brockton. Publish it once here, not again under West Grey. County data spells the road DIRSTIEN; retain the municipal spelling Dirstein Street South and select the south-side 25 address, not 25 Dirstien Street North.",
+    "sources": [
+      "https://www.brockton.ca/living-here/fire-and-emergency-services/",
+      "https://www.brockton.ca/living-here/about-brockton/communities/elmwood/"
+    ]
+  },
+  {
+    "municipality": "Huron-Kinloss",
+    "area": "Bruce",
+    "reviewedOn": "2026-12-29",
+    "note": "The municipal page gives both current hall addresses. Lucknow also serves part of Ashfield-Colborne-Wawanosh; list the physical hall once, not once per service municipality.",
+    "sources": [
+      "https://www.huronkinloss.com/live-here/fire-and-emergency-services/fire-services/"
+    ]
+  },
+  {
+    "municipality": "Northern Bruce Peninsula",
+    "area": "Bruce",
+    "reviewedOn": "2026-12-29",
+    "note": "The current department page identifies Station 10 Tobermory and Station 20 Lion’s Head. Their addresses are cross-referenced to the municipal 2024 facility report and county civic records.",
+    "sources": [
+      "https://www.northbrucepeninsula.ca/community/fire-emergency-services/"
+    ]
+  },
+  {
+    "municipality": "Strathroy-Caradoc",
+    "area": "Middlesex",
+    "reviewedOn": "2026-12-29",
+    "note": "Do not publish until Station 1 is reconciled: the current municipal page and county directory give 220 East Centre Street, while the municipal facility report and 2023 insurance recognition record give 23 Zimmerman Street. NRCan returns 220 Front Street East for both Centre Street query variants; that different street is rejected. Mount Brydges also differs between 688 on the current page and 686 in the historical facility report. Keep all three draft stations pending rather than claim a complete reviewed municipality.",
+    "sources": [
+      "https://www.strathroy-caradoc.ca/living-in-strathroy-caradoc/emergency-services/strathroy-caradoc-fire-department/",
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
     ]
   }
 ]

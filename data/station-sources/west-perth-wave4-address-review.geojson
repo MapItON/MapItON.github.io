@@ -1,0 +1,32 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 548799,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.190046964,
+          43.468517918
+        ]
+      },
+      "properties": {
+        "OBJECTID": 548799,
+        "Full_AddNum": "170",
+        "Full_Add": "170 WELLINGTON STREET",
+        "Unit": null,
+        "Longitude": -81.19004302,
+        "Latitude": 43.46850945,
+        "Addtl_Loc": "West Perth Fire Department",
+        "Inc_Muni": "West Perth"
+      }
+    }
+  ]
+}

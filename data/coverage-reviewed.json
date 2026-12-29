@@ -1102,5 +1102,221 @@
     "source": "https://www.tillsonburg.ca/living-here/fire-and-emergency-services/fire-services/",
     "reviewedOn": "2026-12-23",
     "expectedStations": 1
+  },
+  {
+    "city": "North Perth",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "source": "https://www.northperth.ca/home-property-roads/emergency-services-and-safety/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 3
+  },
+  {
+    "city": "Perth East",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "source": "https://www.pertheast.ca/municipal-services/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 3
+  },
+  {
+    "city": "West Perth",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "source": "https://www.westperth.com/resident-services/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 1
+  },
+  {
+    "city": "Stratford",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "source": "https://www.stratford.ca/live-here/emergency-services/fire/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "St. Marys",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "source": "https://www.townofstmarys.com/home-property-roads/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 1
+  },
+  {
+    "city": "Adelaide-Metcalfe",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.adelaidemetcalfe.on.ca/services/fire-emergency-services",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 1
+  },
+  {
+    "city": "Lucan Biddulph",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.lucanbiddulph.on.ca/municipal-services/fire-services",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Middlesex Centre",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.middlesexcentre.ca/services/residents/fire-emergency-services",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 5
+  },
+  {
+    "city": "North Middlesex",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.northmiddlesex.on.ca/services/fire-emergency-services",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Southwest Middlesex",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.southwestmiddlesex.ca/services/fire-services-and-emergency-management",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Thames Centre",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.thamescentre.on.ca/home-property-and-utilities/fire-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Newbury",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 1
+  },
+  {
+    "city": "Bluewater",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.municipalityofbluewater.ca/living-in-bluewater/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 4
+  },
+  {
+    "city": "South Huron",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.southhuron.ca/services/fire-emergency-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Huron East",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.huroneast.com/emergency-services/fire-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 3
+  },
+  {
+    "city": "North Huron",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.northhuron.ca/living-here/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Howick",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.howick.ca/living-here/fire-department",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 1
+  },
+  {
+    "city": "Goderich",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.goderich.ca/living-here/fire-and-emergency-management/fire-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 1
+  },
+  {
+    "city": "Central Huron",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.centralhuron.ca/fire-and-emergency-services",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 1
+  },
+  {
+    "city": "Arran-Elderslie",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.arran-elderslie.ca/living-here/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 3
+  },
+  {
+    "city": "Brockton",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.brockton.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Huron-Kinloss",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.huronkinloss.com/live-here/fire-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Kincardine",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.kincardine.ca/our-services/fire-and-emergency/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Northern Bruce Peninsula",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.northbrucepeninsula.ca/community/fire-emergency-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "Saugeen Shores",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.saugeenshores.ca/health-safety-and-community-support/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "South Bruce",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.southbruce.ca/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
+  },
+  {
+    "city": "South Bruce Peninsula",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://southbrucepeninsula.com/neighbourhood-services/fire-emergency-services/",
+    "reviewedOn": "2026-12-29",
+    "expectedStations": 2
   }
 ]

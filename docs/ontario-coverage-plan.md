@@ -1,6 +1,6 @@
 # Ontario municipal fire station coverage plan
 
-This is the working plan for extending the independent directory beyond its initial Toronto, Hamilton, Peel and Durham launch. The source of truth for progress is [`src/data/coverage.json`](../src/data/coverage.json), generated from [Ontario's municipality roster](https://data.ontario.ca/dataset/municipalities) and [`data/coverage-reviewed.json`](../data/coverage-reviewed.json). The register has 414 lower and single-tier municipalities; 138 currently have reviewed station lists. An unreviewed municipality must never be described as having no stations.
+This is the working plan for extending the independent directory beyond its initial Toronto, Hamilton, Peel and Durham launch. The source of truth for progress is [`src/data/coverage.json`](../src/data/coverage.json), generated from [Ontario's municipality roster](https://data.ontario.ca/dataset/municipalities) and [`data/coverage-reviewed.json`](../data/coverage-reviewed.json). The register has 414 lower and single-tier municipalities; 165 currently have reviewed station lists. An unreviewed municipality must never be described as having no stations.
 
 ## Order of work
 
@@ -55,6 +55,12 @@ That snapshot had 289 unreviewed municipalities: 191 with facility candidates an
 
 ## Progress — Muskoka and Oxford
 
-Added 44 stations across 13 municipalities, bringing the current layer to 704 stations in 138 municipalities across 33 areas. All six Muskoka municipality lists and seven Oxford municipality lists are represented. Ingersoll remains pending while its Mutual Street/Wilson Street address conflict is reconciled. The [batch report](fire-station-import-2026-12-23-wave3.md) records corrections, coordinate limitations, source licences and the future Muskoka Lakes seven-station transition.
+Added 44 stations across 13 municipalities, bringing that snapshot to 704 stations in 138 municipalities across 33 areas. All six Muskoka municipality lists and seven Oxford municipality lists are represented. Ingersoll remains pending while its Mutual Street/Wilson Street address conflict is reconciled. The [batch report](fire-station-import-2026-12-23-wave3.md) records corrections, coordinate limitations, source licences and the future Muskoka Lakes seven-station transition.
 
-The queue now has 276 unreviewed municipality lists: 178 with historical facility candidates and 98 still needing a source. Continue with Perth, Middlesex and Huron, then the remaining eastern and northern lists. Moorefield, Clifford and Grand Valley still need accepted pins; do not import the rejected wrong-street and wrong-community lookups.
+That snapshot had 276 unreviewed municipality lists: 178 with historical facility candidates and 98 still needing a source. Moorefield, Clifford and Grand Valley still need accepted pins; do not import the rejected wrong-street and wrong-community lookups.
+
+## Progress — Perth, Middlesex, Huron and Bruce
+
+Added 56 stations in 27 municipalities on 29 December 2026, bringing the current layer to **760 stations in 165 municipalities across 36 areas**. The [batch report](fire-station-import-2026-12-29-wave4.md) records the official municipal sources, 52 selected county civic points, four reviewed address/venue geocodes, address corrections and exclusions. The joint Elmwood hall is physically in Brockton and is published once there, resolving the previous West Grey cross-boundary question.
+
+The queue now has **249 unreviewed municipality lists**: 155 with historical facility candidates and 94 still needing a source. Strathroy-Caradoc's three halls remain pending while the Centre Street/Zimmerman Street discrepancy and Station 1 pin are resolved. Perth South, Ashfield-Colborne-Wawanosh and Morris-Turnberry still need an explicit sourced shared-service/physical-hall assessment. Earlier coordinate and address holds remain in their separate pending files. Continue through the remaining eastern and northern areas while maintaining current-status checks for replacement halls such as Paisley.

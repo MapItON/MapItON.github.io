@@ -1,0 +1,166 @@
+[
+  {
+    "key": "perth",
+    "url": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer",
+    "title": "NG911_Addresses_and_Roads_Public_View",
+    "licenseInfo": null,
+    "description": null,
+    "layers": [
+      {
+        "id": 0,
+        "name": "SiteStructureAddressPoint",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      },
+      {
+        "id": 1,
+        "name": "RoadCenterline",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPolyline"
+      }
+    ]
+  },
+  {
+    "key": "middlesex",
+    "url": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer",
+    "title": "Middlesex County Address Points",
+    "licenseInfo": "<p style='margin-bottom:0in;margin-bottom:.0001pt;line-height:\nnormal;background:white'><span style='font-size:11.5pt;font-family:&quot;Helvetica&quot;,sans-serif;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:#4C4C4C'>The Data is provided\n&quot;as is&quot;, without warranty, representation or condition of any\nkind.  The County of Middlesex disclaims all warranties and conditions,\nexpress or implied, in respect of the Data and the Modifications, including all\nimplied warranties or conditions of merchantable quality and fitness for a\nparticular purpose.  In particular, the County of Middlesex does not\nwarrant that the information comprising the Data and the Modifications is\nup-to-date or accurate.</span></p>\n\n<p style='margin-bottom:0in;margin-bottom:.0001pt;line-height:\nnormal;background:white'><span style='font-size:11.5pt;font-family:&quot;Helvetica&quot;,sans-serif;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:#4C4C4C'> </span></p>\n\n<p style='margin-bottom:0in;margin-bottom:.0001pt;line-height:\nnormal;background:white'><span style='font-size:11.5pt;font-family:&quot;Helvetica&quot;,sans-serif;\nmso-fareast-font-family:&quot;Times New Roman&quot;;color:#4C4C4C'>The Data is provided\nfor information purposes only.  The user acknowledges that the Data may\nnot be up-to-date or accurate and the County of Middlesex shall not be\nresponsible for any damage to property, injury to person or any other loss\nsuffered by you for relying on the Data.  In no event shall the County of\nMiddlesex be responsible for any special, indirect, incidental or consequential\ndamages which you may incur, even if advised of the possibility thereof.</span></p>",
+    "description": "Street addressing point data for the County of Middlesex. Current as of July 2018. Maintained by the County of Middlesex. Data provided by lower-tier municipalities.",
+    "layers": [
+      {
+        "id": 0,
+        "name": "mc_address",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      }
+    ]
+  },
+  {
+    "key": "huron",
+    "url": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer",
+    "title": "Municipal_911_Address",
+    "licenseInfo": "<span style='font-family: &quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px;'>This licence is based on version 1.0 of the Open Government Licence – Ontario, which was developed through public consultation and a collaborative effort by the provincial and federal government. The only substantive changes in this licence are to replace direct references to the Province of Ontario with The County of Huron, the inclusion of a provision for the Ontario Personal Health Information Protection Act, 2004 and the referencing of Municipal Freedom of Information and Protection of Privacy Act instead of Freedom of Information and Protection of Privacy Act. Open Government Licence - The County of Huron You are encouraged to use the information that is available under this licence with only a few conditions. Using information under this licence means: 1. Use of any information indicates your acceptance of the terms below. 2. The information provider grants you a worldwide, royalty-free, perpetual, nonexclusive licence to use the information, including for commercial purposes, subject to the terms below. You are free to: 3. Copy, modify, publish, translate, adapt, distribute or otherwise use the information in any medium, mode or format for any lawful purpose. You must, where you do any of the above: 4. Acknowledge the source of the information by including any attribution statement specified by the information provider(s) and, where possible, provide a link to this licence. If the information provider does not provide a specific attribution statement, or if you are using information from several Information providers and multiple attributions are not practical for your product or application, you must use the following attribution statement: Contains information licensed under the Open Government Licence – The County of Huron. 5. The terms of this licence are important, and if you fail to comply with any of them, the rights granted to you under this licence, or any similar licence granted by the information provider, will end automatically. Exemptions 6. This licence does not grant you any right to use: a) Personal information; b) Information or records that are not accessible pursuant to the Municipal Freedom of Information and Protection of Privacy Act (Ontario) and the Personal Health Information Protection Act (Ontario); c) Third party rights the information provider is not authorized to license; d) The names, crests, logos, or other official symbols of the information provider; and e) Information subject to other intellectual property rights, including patents, trade-marks and official marks. Non-endorsement 7. This licence does not grant you any right to use the information in a way that suggests any official status or that the information provider endorses you or your use of the information. No warranty 8. The information is licensed &quot;as is&quot;, and the information provider excludes all representations, warranties, obligations, and liabilities, whether express or implied, to the maximum extent permitted by law. 9. The information provider is not liable for any errors or omissions in the information, and will not under any circumstances be liable for any direct, indirect, special, incidental, consequential, or other loss, injury or damage caused by its use or otherwise arising in connection with this licence or the information, even if specifically advised of the possibility of such loss, injury or damage. Governing Law 10. This licence is governed by the laws of the Province of Ontario and the applicable laws of Canada. 11. Legal proceedings related to this licence may only be brought in the courts of Ontario. Definitions 12. In this licence, the terms below have the following meanings: &quot;Information&quot; means information resources or records protected by copyright or other information or records that are offered for use under the terms of this licence. &quot;Information Provider&quot; means The County of Huron. “Licence” means this County of Huron Open Government Licence. &quot;Personal Information&quot; has the meaning set out in section 2 of Municipal Freedom of Information and Protection of Privacy Act (Ontario). “Personal Health Information” has the meaning set out in section 4 of the Personal Health Information Protection Act 2004 (Ontario). &quot;Records&quot; has the meaning of &quot;record&quot; as set out in section 2 of the Municipal Freedom of Information and Protection of Privacy Act (Ontario) and section 2 of the Personal Health Information Protection Act 2004 (Ontario). &quot;You&quot; or “your” means the natural or legal person, or body of persons corporate or incorporate, as applicable, acquiring rights under this licence. Versioning 13. This is version 2.0 of the Open Government Licence –The County of Huron. The information provider may make changes to the terms of this licence from time to time and issue a new version of the licence. Your use of the information will be governed by the terms of the licence in force as of the date you accessed the information.</span>",
+    "description": "The 9-1-1 emergency response system is established in Huron County. Huron County GIS facilitates the management and maintenance of our established municipal addressing system.  Each individual property in Huron County is identified with a distinctive property identification number.  The addressing system consists of the municipality name, road name, and address (number).  The assigned rural number represents the approximate distance from the baselines and bearing from our municipal baselines (Highway No. 4 and Highway No. 8). The address ranges for each rural block appear on the road sign at each intersection.   North and east sides of roadways are even numbers and the west and south sides of the roadways are odd numbers.  Rural numbers in Huron County have 5 digits.  Urban addressing retained historical numerical addressing in most cases.  Address numbers for each property in the County, with a structure, are clearly visible either on the front of the building or on a blade at the end of a driveway.\n\nPlease contact the County of Huron Corporate Services IT/GIS Department if you have any questions at (519)-524-8394 ext. 3278 or 911@huroncounty.ca.",
+    "layers": [
+      {
+        "id": 0,
+        "name": "911AddressPoints",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      }
+    ]
+  },
+  {
+    "key": "bruce",
+    "url": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer",
+    "title": "Civic Address Point",
+    "licenseInfo": "Subject to terms of Bruce County Open Data License",
+    "description": "<div>Bruce County maintains the 911 Civic Address system within its boundaries. Most parcels have one civic address, and for those in urban areas, the point is located on the main building, while in rural areas, the point is on the laneway near the road. </div><div><br /></div><div>Sometimes a parcel will have more than one civic address. In this case, each address point on the parcel represents one of the civic addresses for that parcel.</div><div><br /></div><div>This layer remains under development, so the positioning described above applies only to the areas that have been completed. For areas that have not yet, the address point is in the centre of the relevant parcel.</div>",
+    "layers": [
+      {
+        "id": 3,
+        "name": "Civic Address Point",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 250000,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint",
+        "supportsDynamicLegends": true
+      },
+      {
+        "id": 6,
+        "name": "Trails in Bruce",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 1000000,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPolyline",
+        "supportsDynamicLegends": true
+      },
+      {
+        "id": 0,
+        "name": "Municipal Boundary Line",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 1000000,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPolyline",
+        "supportsDynamicLegends": true
+      },
+      {
+        "id": 2,
+        "name": "Assessment Parcels",
+        "parentLayerId": -1,
+        "defaultVisibility": false,
+        "subLayerIds": null,
+        "minScale": 750000,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPolygon",
+        "supportsDynamicLegends": true
+      },
+      {
+        "id": 1,
+        "name": "Road Centrelines",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 1000000,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPolyline",
+        "supportsDynamicLegends": true
+      },
+      {
+        "id": 10,
+        "name": "Bruce County Forests",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 1000000,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPolygon",
+        "supportsDynamicLegends": true
+      },
+      {
+        "id": 4,
+        "name": "Bruce County Municipal Boundaries",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 1000000,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPolygon",
+        "supportsDynamicLegends": true
+      }
+    ]
+  }
+]

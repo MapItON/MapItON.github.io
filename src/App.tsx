@@ -189,7 +189,7 @@ export default function App() {
           <div>
             <h3>Sources and coverage</h3>
             <p>Fire stations are listed in {listedMunicipalityCount} of Ontario’s {coverage.length} lower and single-tier municipalities. The library layer covers {libraries.length} physical Toronto Public Library branches. The service layers list {driveTestCentres.length} DriveTest locations and {serviceOntarioLocations.length} ServiceOntario locations across Ontario. DriveTest travel points and mobile ServiceOntario stops operate on scheduled dates; check the official location page before visiting. Service locations were reviewed 12 December 2026. <a href="https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/" target="_blank" rel="noopener noreferrer">DriveTest centre list</a> · <a href="https://www.ontario.ca/locations/serviceontario/all-locations/" target="_blank" rel="noopener noreferrer">ServiceOntario location list</a>.</p>
-            <p className="data-note__attribution">Data source details and licence links are in the project README. Map tiles © Mapbox and © OpenStreetMap contributors.</p>
+            <p className="data-note__attribution">Data source details and licence links are in the <a href="https://github.com/MapItON/MapItON.github.io#fire-station-data" target="_blank" rel="noopener noreferrer">project README</a>. Map tiles © Mapbox and © OpenStreetMap contributors.</p>
           </div>
         </section>
       </main>

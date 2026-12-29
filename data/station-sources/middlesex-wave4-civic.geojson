@@ -1,0 +1,371 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1770,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2932656540379,
+          43.0513046762081
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 1770,
+        "MUNNUMBER": "14352",
+        "STREET_NAM": "MEDWAY",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "14352 MEDWAY RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2064,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2652304012858,
+          43.1261377903269
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 2064,
+        "MUNNUMBER": "15321",
+        "STREET_NAM": "PLOVER MILLS",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "15321 PLOVER MILLS RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3079,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4203688924749,
+          42.9074134094183
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 3079,
+        "MUNNUMBER": "11563",
+        "STREET_NAM": "LONGWOODS",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "11563 LONGWOODS RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3784,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5011112626077,
+          43.0150454846841
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 3784,
+        "MUNNUMBER": "10227",
+        "STREET_NAM": "ILDERTON",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "10227 ILDERTON RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6377,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3725319273267,
+          43.0742759685858
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 6377,
+        "MUNNUMBER": "22531",
+        "STREET_NAM": "HYDE PARK",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "22531 HYDE PARK RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7159,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.144493120806,
+          43.1020891360272
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 7159,
+        "MUNNUMBER": "216",
+        "STREET_NAM": "MAIN",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "216 MAIN ST"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9605,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1334674369405,
+          43.1082062765544
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 9605,
+        "MUNNUMBER": "17198",
+        "STREET_NAM": "THORNDALE",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "17198 THORNDALE RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10131,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0569724050572,
+          42.9843986512259
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 10131,
+        "MUNNUMBER": "2156",
+        "STREET_NAM": "DORCHESTER",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "2156 DORCHESTER RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14830,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.7111340012586,
+          42.7476596342728
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 14830,
+        "MUNNUMBER": "216",
+        "STREET_NAM": "MAIN",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "216 MAIN ST"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14889,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6985434338107,
+          42.7389334444142
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 14889,
+        "MUNNUMBER": "71",
+        "STREET_NAM": "MAIN",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "71 MAIN ST"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14890,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.755333177477,
+          42.6554867148605
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 14890,
+        "MUNNUMBER": "1784",
+        "STREET_NAM": "LONGWOODS",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "1784 LONGWOODS RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21589,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5514336245406,
+          42.8164846872059
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 21589,
+        "MUNNUMBER": "21912",
+        "STREET_NAM": "MELBOURNE",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "21912 MELBOURNE RD  "
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22861,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4929622544215,
+          42.9093515204781
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 22861,
+        "MUNNUMBER": "688",
+        "STREET_NAM": "BOWAN",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "688 BOWAN ST  "
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24786,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6839317656367,
+          43.1618196016718
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 24786,
+        "MUNNUMBER": "194",
+        "STREET_NAM": "PARKHILL MAIN",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "194 PARKHILL MAIN ST"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25699,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5313603042268,
+          43.1469211985705
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 25699,
+        "MUNNUMBER": "194",
+        "STREET_NAM": "AILSA CRAIG MAIN",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "194 AILSA CRAIG MAIN ST"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26882,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.7989331758537,
+          42.6846603764146
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 26882,
+        "MUNNUMBER": "22902",
+        "STREET_NAM": "HAGERTY",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "22902 HAGERTY RD"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27028,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2997333557522,
+          43.2182898690515
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 27028,
+        "MUNNUMBER": "511",
+        "STREET_NAM": "STATION",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "511 STATION ST"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27503,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.405261097051,
+          43.1890194552452
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 27503,
+        "MUNNUMBER": "194",
+        "STREET_NAM": "MAIN",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "194 MAIN ST"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27590,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4069184170479,
+          43.189886611103
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 27590,
+        "MUNNUMBER": "216",
+        "STREET_NAM": "MAIN",
+        "STREET_TYP": "ST",
+        "FULLADDRES": "216 MAIN ST"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29568,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.7441732920508,
+          42.9487625427998
+        ]
+      },
+      "properties": {
+        "OBJECTID_12": 29568,
+        "MUNNUMBER": "27817",
+        "STREET_NAM": "KERWOOD",
+        "STREET_TYP": "RD",
+        "FULLADDRES": "27817 KERWOOD RD"
+      }
+    }
+  ]
+}

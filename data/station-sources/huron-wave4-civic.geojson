@@ -1,0 +1,391 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1005,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6343286006412,
+          43.345041784278
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1005,
+        "FullAddress": "145 ROLAND STREET",
+        "StreetNumber": "145",
+        "StreetName": "  Roland Street ",
+        "Mun": "South Huron",
+        "FullAddress_Mun": "145 ROLAND STREET (South Huron)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1481,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4838982573812,
+          43.3549700624779
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1481,
+        "FullAddress": "55 WILLIAM STREET",
+        "StreetNumber": "55",
+        "StreetName": "  William Street ",
+        "Mun": "South Huron",
+        "FullAddress_Mun": "55 WILLIAM STREET (South Huron)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6565,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.504312011949,
+          43.4347944131462
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6565,
+        "FullAddress": "103 QUEEN STREET",
+        "StreetNumber": "103",
+        "StreetName": "  Queen Street ",
+        "Mun": "Bluewater",
+        "FullAddress_Mun": "103 QUEEN STREET (Bluewater)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7042,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6277149525443,
+          43.421660319634
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7042,
+        "FullAddress": "25 MILL AVENUE",
+        "StreetNumber": "25",
+        "StreetName": "  Mill Avenue ",
+        "Mun": "Bluewater",
+        "FullAddress_Mun": "25 MILL AVENUE (Bluewater)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7433,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5182223420198,
+          43.5253770497691
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7433,
+        "FullAddress": "25 MILL ROAD WEST",
+        "StreetNumber": "25",
+        "StreetName": "  Mill Road West",
+        "Mun": "Bluewater",
+        "FullAddress_Mun": "25 MILL ROAD WEST (Bluewater)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9072,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6992883258778,
+          43.5612762535703
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9072,
+        "FullAddress": "4 MUNICIPAL ROAD",
+        "StreetNumber": "4",
+        "StreetName": "  Municipal Road ",
+        "Mun": "Bluewater",
+        "FullAddress_Mun": "4 MUNICIPAL ROAD (Bluewater)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10279,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6983375870316,
+          43.7314843703655
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10279,
+        "FullAddress": "248 SUNCOAST DRIVE EAST",
+        "StreetNumber": "248",
+        "StreetName": "  Suncoast Drive East",
+        "Mun": "Goderich",
+        "FullAddress_Mun": "248 SUNCOAST DRIVE EAST (Goderich)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15016,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5388773618391,
+          43.6268404666688
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15016,
+        "FullAddress": "401 BEECH STREET",
+        "StreetNumber": "401",
+        "StreetName": "  Beech Street ",
+        "Mun": "Central Huron",
+        "FullAddress_Mun": "401 BEECH STREET (Central Huron)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15091,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5357646156688,
+          43.6173489869042
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15091,
+        "FullAddress": "55 WILLIAM STREET NORTH",
+        "StreetNumber": "55",
+        "StreetName": "  William Street North",
+        "Mun": "Central Huron",
+        "FullAddress_Mun": "55 WILLIAM STREET NORTH (Central Huron)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17751,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4066528418263,
+          43.5424559378246
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17751,
+        "FullAddress": "55 WILLIAM STREET",
+        "StreetNumber": "55",
+        "StreetName": "  William Street ",
+        "Mun": "Huron East",
+        "FullAddress_Mun": "55 WILLIAM STREET (Huron East)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19259,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3909035939956,
+          43.5546183509093
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19259,
+        "FullAddress": "55 EAST WILLIAM STREET",
+        "StreetNumber": "55",
+        "StreetName": "  East William Street ",
+        "Mun": "Huron East",
+        "FullAddress_Mun": "55 EAST WILLIAM STREET (Huron East)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19525,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3978290111483,
+          43.5458023356031
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19525,
+        "FullAddress": "31 BIRCH STREET",
+        "StreetNumber": "31",
+        "StreetName": "  Birch Street ",
+        "Mun": "Huron East",
+        "FullAddress_Mun": "31 BIRCH STREET (Huron East)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20759,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2461752196278,
+          43.7478104245484
+        ]
+      },
+      "properties": {
+        "OBJECTID": 20759,
+        "FullAddress": "51 CN ROAD",
+        "StreetNumber": "51",
+        "StreetName": "  Cn Road ",
+        "Mun": "Huron East",
+        "FullAddress_Mun": "51 CN ROAD (Huron East)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22731,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1063594287264,
+          43.8752744077927
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22731,
+        "FullAddress": "2005 NELSON STREET NORTH",
+        "StreetNumber": "2005",
+        "StreetName": "  Nelson Street North",
+        "Mun": "Howick",
+        "FullAddress_Mun": "2005 NELSON STREET NORTH (Howick)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23871,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.310380483078,
+          43.8892795314318
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23871,
+        "FullAddress": "369 JOSEPHINE STREET",
+        "StreetNumber": "369",
+        "StreetName": "  Josephine Street ",
+        "Mun": "North Huron",
+        "FullAddress_Mun": "369 JOSEPHINE STREET (North Huron)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26043,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2500963186085,
+          43.8565426844732
+        ]
+      },
+      "properties": {
+        "OBJECTID": 26043,
+        "FullAddress": "103 QUEEN STREET",
+        "StreetNumber": "103",
+        "StreetName": "  Queen Street ",
+        "Mun": "Morris-Turnberry",
+        "FullAddress_Mun": "103 QUEEN STREET (Morris-Turnberry)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30150,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1429362412993,
+          43.7243481051645
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30150,
+        "FullAddress": "44358 BRANDON ROAD",
+        "StreetNumber": "44358",
+        "StreetName": "  Brandon Road ",
+        "Mun": "Huron East",
+        "FullAddress_Mun": "44358 BRANDON ROAD (Huron East)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32882,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.626416605283,
+          43.4217971925052
+        ]
+      },
+      "properties": {
+        "OBJECTID": 32882,
+        "FullAddress": "19 MILL AVENUE",
+        "StreetNumber": "19",
+        "StreetName": "  Mill Avenue ",
+        "Mun": "Bluewater",
+        "FullAddress_Mun": "19 MILL AVENUE (Bluewater)",
+        "Status": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35305,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.424565664661,
+          43.7429324900758
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35305,
+        "FullAddress": "685 QUEEN STREET",
+        "StreetNumber": "685",
+        "StreetName": "  Queen Street ",
+        "Mun": "North Huron",
+        "FullAddress_Mun": "685 QUEEN STREET (North Huron)",
+        "Status": null
+      }
+    }
+  ]
+}

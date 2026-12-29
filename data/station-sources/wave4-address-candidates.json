@@ -1,0 +1,2002 @@
+{
+  "stratford-1": {
+    "address": "388 Erie Street",
+    "locate": {
+      "query": "388 Erie Street, Stratford, Ontario",
+      "candidates": [
+        {
+          "key": "locate",
+          "name": "388 Erie Street, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.36218062666665,
+          "lng": -80.99059736333334,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Stratford, Perth, Ontario (City)",
+          "province": "Ontario",
+          "category": "City",
+          "lat": 43.36671635,
+          "lng": -80.98341065,
+          "bbox": [
+            -81.0326333,
+            43.3262073,
+            -80.934188,
+            43.4072254
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Stratford, Stratford; Le Granit, Quebec (Village)",
+          "province": "Quebec",
+          "category": "Village",
+          "lat": 45.795097185397914,
+          "lng": -71.29459612148874,
+          "bbox": [
+            -71.4180467,
+            45.673742,
+            -71.1711455,
+            45.9164524
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "388, District Of Sudbury, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 47.86004589999999,
+          "lng": -82.9525635,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Erie Street & Lorne Avenue East, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.355698099999984,
+          "lng": -80.9956206,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Fort Erie, Niagara, Ontario (Town)",
+          "province": "Ontario",
+          "category": "Town",
+          "lat": 42.872688483038935,
+          "lng": -79.01228463360506,
+          "bbox": [
+            -79.1281477,
+            42.7542761,
+            -78.8964216,
+            42.9911008
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Lake Erie Country Club, Essex, Ontario (Unincorporated area)",
+          "province": "Ontario",
+          "category": "Unincorporated area",
+          "lat": 42.027777799999996,
+          "lng": -83.0294444,
+          "bbox": [
+            -83.0494444,
+            42.0077778,
+            -83.0094444,
+            42.0477778
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Erie Street & Pine Street & Route 7, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.3575917,
+          "lng": -80.99452339999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Erie Street & Jarvis Street & Route 7, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.3573255,
+          "lng": -80.99475339999998,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Crane Avenue & Erie Street & Route 7, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.351338999999996,
+          "lng": -80.9998458,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Erie Street & Route 7 & Whyte Avenue, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.360225300000025,
+          "lng": -80.9922722,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Chestnut Street & Erie Street & Route 7, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.3598346,
+          "lng": -80.9926082,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Erie Street & Monteith Avenue & Route 7, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.36174269999998,
+          "lng": -80.9909725,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Erie Street & Lakeside Drive & York Street, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.371817299999975,
+          "lng": -80.98260420000003,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Corcoran Street & Erie Street & Route 7, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.35810980000002,
+          "lng": -80.99407559999997,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Cobourg Street & Erie Street & Veterans Drive, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.37235770000001,
+          "lng": -80.98190140000003,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Cambria Street & Erie Street & Route 7, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.36558259999998,
+          "lng": -80.98777089999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Route 388, Rapide-Danseur, Quebec",
+          "province": "Quebec",
+          "category": "Street",
+          "lat": 48.521628299999975,
+          "lng": -79.36886349999997,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Stratford Lake, Manitoba (Lake)",
+          "province": "Manitoba",
+          "category": "Lake",
+          "lat": 59.449982314143064,
+          "lng": -97.51012093211325,
+          "bbox": [
+            -97.5296432,
+            59.4219519,
+            -97.4905987,
+            59.4780128
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Erie Street & Route 7 & St David Street, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.36748690000002,
+          "lng": -80.98617410000003,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Erie Street & Route 7 & West Gore Street, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.36376389999998,
+          "lng": -80.98924110000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        }
+      ]
+    },
+    "nominatim": {
+      "query": "388 Erie Street, Stratford, Ontario",
+      "candidates": [
+        {
+          "key": "nominatim",
+          "name": "Stratford Fire Department, 388, Erie Street",
+          "province": "Ontario",
+          "category": "Building",
+          "lat": 43.3626853,
+          "lng": -80.9905732,
+          "bbox": [
+            -80.9907491,
+            43.3625635,
+            -80.9903679,
+            43.3628414
+          ],
+          "tag": [
+            "building"
+          ]
+        },
+        {
+          "key": "nominatim",
+          "name": "Fire Station Number One, 388, Erie Street",
+          "province": "Ontario",
+          "category": "Amenity",
+          "lat": 43.3627156,
+          "lng": -80.9905293,
+          "bbox": [
+            -80.9905793,
+            43.3626656,
+            -80.9904793,
+            43.3627656
+          ],
+          "tag": [
+            "amenity"
+          ]
+        }
+      ]
+    }
+  },
+  "stratford-2": {
+    "address": "44 McCarthy Road",
+    "locate": {
+      "query": "44 McCarthy Road, Stratford, Ontario",
+      "candidates": [
+        {
+          "key": "locate",
+          "name": "44 Mccarthy Road West, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.38480050000001,
+          "lng": -80.97339645,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Stratford, Perth, Ontario (City)",
+          "province": "Ontario",
+          "category": "City",
+          "lat": 43.36671635,
+          "lng": -80.98341065,
+          "bbox": [
+            -81.0326333,
+            43.3262073,
+            -80.934188,
+            43.4072254
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Mccarthy Road East, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.38351019999999,
+          "lng": -80.9649359,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "McCarthy Lake, Nipissing, Ontario (Lake)",
+          "province": "Ontario",
+          "category": "Lake",
+          "lat": 47.006169799999995,
+          "lng": -80.171912,
+          "bbox": [
+            -80.1802639,
+            46.9975235,
+            -80.1635601,
+            47.0148161
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "McCarthy Lake, Perth, Ontario (Lake)",
+          "province": "Ontario",
+          "category": "Lake",
+          "lat": 43.36439536744618,
+          "lng": -80.93080923649612,
+          "bbox": [
+            -80.9398043,
+            43.3555666,
+            -80.9218142,
+            43.3732241
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "McCarthy Lake, Algoma, Ontario (Lake)",
+          "province": "Ontario",
+          "category": "Lake",
+          "lat": 46.318953323810916,
+          "lng": -82.45874322371104,
+          "bbox": [
+            -82.5283166,
+            46.2943995,
+            -82.3891699,
+            46.3435071
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Mccarthy Road East & Mccarthy Road West & Mornington Street, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.384187,
+          "lng": -80.97199669999998,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "John A Mccarthy Street, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.34866090000003,
+          "lng": -81.0173762,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "McCarthy Lake, Manitoba (Lake)",
+          "province": "Manitoba",
+          "category": "Lake",
+          "lat": 59.35299774999999,
+          "lng": -94.98464105,
+          "bbox": [
+            -94.9992254,
+            59.3430247,
+            -94.9700567,
+            59.3629708
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Fairfield Drive & Mccarthy Road East, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.38436730000001,
+          "lng": -80.95848439999997,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Greenwood Drive & Mccarthy Road West, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.3850511,
+          "lng": -80.97398229999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Deacon Street & Mccarthy Road West, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.38593989999998,
+          "lng": -80.9759295,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Hyde Road & Mccarthy Road West, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.384549900000025,
+          "lng": -80.9728106,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Graff Avenue & Mccarthy Road East, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.3837317,
+          "lng": -80.9675105,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Fraser Drive & Mccarthy Road West, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.39050880000002,
+          "lng": -80.9897249,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Mccarthy Road East & Romeo Street North, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.3834918,
+          "lng": -80.96311359999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Rae McCarthy Lake, Manitoba (Lake)",
+          "province": "Manitoba",
+          "category": "Lake",
+          "lat": 57.747127000000006,
+          "lng": -95.3392603,
+          "bbox": [
+            -95.3571777,
+            57.7347699,
+            -95.3213429,
+            57.7594841
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Allen McCarthy Lake, Manitoba (Lake)",
+          "province": "Manitoba",
+          "category": "Lake",
+          "lat": 57.22249964512359,
+          "lng": -95.57050077417057,
+          "bbox": [
+            -95.6008016,
+            57.2037961,
+            -95.5401999,
+            57.2412032
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "William McCarthy Lake, Manitoba (Lake)",
+          "province": "Manitoba",
+          "category": "Lake",
+          "lat": 55.177257448482614,
+          "lng": -94.66412826804347,
+          "bbox": [
+            -94.6826957,
+            55.1634392,
+            -94.6455608,
+            55.1910757
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "John A Mccarthy Street & Wright Boulevard, City Of Stratford, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.348481400000026,
+          "lng": -81.01698340000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "John McCarthy Lake, Manitoba (Lake)",
+          "province": "Manitoba",
+          "category": "Lake",
+          "lat": 56.12338114999999,
+          "lng": -98.8088959,
+          "bbox": [
+            -98.8254152,
+            56.1104643,
+            -98.7923766,
+            56.136298
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Stratford, Stratford; Le Granit, Quebec (Village)",
+          "province": "Quebec",
+          "category": "Village",
+          "lat": 45.795097185397914,
+          "lng": -71.29459612148874,
+          "bbox": [
+            -71.4180467,
+            45.673742,
+            -71.1711455,
+            45.9164524
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "McCarthy Lake, Guysborough, Nova Scotia (Lake)",
+          "province": "Nova Scotia",
+          "category": "Lake",
+          "lat": 45.13635555,
+          "lng": -62.090355550000005,
+          "bbox": [
+            -62.0996826,
+            45.1257658,
+            -62.0810285,
+            45.1469453
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        }
+      ]
+    },
+    "nominatim": {
+      "query": "44 McCarthy Road, Stratford, Ontario",
+      "candidates": [
+        {
+          "key": "nominatim",
+          "name": "Fire Station Number Two, 44, McCarthy Road West",
+          "province": "Ontario",
+          "category": "Amenity",
+          "lat": 43.3851989,
+          "lng": -80.9731635,
+          "bbox": [
+            -80.9733548,
+            43.3850575,
+            -80.9729712,
+            43.3853401
+          ],
+          "tag": [
+            "amenity"
+          ]
+        },
+        {
+          "key": "nominatim",
+          "name": "44, McCarthy Road West, Stratford",
+          "province": "Ontario",
+          "category": "Place",
+          "lat": 43.3851881,
+          "lng": -80.9738292,
+          "bbox": [
+            -80.9738792,
+            43.3851381,
+            -80.9737792,
+            43.3852381
+          ],
+          "tag": [
+            "place"
+          ]
+        }
+      ]
+    }
+  },
+  "st-marys-main": {
+    "address": "172 James Street South",
+    "locate": {
+      "query": "172 James Street South, St. Marys, Ontario",
+      "candidates": [
+        {
+          "key": "locate",
+          "name": "172 James Street South, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.25547686538461,
+          "lng": -81.13604986153845,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street & James Street South & Route 120a, Township Of Perth South,Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.238219300000026,
+          "lng": -81.1324386,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street South & Route 120a & South Service Road, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.247200099999986,
+          "lng": -81.13432549999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "St. Marys, Perth, Ontario (Town)",
+          "province": "Ontario",
+          "category": "Town",
+          "lat": 43.25425325,
+          "lng": -81.13927939999998,
+          "bbox": [
+            -81.1746945,
+            43.2281458,
+            -81.1038643,
+            43.2803607
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Marys Lake, Renfrew, Ontario (Lake)",
+          "province": "Ontario",
+          "category": "Lake",
+          "lat": 46.151282156267825,
+          "lng": -77.97885677564489,
+          "bbox": [
+            -77.9882082,
+            46.1440759,
+            -77.9695054,
+            46.1584884
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Given Road & James Street South & Route 120a, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.2428132,
+          "lng": -81.1334086,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Elizabeth Street & James Street South & Route 120a, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.25676120000003,
+          "lng": -81.13631709999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street South & Maxwell Street & Route 120a, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.252037099999995,
+          "lng": -81.1353282,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street South & Meadowridge Drive & Route 120a, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.24955720000003,
+          "lng": -81.13481230000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street South & Route 120a & Victoria Street, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.252696800000024,
+          "lng": -81.1354632,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street South & Route 120a & Southvale Road, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.2479725,
+          "lng": -81.13447969999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "172 James Street North, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.264838781454685,
+          "lng": -81.13797135146966,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street South & Queen Street East & Route 120a, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.25998149999998,
+          "lng": -81.13692939999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Elgin Street East & James Street South & Route 120a, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.25794860000002,
+          "lng": -81.1365634,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street South & Jones Street East & Route 120a, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.258965699999976,
+          "lng": -81.13676850000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Marys Lane, Township Of South Frontenac, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.678173500000014,
+          "lng": -76.586162,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Route 172 & Route 172 Ouest & Rue Principale, Saint-Nazaire, Quebec",
+          "province": "Quebec",
+          "category": "Intersection",
+          "lat": 48.591011200000025,
+          "lng": -71.5659804,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Marys Road, Township Of South Stormont, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 45.0278639,
+          "lng": -75.10155409999999,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Route 172 & Route 172 Ouest & Rue Bouchard, Saint-Nazaire, Quebec",
+          "province": "Quebec",
+          "category": "Intersection",
+          "lat": 48.60146739999999,
+          "lng": -71.60757940000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "172 Ontario Street South, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.2548545971154,
+          "lng": -81.14823885096153,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "172 Huron Street South, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.255034444444426,
+          "lng": -81.13072843333333,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "South Service Road, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.24737099999999,
+          "lng": -81.1363761,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Brock Street South, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.25857739999998,
+          "lng": -81.13004990000002,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "172 Peel Street South, Town Of St. Marys, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.25525493971483,
+          "lng": -81.13847012699965,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        }
+      ]
+    },
+    "nominatim": {
+      "query": "172 James Street South, St. Marys, Ontario",
+      "candidates": [
+        {
+          "key": "nominatim",
+          "name": "172, James Street South, St. Marys",
+          "province": "Ontario",
+          "category": "Place",
+          "lat": 43.2538773,
+          "lng": -81.1359468,
+          "bbox": [
+            -81.1359968,
+            43.2538273,
+            -81.1358968,
+            43.2539273
+          ],
+          "tag": [
+            "place"
+          ]
+        }
+      ]
+    }
+  },
+  "north-middlesex-ailsa-craig": {
+    "address": "159 William Street",
+    "locate": {
+      "query": "159 William Street, North Middlesex, Ontario",
+      "candidates": [
+        {
+          "key": "locate",
+          "name": "159 William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.14541461428571,
+          "lng": -81.53592192857145,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "London, Middlesex, Ontario (City)",
+          "province": "Ontario",
+          "category": "City",
+          "lat": 42.94935297649609,
+          "lng": -81.2446389886734,
+          "bbox": [
+            -81.4117051,
+            42.8051495,
+            -81.0775729,
+            43.0935564
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Prince William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.17677020000002,
+          "lng": -81.4724683,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "William Street West, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.166974100000004,
+          "lng": -81.68534799999998,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "William Street East, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 43.16524199999998,
+          "lng": -81.68022819999999,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Craig Street & William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.145594700000004,
+          "lng": -81.53703030000003,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Jameson Street & William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.1453846,
+          "lng": -81.53573720000003,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Queen Street & William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.145139099999994,
+          "lng": -81.53432079999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Stewart Street & William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.14600660000002,
+          "lng": -81.53943190000001,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Ness Street & William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.144691799999976,
+          "lng": -81.53175900000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "James Street & William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.14491129999999,
+          "lng": -81.53297839999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Henderson Street & William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.145787600000006,
+          "lng": -81.53812640000001,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Pearl Street & William Street East, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.16547250000002,
+          "lng": -81.68165090000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Union Street & William Street West, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.16731540000001,
+          "lng": -81.68783839999998,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Maguire Road & Prince William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.17407459999998,
+          "lng": -81.4977242,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Neil Road & Prince William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.1767658,
+          "lng": -81.47251060000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Old Mill Street & William Street, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.14631300000002,
+          "lng": -81.5410986,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Delaware Street & William Street East, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.16528149999999,
+          "lng": -81.6804555,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Station Street & William Street West, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.16708410000001,
+          "lng": -81.68620829999998,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Parkhill Main Street & William Street West, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.166653999999994,
+          "lng": -81.68284499999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "159 William Street, Municipality Of Southwest Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.7449820860031,
+          "lng": -81.70592508103216,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Parkhill George Street & William Street East, Municipality Of North Middlesex, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 43.16473960000002,
+          "lng": -81.67734719999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "William Street, Municipality Of Middlesex Centre, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.90521890000002,
+          "lng": -81.4082507,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Berkshire Village, Middlesex, Ontario (Unincorporated area)",
+          "province": "Ontario",
+          "category": "Unincorporated area",
+          "lat": 42.96621999999999,
+          "lng": -81.27901,
+          "bbox": [
+            -81.29901,
+            42.94622,
+            -81.25901,
+            42.98622
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Newbury, Middlesex, Ontario (Village)",
+          "province": "Ontario",
+          "category": "Village",
+          "lat": 42.68436004990185,
+          "lng": -81.79904213330597,
+          "bbox": [
+            -81.8176308,
+            42.6664536,
+            -81.7804535,
+            42.7022665
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        }
+      ]
+    },
+    "nominatim": {
+      "query": "159 William Street, North Middlesex, Ontario",
+      "candidates": [
+        {
+          "key": "nominatim",
+          "name": "North Middlesex Fire Department - Ailsa Craig Station, 159, William Street",
+          "province": "Ontario",
+          "category": "Amenity",
+          "lat": 43.1450823,
+          "lng": -81.5360764,
+          "bbox": [
+            -81.5361907,
+            43.1449662,
+            -81.5359622,
+            43.1451985
+          ],
+          "tag": [
+            "amenity"
+          ]
+        }
+      ]
+    }
+  },
+  "strathroy-caradoc-1": {
+    "address": "220 East Centre Street",
+    "locate": {
+      "query": "220 Centre Street East, Strathroy, Ontario",
+      "candidates": [
+        {
+          "key": "locate",
+          "name": "220 Front Street East, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.96211108101094,
+          "lng": -81.61636678965752,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "City Centre, Manitoba (Unincorporated area)",
+          "province": "Manitoba",
+          "category": "Unincorporated area",
+          "lat": 49.8975,
+          "lng": -97.163056,
+          "bbox": [
+            -97.183056,
+            49.8775,
+            -97.143056,
+            49.9175
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "14 Road East & 220 Road & Route 220, Rockwood, Manitoba",
+          "province": "Manitoba",
+          "category": "Intersection",
+          "lat": 50.15193879999998,
+          "lng": -97.13790160000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Montréal-Est, Montréal-Est; Montréal, Quebec (City)",
+          "province": "Quebec",
+          "category": "City",
+          "lat": 45.6283577,
+          "lng": -73.52747620000001,
+          "bbox": [
+            -73.5769961,
+            45.597199,
+            -73.4779563,
+            45.6595164
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Kittridge Avenue East, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.96351850000002,
+          "lng": -81.6256555,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "220 East Center Street, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.9614138972015,
+          "lng": -81.6161258902094,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Rue 12e Est & Rue 13e Est, East Broughton, Quebec",
+          "province": "Quebec",
+          "category": "Intersection",
+          "lat": 46.2326779,
+          "lng": -71.07833640000001,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "220 High Street East, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.95993572000001,
+          "lng": -81.60926122,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Scott Street East, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.96368000000001,
+          "lng": -81.60783959999998,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "220 Metcalfe Street East, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.960907950000006,
+          "lng": -81.6153436,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "220 Carroll Street East, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 42.950187457915426,
+          "lng": -81.60649143923145,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Centre Lake Junction, Renfrew, Ontario (Unincorporated area)",
+          "province": "Ontario",
+          "category": "Unincorporated area",
+          "lat": 45.92833339999999,
+          "lng": -77.5016667,
+          "bbox": [
+            -77.5216667,
+            45.9083334,
+            -77.4816667,
+            45.9483334
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Rue 13e Est, East Broughton, Quebec",
+          "province": "Quebec",
+          "category": "Street",
+          "lat": 46.23515429999998,
+          "lng": -71.0749917,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Rue 2e Est, East Broughton, Quebec",
+          "province": "Quebec",
+          "category": "Street",
+          "lat": 46.22554280000003,
+          "lng": -71.0742654,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Rue 9e Est, East Broughton, Quebec",
+          "province": "Quebec",
+          "category": "Street",
+          "lat": 46.22875529999999,
+          "lng": -71.0795521,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Rue 14e Est, East Broughton, Quebec",
+          "province": "Quebec",
+          "category": "Street",
+          "lat": 46.2317228,
+          "lng": -71.08256460000001,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Rue 12e Est, East Broughton, Quebec",
+          "province": "Quebec",
+          "category": "Street",
+          "lat": 46.231018199999994,
+          "lng": -71.0796497,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Rue 8e Est, East Broughton, Quebec",
+          "province": "Quebec",
+          "category": "Street",
+          "lat": 46.22845480000001,
+          "lng": -71.0787259,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "220 Rue 5e Est, East Broughton, Quebec",
+          "province": "Quebec",
+          "category": "Street",
+          "lat": 46.22603715634478,
+          "lng": -71.07688711589108,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_POSITION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Round Lake Centre, Renfrew, Ontario (Unincorporated area)",
+          "province": "Ontario",
+          "category": "Unincorporated area",
+          "lat": 45.6138889,
+          "lng": -77.53388890000001,
+          "bbox": [
+            -77.5538889,
+            45.5938889,
+            -77.5138889,
+            45.6338889
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Front Street East & Metcalfe Street East, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 42.961947899999984,
+          "lng": -81.61390110000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "East Center Street & Front Street East, Township Of Strathroy-Caradoc, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 42.96205930000002,
+          "lng": -81.61496890000001,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "14 Road East & Route 220, Rockwood, Manitoba",
+          "province": "Manitoba",
+          "category": "Intersection",
+          "lat": 50.17464810000001,
+          "lng": -97.13778810000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "East Centre, Saskatoon, Saskatchewan",
+          "province": "Saskatchewan",
+          "category": "Street",
+          "lat": 52.09815470000001,
+          "lng": -106.61126410000003,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        }
+      ]
+    },
+    "nominatim": {
+      "query": "220 Centre Street East, Strathroy, Ontario",
+      "candidates": []
+    }
+  },
+  "brockton-elmwood": {
+    "address": "25 Dirstein Street South",
+    "locate": {
+      "query": "25 Dirstein Street South, West Grey, Ontario",
+      "candidates": [
+        {
+          "key": "locate",
+          "name": "Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.04792889999999,
+          "lng": -80.87492509999998,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Baseline & Grey Road 25 & Route 25, Municipality Of West Grey,Township Of Chatsworth, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.30700350000001,
+          "lng": -80.90793400000001,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Grey Road 25 & Mulock Road & Route 25, Township Of Chatsworth,Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.30307210000001,
+          "lng": -80.943738,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "South Street West, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.17135459999997,
+          "lng": -80.8186493,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Grey Road 25 & Grey Road 3 & Route 25 & Route 3, Township Of Chatsworth,Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.296333300000015,
+          "lng": -80.99745810000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Owen Sound, Grey, Ontario (City)",
+          "province": "Ontario",
+          "category": "City",
+          "lat": 44.57458661895533,
+          "lng": -80.92803195825924,
+          "bbox": [
+            -80.9804139,
+            44.5274537,
+            -80.87565,
+            44.6217195
+          ],
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "30th Sideroad Ndr & Grey Road 25 & Route 25, Municipality Of West Grey,Township Of Chatsworth, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.3058542,
+          "lng": -80.91851689999999,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Grey Road 9 & Route 9 & Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.055595700000026,
+          "lng": -80.87679350000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Concession 2 Wgr & Grey Road 25 & Route 25, Municipality Of West Grey,Township Of Chatsworth, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.30919549999999,
+          "lng": -80.88799970000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "South Line, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.1792476,
+          "lng": -80.6820391,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Concession 4 & Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.00564589999999,
+          "lng": -80.86484689999997,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Concession 12 & Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.07366880000001,
+          "lng": -80.8812881,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Concession 18 & Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.128090799999995,
+          "lng": -80.89464520000001,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Concession 14 & Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.09180559999999,
+          "lng": -80.88572670000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Concession 6 & Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.019318,
+          "lng": -80.8681047,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Concession 8 & Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.03745070000002,
+          "lng": -80.87241740000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Concession 16 & Sideroad 25, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.1099787,
+          "lng": -80.8902225,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Countess Street South & South Street West, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.17115690000003,
+          "lng": -80.82014049999998,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Queen Street South & South Street West, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Intersection",
+          "lat": 44.1713522,
+          "lng": -80.81867060000002,
+          "bbox": null,
+          "tag": [
+            "LOCATION"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Garafraxa Street South, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.171013800000026,
+          "lng": -80.81701290000001,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Anderson Drive South, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.253565200000025,
+          "lng": -80.93215659999998,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "Cross Street South, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.17549050000002,
+          "lng": -80.81191260000003,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "George Street South, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.241222900000025,
+          "lng": -81.05466510000002,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        },
+        {
+          "key": "locate",
+          "name": "South Street East, Municipality Of West Grey, Ontario",
+          "province": "Ontario",
+          "category": "Street",
+          "lat": 44.17168129999999,
+          "lng": -80.81566620000001,
+          "bbox": null,
+          "tag": [
+            "INTERPOLATED_CENTROID"
+          ]
+        }
+      ]
+    },
+    "nominatim": {
+      "query": "25 Dirstein Street South, West Grey, Ontario",
+      "candidates": []
+    }
+  }
+}

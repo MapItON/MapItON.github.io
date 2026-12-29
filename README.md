@@ -1,6 +1,6 @@
 # MapItON
 
-An independent portfolio app for exploring Ontario public places. It uses React, TypeScript, Vite, Tailwind utility classes, Mapbox GL JS, and the official Ontario Design System React package. The current build bundles 704 municipal fire stations, 100 Toronto Public Library branches, 92 DriveTest locations and 280 ServiceOntario locations; there is no backend. Coverage is expanding.
+An independent portfolio app for exploring Ontario public places. It uses React, TypeScript, Vite, Tailwind utility classes, Mapbox GL JS, and the official Ontario Design System React package. The current build bundles 760 municipal fire stations, 100 Toronto Public Library branches, 92 DriveTest locations and 280 ServiceOntario locations; there is no backend. Coverage is expanding.
 
 The interface follows the Ontario Design System's fonts, colours, controls, focus states, and spacing guidance. The project has its own identity and does not use Ontario government symbols or claim government affiliation.
 
@@ -106,7 +106,7 @@ Map tiles © Mapbox and © OpenStreetMap contributors, as displayed by Mapbox on
 
 The [Ontario coverage plan](docs/ontario-coverage-plan.md) sets out the regional sequence, per-municipality review steps, data changes needed for shared services, and the conditions for claiming province-wide coverage.
 
-The app currently lists 704 stations in 138 of 414 lower and single-tier municipalities across 33 areas. It includes geographic clustering, synchronized search and area/municipality filters, station details, directions, and a mobile layout. Areas and counts come from the reviewed manifest. The list initially renders 100 rows and loads more on request so larger provincial data remains usable. The Mapbox data stays static and can be hosted without a backend.
+The app currently lists 760 stations in 165 of 414 lower and single-tier municipalities across 36 areas. It includes geographic clustering, synchronized search and area/municipality filters, station details, directions, and a mobile layout. Areas and counts come from the reviewed manifest. The list initially renders 100 rows and loads more on request so larger provincial data remains usable. The Mapbox data stays static and can be hosted without a backend.
 
 For each new municipality, identify its fire-service operator, locate a municipal open-data layer or current station list, confirm publication and reuse terms, remove planned/closed/training-only facilities, validate names/addresses/coordinates, add the reviewed source and expected count to `data/coverage-reviewed.json`, normalize stations in `scripts/build-stations.mjs`, then build and check. A municipality without its own station needs an explicit shared-service or no-station status backed by a source before being treated as accounted for. Prioritize high-yield municipalities in York, Halton, Niagara, Waterloo, Simcoe, Ottawa-area counties and major standalone cities, then continue through remaining counties and northern districts. The map should only be described as province-wide complete after every roster entry has been reviewed and its applicable station coverage reconciled.
 
@@ -137,7 +137,7 @@ Contains information licensed under the Open Government Licence – The Corporat
 
 The [Ontario Broader Public Sector facility reports](https://data.ontario.ca/en/dataset/energy-use-and-greenhouse-gas-emissions-for-the-broader-public-sector), licensed under the [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario), provide a useful discovery source. The 2024 and 2025 files yield 1,216 distinct property IDs self-reported as municipal fire stations by 303 organizations. The latest report per property ID is retained with original worksheet and row references in `data/ontario-bps-fire-station-candidates.json`.
 
-These are historical facility candidates, not an active-station total or an exhaustive current roster. They include training facilities, older addresses, duplicate properties and shared-service arrangements. They are not imported into the app or included in its download. `data/station-expansion-backlog.json` tracks all 414 lower and single-tier municipalities: 138 reviewed, 178 unreviewed with candidates, and 98 still needing a station source. Candidate ownership maps to 301 municipalities in total, including reviewed municipalities. The upper-tier organizations County of Huron and County of Northumberland require individual ownership review. A municipality without candidates may still have stations or receive a shared service.
+These are historical facility candidates, not an active-station total or an exhaustive current roster. They include training facilities, older addresses, duplicate properties and shared-service arrangements. They are not imported into the app or included in its download. `data/station-expansion-backlog.json` tracks all 414 lower and single-tier municipalities: 165 reviewed, 155 unreviewed with candidates, and 94 still needing a station source. Candidate ownership maps to 301 municipalities in total, including reviewed municipalities. The upper-tier organizations County of Huron and County of Northumberland require individual ownership review. A municipality without candidates may still have stations or receive a shared service.
 
 - `npm run data:fetch:stations:additional` refreshes the eight additional GIS sources; a changed source count stops replacement for review.
 - `npm run data:fetch:stations:bps` downloads the two provincial facility workbooks for discovery.
@@ -167,6 +167,24 @@ Contains information licensed under the [Open Government Licence – Simcoe Coun
 
 ## Fire-station expansion — Muskoka and Oxford
 
-Added 44 stations across 13 municipalities, bringing the current fire layer to 704 stations in 138 municipalities across 33 areas. This includes all six Muskoka municipality lists (24 halls) and seven Oxford municipality lists (20 halls). Ingersoll remains pending because its sources conflict on the station address. The [batch report](docs/fire-station-import-2026-12-23-wave3.md) records sources, address corrections, pin limitations and exclusions. There are 276 municipality lists left to review; this is not an exact number of missing stations.
+Added 44 stations across 13 municipalities, bringing that snapshot to 704 stations in 138 municipalities across 33 areas. This includes all six Muskoka municipality lists (24 halls) and seven Oxford municipality lists (20 halls). Ingersoll remains pending because its sources conflict on the station address. The [batch report](docs/fire-station-import-2026-12-23-wave3.md) records sources, address corrections, pin limitations and exclusions. At that snapshot, 276 municipality lists were left to review; this is not an exact number of missing stations.
 
 Contains information licensed under the [Open Government Licence – County of Oxford](https://webresources.oxfordcounty.ca/documents/mapping/OpenGovernmentLicence-OxfordCounty.pdf). The new Oxford POI and civic-address snapshots are registered for guarded refresh. To refresh just those sources, run `npm run data:fetch:stations:reviewed -- oxford-county-poi oxford-county-civic-stations`, manually review source changes, then build and check. Muskoka address pins use explicitly reviewed NRCan matches and retain the app’s address-based location notice.
+
+## Fire-station expansion — Perth, Middlesex, Huron and Bruce
+
+Added **56 stations in 27 municipalities** on 29 December 2026: Perth 10, Middlesex 15, Huron 14 and Bruce 17. The current total is **760 fire stations**, **165 reviewed municipalities**, **36 areas** and **1,232 public places**. The [batch report](docs/fire-station-import-2026-12-29-wave4.md) links all 27 official municipality lists, source metadata, corrections and pending questions. There are **249 municipality lists left to review**, not an exact count of missing stations.
+
+Mitchell uses the verified firehall at **170 Wellington Street**, rather than the municipal office at 160. Monkton uses **215 Nelson Street**. The joint Elmwood hall is listed once under its physical municipality, Brockton, with Brockton/West Grey operation. South Huron's historical Huron Park property and Paisley's replacement construction site are excluded. Strathroy-Caradoc's three-station draft is held until its Station 1 address and pin are reconciled. Shared-service municipalities are not silently marked station-free.
+
+The accepted worksheet and decisions are in `data/station-expansion-wave4-draft.json` and `scripts/prepare-station-expansion-wave4.mjs`; the full municipality summary and pending draft are saved separately. New points use 52 county civic records and four explicitly reviewed NRCan/OpenStreetMap address or venue matches. All are labelled address-based in the app, with directions using published civic addresses. Libraries, DriveTest and ServiceOntario totals are unchanged; service-location area labels are rebuilt as coverage expands.
+
+Contains information licensed under the [Open Government Licence – The County of Huron](https://www.arcgis.com/home/item.html?id=55ae362c840344cdb3422d496db10d64). Bruce County data is supplied through its [Open Spatial Data hub](https://gis.brucecounty.on.ca/pages/open-spatial-data), subject to the Bruce County Open Data License identified in the dataset metadata. Perth County's public NG911 view and Middlesex County's public address dataset are attributed with their retained metadata and disclaimers in the report. Existing NRCan and OpenStreetMap attribution applies to address lookups.
+
+`data/station-expansion-imports.json` now registers 18 guarded snapshots. Refresh this batch's five sources with:
+
+```sh
+npm run data:fetch:stations:reviewed -- perth-county-civic-stations west-perth-civic-hall middlesex-county-civic-stations huron-county-civic-stations bruce-county-civic-stations
+```
+
+Review source changes before running `npm run data:build`, `npm run data:check` and `npm run build`.

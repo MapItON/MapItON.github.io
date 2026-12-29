@@ -12,8 +12,10 @@
     "municipality": "Adelaide-Metcalfe",
     "geographicArea": "Middlesex",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.adelaidemetcalfe.on.ca/services/fire-emergency-services",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Adjala-Tosorontio, Township of",
@@ -122,8 +124,10 @@
     "municipality": "Arran-Elderslie",
     "geographicArea": "Bruce",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.arran-elderslie.ca/living-here/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Ashfield-Colborne-Wawanosh, Township of",
@@ -284,8 +288,10 @@
     "municipality": "Bluewater",
     "geographicArea": "Huron",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.municipalityofbluewater.ca/living-in-bluewater/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Bonfield, Township of",
@@ -382,8 +388,10 @@
     "municipality": "Brockton",
     "geographicArea": "Bruce",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.brockton.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Brockville, City of",
@@ -548,8 +556,10 @@
     "municipality": "Central Huron",
     "geographicArea": "Huron",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.centralhuron.ca/fire-and-emergency-services",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Central Manitoulin, Municipality of",
@@ -1102,8 +1112,10 @@
     "municipality": "Goderich",
     "geographicArea": "Huron",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.goderich.ca/living-here/fire-and-emergency-management/fire-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Gordon/Barrie Island, Municipality of",
@@ -1374,8 +1386,10 @@
     "municipality": "Howick",
     "geographicArea": "Huron",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.howick.ca/living-here/fire-department",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Hudson, Township of",
@@ -1400,8 +1414,10 @@
     "municipality": "Huron East",
     "geographicArea": "Huron",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.huroneast.com/emergency-services/fire-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Huron Shores, Municipality of",
@@ -1416,8 +1432,10 @@
     "municipality": "Huron-Kinloss",
     "geographicArea": "Bruce",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.huronkinloss.com/live-here/fire-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Ignace, Township of",
@@ -1548,8 +1566,10 @@
     "municipality": "Kincardine",
     "geographicArea": "Bruce",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.kincardine.ca/our-services/fire-and-emergency/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "King, Township of",
@@ -1764,8 +1784,10 @@
     "municipality": "Lucan Biddulph",
     "geographicArea": "Middlesex",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.lucanbiddulph.on.ca/municipal-services/fire-services",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Macdonald, Meredith and Aberdeen Additional, Township of",
@@ -1980,8 +2002,10 @@
     "municipality": "Middlesex Centre",
     "geographicArea": "Middlesex",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.middlesexcentre.ca/services/residents/fire-emergency-services",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Midland, Town of",
@@ -2138,8 +2162,10 @@
     "municipality": "Newbury",
     "geographicArea": "Middlesex",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Newmarket, Town of",
@@ -2266,8 +2292,10 @@
     "municipality": "North Huron",
     "geographicArea": "Huron",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.northhuron.ca/living-here/fire-department/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "North Kawartha, Township of",
@@ -2282,16 +2310,20 @@
     "municipality": "North Middlesex",
     "geographicArea": "Middlesex",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.northmiddlesex.on.ca/services/fire-emergency-services",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "North Perth, Municipality of",
     "municipality": "North Perth",
     "geographicArea": "Perth",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.northperth.ca/home-property-roads/emergency-services-and-safety/fire-department/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "North Stormont, Township of",
@@ -2316,8 +2348,10 @@
     "municipality": "Northern Bruce Peninsula",
     "geographicArea": "Bruce",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.northbrucepeninsula.ca/community/fire-emergency-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Norwich, Township of",
@@ -2510,8 +2544,10 @@
     "municipality": "Perth East",
     "geographicArea": "Perth",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.pertheast.ca/municipal-services/fire-department/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Perth South, Township of",
@@ -2762,8 +2798,10 @@
     "municipality": "Saugeen Shores",
     "geographicArea": "Bruce",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.saugeenshores.ca/health-safety-and-community-support/fire-department/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Sault Ste. Marie, City of",
@@ -2882,16 +2920,20 @@
     "municipality": "South Bruce",
     "geographicArea": "Bruce",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.southbruce.ca/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "South Bruce Peninsula, Town of",
     "municipality": "South Bruce Peninsula",
     "geographicArea": "Bruce",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://southbrucepeninsula.com/neighbourhood-services/fire-emergency-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "South Dundas, Municipality of",
@@ -2926,8 +2968,10 @@
     "municipality": "South Huron",
     "geographicArea": "Huron",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.southhuron.ca/services/fire-emergency-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "South River, Village of",
@@ -2972,8 +3016,10 @@
     "municipality": "Southwest Middlesex",
     "geographicArea": "Middlesex",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.southwestmiddlesex.ca/services/fire-services-and-emergency-management",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Southwold, Township of",
@@ -3032,8 +3078,10 @@
     "municipality": "St. Marys",
     "geographicArea": "Perth",
     "tier": "Single Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.townofstmarys.com/home-property-roads/fire-department/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "St. Thomas, City of",
@@ -3074,8 +3122,10 @@
     "municipality": "Stratford",
     "geographicArea": "Perth",
     "tier": "Single Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.stratford.ca/live-here/emergency-services/fire/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Strathroy-Caradoc, Municipality of",
@@ -3174,8 +3224,10 @@
     "municipality": "Thames Centre",
     "geographicArea": "Middlesex",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.thamescentre.on.ca/home-property-and-utilities/fire-services/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "The Archipelago, Township of",
@@ -3472,8 +3524,10 @@
     "municipality": "West Perth",
     "geographicArea": "Perth",
     "tier": "Lower Tier",
-    "status": "not_reviewed",
-    "stationCount": 0
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.westperth.com/resident-services/fire-department/",
+    "reviewedOn": "2026-12-29"
   },
   {
     "officialName": "Westport, Village of",

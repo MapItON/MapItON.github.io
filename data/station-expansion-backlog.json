@@ -29,12 +29,14 @@
     {
       "municipality": "Adelaide-Metcalfe",
       "area": "Middlesex",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 1,
       "candidateProperties": 1,
       "candidateIds": [
         "bps-24331765"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.adelaidemetcalfe.on.ca/services/fire-emergency-services"
     },
     {
       "municipality": "Adjala-Tosorontio",
@@ -164,13 +166,20 @@
     {
       "municipality": "Arran-Elderslie",
       "area": "Bruce",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 3,
       "candidateProperties": 3,
       "candidateIds": [
         "bps-24326425",
         "bps-24326434",
         "bps-24326445"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.arran-elderslie.ca/living-here/fire-and-emergency-services/fire-department/",
+      "reviewNote": "The current municipal roster gives three halls. The 7 December 2026 municipal construction update says work on the replacement Paisley hall is beginning; it is not yet an operating replacement. Retain the current Station 80 at 382 Goldie Street.",
+      "reviewNoteSources": [
+        "https://www.arran-elderslie.ca/living-here/fire-and-emergency-services/fire-department/",
+        "https://www.arran-elderslie.ca/news/posts/construction-moving-forward-on-new-paisley-firehall/"
       ]
     },
     {
@@ -380,14 +389,20 @@
     {
       "municipality": "Bluewater",
       "area": "Huron",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 4,
       "candidateProperties": 4,
       "candidateIds": [
         "bps-24326451",
         "bps-24326465",
         "bps-24326472",
         "bps-24326486"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.municipalityofbluewater.ca/living-in-bluewater/fire-and-emergency-services/",
+      "reviewNote": "Use the department page's Bayfield 4 Municipal Street and Brucefield 25 Mill Road West addresses rather than the incomplete or differing road names in the historical facility report.",
+      "reviewNoteSources": [
+        "https://www.municipalityofbluewater.ca/living-in-bluewater/fire-and-emergency-services/"
       ]
     },
     {
@@ -543,11 +558,18 @@
     {
       "municipality": "Brockton",
       "area": "Bruce",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 1,
       "candidateIds": [
         "bps-24326522"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.brockton.ca/living-here/fire-and-emergency-services/",
+      "reviewNote": "The county civic record places the joint Elmwood hall in Brockton. Publish it once here, not again under West Grey. County data spells the road DIRSTIEN; retain the municipal spelling Dirstein Street South and select the south-side 25 address, not 25 Dirstien Street North.",
+      "reviewNoteSources": [
+        "https://www.brockton.ca/living-here/fire-and-emergency-services/",
+        "https://www.brockton.ca/living-here/about-brockton/communities/elmwood/"
       ]
     },
     {
@@ -767,11 +789,17 @@
     {
       "municipality": "Central Huron",
       "area": "Huron",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 1,
       "candidateProperties": 1,
       "candidateIds": [
         "bps-24326584"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.centralhuron.ca/fire-and-emergency-services",
+      "reviewNote": "The operating Clinton hall is cross-referenced to the municipal facility report, county civic record and department location listing. Neighbouring Goderich and North Huron halls also serve parts of Central Huron but are not duplicated as physical Central Huron stations.",
+      "reviewNoteSources": [
+        "https://www.centralhuron.ca/fire-and-emergency-services"
       ]
     },
     {
@@ -1471,12 +1499,14 @@
     {
       "municipality": "Goderich",
       "area": "Huron",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 1,
       "candidateProperties": 1,
       "candidateIds": [
         "bps-24330665"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.goderich.ca/living-here/fire-and-emergency-management/fire-services/"
     },
     {
       "municipality": "Gordon/Barrie Island",
@@ -1875,12 +1905,14 @@
     {
       "municipality": "Howick",
       "area": "Huron",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 1,
       "candidateProperties": 1,
       "candidateIds": [
         "bps-24332439"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.howick.ca/living-here/fire-department"
     },
     {
       "municipality": "Hudson",
@@ -1911,14 +1943,16 @@
     {
       "municipality": "Huron East",
       "area": "Huron",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 3,
       "candidateProperties": 3,
       "candidateIds": [
         "bps-24326913",
         "bps-24326919",
         "bps-24326935"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.huroneast.com/emergency-services/fire-services/"
     },
     {
       "municipality": "Huron Shores",
@@ -1935,12 +1969,18 @@
     {
       "municipality": "Huron-Kinloss",
       "area": "Bruce",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-28846966",
         "bps-24332458"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.huronkinloss.com/live-here/fire-and-emergency-services/fire-services/",
+      "reviewNote": "The municipal page gives both current hall addresses. Lucknow also serves part of Ashfield-Colborne-Wawanosh; list the physical hall once, not once per service municipality.",
+      "reviewNoteSources": [
+        "https://www.huronkinloss.com/live-here/fire-and-emergency-services/fire-services/"
       ]
     },
     {
@@ -2129,10 +2169,12 @@
     {
       "municipality": "Kincardine",
       "area": "Bruce",
-      "status": "station_source_needed",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 0,
-      "candidateIds": []
+      "candidateIds": [],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.kincardine.ca/our-services/fire-and-emergency/"
     },
     {
       "municipality": "King",
@@ -2443,13 +2485,15 @@
     {
       "municipality": "Lucan Biddulph",
       "area": "Middlesex",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-24369277",
         "bps-24369296"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.lucanbiddulph.on.ca/municipal-services/fire-services"
     },
     {
       "municipality": "Macdonald, Meredith and Aberdeen Additional",
@@ -2716,8 +2760,8 @@
     {
       "municipality": "Middlesex Centre",
       "area": "Middlesex",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 5,
       "candidateProperties": 5,
       "candidateIds": [
         "bps-24327084",
@@ -2725,7 +2769,9 @@
         "bps-24327087",
         "bps-24327089",
         "bps-24327094"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.middlesexcentre.ca/services/residents/fire-emergency-services"
     },
     {
       "municipality": "Midland",
@@ -2965,10 +3011,12 @@
     {
       "municipality": "Newbury",
       "area": "Middlesex",
-      "status": "station_source_needed",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 1,
       "candidateProperties": 0,
-      "candidateIds": []
+      "candidateIds": [],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
     },
     {
       "municipality": "Newmarket",
@@ -3161,13 +3209,19 @@
     {
       "municipality": "North Huron",
       "area": "Huron",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 3,
       "candidateIds": [
         "bps-24369670",
         "bps-24898037",
         "bps-24369664"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.northhuron.ca/living-here/fire-department/",
+      "reviewNote": "The current department lists Wingham and Blyth. It also serves neighbouring municipalities, but the two physical halls are not duplicated for those service areas. Addresses are cross-referenced to the municipal facility report and current county civic records.",
+      "reviewNoteSources": [
+        "https://www.northhuron.ca/living-here/fire-department/"
       ]
     },
     {
@@ -3181,24 +3235,32 @@
     {
       "municipality": "North Middlesex",
       "area": "Middlesex",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-24327141",
         "bps-24327157"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.northmiddlesex.on.ca/services/fire-emergency-services"
     },
     {
       "municipality": "North Perth",
       "area": "Perth",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 3,
       "candidateProperties": 3,
       "candidateIds": [
         "bps-24327166",
         "bps-24327165",
         "bps-24327178"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.northperth.ca/home-property-roads/emergency-services-and-safety/fire-department/",
+      "reviewNote": "The current municipal station list gives Monkton as 215 Nelson Street; the historical facility report's 209 Nelson Street is not used.",
+      "reviewNoteSources": [
+        "https://www.northperth.ca/home-property-roads/emergency-services-and-safety/fire-department/"
       ]
     },
     {
@@ -3230,12 +3292,18 @@
     {
       "municipality": "Northern Bruce Peninsula",
       "area": "Bruce",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-24327189",
         "bps-24327195"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.northbrucepeninsula.ca/community/fire-emergency-services/",
+      "reviewNote": "The current department page identifies Station 10 Tobermory and Station 20 Lion’s Head. Their addresses are cross-referenced to the municipal 2024 facility report and county civic records.",
+      "reviewNoteSources": [
+        "https://www.northbrucepeninsula.ca/community/fire-emergency-services/"
       ]
     },
     {
@@ -3554,10 +3622,12 @@
     {
       "municipality": "Perth East",
       "area": "Perth",
-      "status": "station_source_needed",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 3,
       "candidateProperties": 0,
-      "candidateIds": []
+      "candidateIds": [],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.pertheast.ca/municipal-services/fire-department/"
     },
     {
       "municipality": "Perth South",
@@ -3888,13 +3958,15 @@
     {
       "municipality": "Saugeen Shores",
       "area": "Bruce",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-24331572",
         "bps-24331584"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.saugeenshores.ca/health-safety-and-community-support/fire-department/"
     },
     {
       "municipality": "Sault Ste. Marie",
@@ -4052,24 +4124,28 @@
     {
       "municipality": "South Bruce",
       "area": "Bruce",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-25400003",
         "bps-25400011"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.southbruce.ca/fire-and-emergency-services/"
     },
     {
       "municipality": "South Bruce Peninsula",
       "area": "Bruce",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-24331637",
         "bps-24331644"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://southbrucepeninsula.com/neighbourhood-services/fire-emergency-services/"
     },
     {
       "municipality": "South Dundas",
@@ -4117,13 +4193,19 @@
     {
       "municipality": "South Huron",
       "area": "Huron",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 3,
       "candidateIds": [
         "bps-24327287",
         "bps-24327290",
         "bps-24327289"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.southhuron.ca/services/fire-emergency-services/",
+      "reviewNote": "The current department page explicitly lists two response stations, Exeter and Dashwood. The historical Huron Park fire-station property is not part of that current roster and is excluded. Addresses are cross-referenced to the municipal facility report and current county civic records.",
+      "reviewNoteSources": [
+        "https://www.southhuron.ca/services/fire-emergency-services/"
       ]
     },
     {
@@ -4190,10 +4272,12 @@
     {
       "municipality": "Southwest Middlesex",
       "area": "Middlesex",
-      "status": "station_source_needed",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 0,
-      "candidateIds": []
+      "candidateIds": [],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.southwestmiddlesex.ca/services/fire-services-and-emergency-management"
     },
     {
       "municipality": "Southwold",
@@ -4277,12 +4361,14 @@
     {
       "municipality": "St. Marys",
       "area": "Perth",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 1,
       "candidateProperties": 1,
       "candidateIds": [
         "bps-24331676"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.townofstmarys.com/home-property-roads/fire-department/"
     },
     {
       "municipality": "St. Thomas",
@@ -4336,13 +4422,15 @@
     {
       "municipality": "Stratford",
       "area": "Perth",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-24323303",
         "bps-24323304"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.stratford.ca/live-here/emergency-services/fire/"
     },
     {
       "municipality": "Strathroy-Caradoc",
@@ -4354,6 +4442,11 @@
         "bps-24897566",
         "bps-24897558",
         "bps-24897567"
+      ],
+      "reviewNote": "Do not publish until Station 1 is reconciled: the current municipal page and county directory give 220 East Centre Street, while the municipal facility report and 2023 insurance recognition record give 23 Zimmerman Street. NRCan returns 220 Front Street East for both Centre Street query variants; that different street is rejected. Mount Brydges also differs between 688 on the current page and 686 in the historical facility report. Keep all three draft stations pending rather than claim a complete reviewed municipality.",
+      "reviewNoteSources": [
+        "https://www.strathroy-caradoc.ca/living-in-strathroy-caradoc/emergency-services/strathroy-caradoc-fire-department/",
+        "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
       ]
     },
     {
@@ -4463,13 +4556,15 @@
     {
       "municipality": "Thames Centre",
       "area": "Middlesex",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 2,
       "candidateProperties": 2,
       "candidateIds": [
         "bps-24327355",
         "bps-24327364"
-      ]
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.thamescentre.on.ca/home-property-and-utilities/fire-services/"
     },
     {
       "municipality": "The Archipelago",
@@ -5042,9 +5137,11 @@
       ],
       "reviewedOn": "2026-12-23",
       "source": "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf",
-      "reviewNote": "West Grey also participates in joint Elmwood Fire Department coverage. Reconcile that hall with Brockton using its physical location; do not duplicate it as a second West Grey point.",
+      "reviewNote": "West Grey participates in the joint Elmwood Fire Department. The Bruce County civic record places 25 Dirstien Street South in Brockton, matching Brockton’s published Elmwood hall address (Dirstein spelling). The shared physical hall is published once under Brockton, separately from West Grey’s three physical halls.",
       "reviewNoteSources": [
-        "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf"
+        "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf",
+        "https://www.brockton.ca/living-here/about-brockton/communities/elmwood/",
+        "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3"
       ]
     },
     {
@@ -5079,11 +5176,18 @@
     {
       "municipality": "West Perth",
       "area": "Perth",
-      "status": "facility_candidates_found",
-      "listedStations": 0,
+      "status": "station_list_reviewed",
+      "listedStations": 1,
       "candidateProperties": 1,
       "candidateIds": [
         "bps-27450505"
+      ],
+      "reviewedOn": "2026-12-29",
+      "source": "https://www.westperth.com/resident-services/fire-department/",
+      "reviewNote": "The department web page gives 160 Wellington Street, but the municipal 2025 Spring Newsletter explicitly distinguishes the municipal office at 160 from the firehall at 170. Current county NG911 records identify 170 as West Perth Fire Department and 160 as West Perth Municipal Office. Publish the physical hall at 170, consistent with the municipal facility report.",
+      "reviewNoteSources": [
+        "https://www.westperth.com/resident-services/fire-department/",
+        "https://www.westperth.com/media/vzbiex2l/2025-spring-newsletter.pdf"
       ]
     },
     {

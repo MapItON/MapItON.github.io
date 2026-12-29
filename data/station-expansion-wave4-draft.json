@@ -1,0 +1,1403 @@
+[
+  {
+    "city": "North Perth",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "operator": "North Perth Fire Department",
+    "source": "https://www.northperth.ca/home-property-roads/emergency-services-and-safety/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "atwood",
+        "name": "Atwood Fire Station",
+        "address": "141 Arthur Street",
+        "locality": "Atwood",
+        "addressKeyword": "ARTHUR",
+        "point": {
+          "file": "perth-wave4-civic.geojson",
+          "id": 534319,
+          "expectedProperties": {
+            "Full_AddNum": "141",
+            "Full_Add": "141 ARTHUR STREET WEST ATWOOD",
+            "Unit": null,
+            "Inc_Muni": "North Perth"
+          }
+        },
+        "coordinateSource": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "listowel",
+        "name": "Listowel Fire Station",
+        "address": "620 Wallace Avenue South",
+        "locality": "Listowel",
+        "addressKeyword": "WALLACE",
+        "point": {
+          "file": "perth-wave4-civic.geojson",
+          "id": 546991,
+          "expectedProperties": {
+            "Full_AddNum": "620",
+            "Full_Add": "620 WALLACE AVENUE SOUTH",
+            "Unit": null,
+            "Inc_Muni": "North Perth"
+          }
+        },
+        "coordinateSource": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "monkton",
+        "name": "Monkton Fire Station",
+        "address": "215 Nelson Street",
+        "locality": "Monkton",
+        "addressKeyword": "NELSON",
+        "point": {
+          "file": "perth-wave4-civic.geojson",
+          "id": 534590,
+          "expectedProperties": {
+            "Full_AddNum": "215",
+            "Full_Add": "215 NELSON STREET",
+            "Unit": null,
+            "Inc_Muni": "North Perth"
+          }
+        },
+        "coordinateSource": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ],
+    "reviewNote": "The current municipal station list gives Monkton as 215 Nelson Street; the historical facility report's 209 Nelson Street is not used."
+  },
+  {
+    "city": "Perth East",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "operator": "Perth East Fire Department",
+    "source": "https://www.pertheast.ca/municipal-services/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "milverton",
+        "name": "Milverton Fire Station",
+        "address": "21 Yost Court",
+        "locality": "Milverton",
+        "addressKeyword": "YOST",
+        "point": {
+          "file": "perth-wave4-civic.geojson",
+          "id": 547446,
+          "expectedProperties": {
+            "Full_AddNum": "21",
+            "Full_Add": "21 YOST COURT",
+            "Unit": null,
+            "Inc_Muni": "Perth East"
+          }
+        },
+        "coordinateSource": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "sebringville",
+        "name": "Sebringville Fire Station",
+        "address": "66 Road 130",
+        "locality": "Sebringville",
+        "addressKeyword": "130",
+        "point": {
+          "file": "perth-wave4-civic.geojson",
+          "id": 539805,
+          "expectedProperties": {
+            "Full_AddNum": "66",
+            "Full_Add": "66 ROAD 130",
+            "Unit": null,
+            "Inc_Muni": "Perth East"
+          }
+        },
+        "coordinateSource": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "shakespeare",
+        "name": "Shakespeare Fire Station",
+        "address": "2174 Line 34",
+        "locality": "Shakespeare",
+        "addressKeyword": "34",
+        "point": {
+          "file": "perth-wave4-civic.geojson",
+          "id": 533051,
+          "expectedProperties": {
+            "Full_AddNum": "2174",
+            "Full_Add": "2174 LINE 34",
+            "Unit": null,
+            "Inc_Muni": "Perth East"
+          }
+        },
+        "coordinateSource": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "West Perth",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "operator": "West Perth Fire Department",
+    "source": "https://www.westperth.com/resident-services/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "mitchell",
+        "name": "Mitchell Fire Station",
+        "address": "170 Wellington Street",
+        "locality": "Mitchell",
+        "addressKeyword": "WELLINGTON",
+        "point": {
+          "file": "west-perth-wave4-address-review.geojson",
+          "id": 548799,
+          "expectedProperties": {
+            "Full_AddNum": "170",
+            "Full_Add": "170 WELLINGTON STREET",
+            "Addtl_Loc": "West Perth Fire Department",
+            "Inc_Muni": "West Perth"
+          }
+        },
+        "coordinateSource": "https://services3.arcgis.com/FkQ7EeWcZFoXIXH7/arcgis/rest/services/NG911_Addresses_and_Roads_Public_View/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ],
+    "reviewNote": "The department web page gives 160 Wellington Street, but the municipal 2025 Spring Newsletter explicitly distinguishes the municipal office at 160 from the firehall at 170. Current county NG911 records identify 170 as West Perth Fire Department and 160 as West Perth Municipal Office. Publish the physical hall at 170, consistent with the municipal facility report.",
+    "reviewSources": [
+      "https://www.westperth.com/media/vzbiex2l/2025-spring-newsletter.pdf"
+    ]
+  },
+  {
+    "city": "Stratford",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "operator": "Stratford Fire Department",
+    "source": "https://www.stratford.ca/live-here/emergency-services/fire/",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "1",
+        "address": "388 Erie Street",
+        "locality": "Stratford",
+        "addressKeyword": "ERIE"
+      },
+      {
+        "number": "2",
+        "address": "44 McCarthy Road",
+        "locality": "Stratford",
+        "addressKeyword": "MCCARTHY"
+      }
+    ]
+  },
+  {
+    "city": "St. Marys",
+    "area": "Perth",
+    "areaLabel": "Perth County, Stratford and St. Marys",
+    "operator": "St. Marys Fire Department",
+    "source": "https://www.townofstmarys.com/home-property-roads/fire-department/",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "main",
+        "name": "St. Marys Fire Station",
+        "address": "172 James Street South",
+        "locality": "St. Marys",
+        "addressKeyword": "JAMES"
+      }
+    ]
+  },
+  {
+    "city": "Adelaide-Metcalfe",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.adelaidemetcalfe.on.ca/services/fire-emergency-services",
+    "operator": "Adelaide Metcalfe Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "stations": [
+      {
+        "number": "kerwood",
+        "name": "Kerwood Fire Station",
+        "locality": "Kerwood",
+        "address": "27817 Kerwood Road",
+        "addressKeyword": "KERWOOD",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 29568,
+          "expectedProperties": {
+            "MUNNUMBER": "27817",
+            "STREET_NAM": "KERWOOD",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "27817 KERWOOD RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Lucan Biddulph",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.lucanbiddulph.on.ca/municipal-services/fire-services",
+    "operator": "Lucan Biddulph Fire Services",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "stations": [
+      {
+        "number": "lucan",
+        "name": "Lucan Fire Station",
+        "locality": "Lucan",
+        "address": "216 Main Street",
+        "addressKeyword": "MAIN",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 27590,
+          "expectedProperties": {
+            "MUNNUMBER": "216",
+            "STREET_NAM": "MAIN",
+            "STREET_TYP": "ST",
+            "FULLADDRES": "216 MAIN ST"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "granton",
+        "name": "Granton Fire Station",
+        "locality": "Granton",
+        "address": "511 Station Street",
+        "addressKeyword": "STATION",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 27028,
+          "expectedProperties": {
+            "MUNNUMBER": "511",
+            "STREET_NAM": "STATION",
+            "STREET_TYP": "ST",
+            "FULLADDRES": "511 STATION ST"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Middlesex Centre",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.middlesexcentre.ca/services/residents/fire-emergency-services",
+    "operator": "Middlesex Centre Fire Services",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "stations": [
+      {
+        "number": "arva",
+        "name": "Arva Fire Station",
+        "locality": "Arva",
+        "address": "14352 Medway Road",
+        "addressKeyword": "MEDWAY",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 1770,
+          "expectedProperties": {
+            "MUNNUMBER": "14352",
+            "STREET_NAM": "MEDWAY",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "14352 MEDWAY RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "bryanston",
+        "name": "Bryanston Fire Station",
+        "locality": "Bryanston",
+        "address": "15321 Plover Mills Road",
+        "addressKeyword": "PLOVER",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 2064,
+          "expectedProperties": {
+            "MUNNUMBER": "15321",
+            "STREET_NAM": "PLOVER MILLS",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "15321 PLOVER MILLS RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "coldstream",
+        "name": "Coldstream Fire Station",
+        "locality": "Coldstream",
+        "address": "10227 Ilderton Road",
+        "addressKeyword": "ILDERTON",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 3784,
+          "expectedProperties": {
+            "MUNNUMBER": "10227",
+            "STREET_NAM": "ILDERTON",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "10227 ILDERTON RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "delaware",
+        "name": "Delaware Fire Station",
+        "locality": "Delaware",
+        "address": "11563 Longwoods Road",
+        "addressKeyword": "LONGWOODS",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 3079,
+          "expectedProperties": {
+            "MUNNUMBER": "11563",
+            "STREET_NAM": "LONGWOODS",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "11563 LONGWOODS RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "ilderton",
+        "name": "Ilderton Fire Station",
+        "locality": "Ilderton",
+        "address": "22531 Hyde Park Road",
+        "addressKeyword": "HYDE PARK",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 6377,
+          "expectedProperties": {
+            "MUNNUMBER": "22531",
+            "STREET_NAM": "HYDE PARK",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "22531 HYDE PARK RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "North Middlesex",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.northmiddlesex.on.ca/services/fire-emergency-services",
+    "operator": "North Middlesex Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "stations": [
+      {
+        "number": "ailsa-craig",
+        "name": "Ailsa Craig Fire Station",
+        "locality": "Ailsa Craig",
+        "address": "159 William Street",
+        "addressKeyword": "WILLIAM"
+      },
+      {
+        "number": "parkhill",
+        "name": "Parkhill Fire Station",
+        "locality": "Parkhill",
+        "address": "194 Parkhill Main Street",
+        "addressKeyword": "MAIN",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 24786,
+          "expectedProperties": {
+            "MUNNUMBER": "194",
+            "STREET_NAM": "PARKHILL MAIN",
+            "STREET_TYP": "ST",
+            "FULLADDRES": "194 PARKHILL MAIN ST"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Southwest Middlesex",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.southwestmiddlesex.ca/services/fire-services-and-emergency-management",
+    "operator": "Southwest Middlesex Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "stations": [
+      {
+        "number": "glencoe",
+        "name": "Glencoe Fire Station",
+        "locality": "Glencoe",
+        "address": "71 Main Street",
+        "addressKeyword": "MAIN",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 14889,
+          "expectedProperties": {
+            "MUNNUMBER": "71",
+            "STREET_NAM": "MAIN",
+            "STREET_TYP": "ST",
+            "FULLADDRES": "71 MAIN ST"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "wardsville",
+        "name": "Wardsville Fire Station",
+        "locality": "Wardsville",
+        "address": "1784 Longwoods Road",
+        "addressKeyword": "LONGWOODS",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 14890,
+          "expectedProperties": {
+            "MUNNUMBER": "1784",
+            "STREET_NAM": "LONGWOODS",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "1784 LONGWOODS RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Strathroy-Caradoc",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.strathroy-caradoc.ca/living-in-strathroy-caradoc/emergency-services/strathroy-caradoc-fire-department/",
+    "operator": "Strathroy-Caradoc Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "reviewNote": "The current municipal contact list and county station directory give Station 1 as 220 East Centre Street and Mount Brydges as 688 Bowan Street. Historical facility/insurance records give 23 Zimmerman Street and 686 Bowan Street; those alternate addresses are not published.",
+    "stations": [
+      {
+        "number": "1",
+        "name": "Strathroy Fire Station",
+        "locality": "Strathroy",
+        "address": "220 East Centre Street",
+        "addressKeyword": "CENTRE",
+        "geocodeQuery": "220 Centre Street East, Strathroy, Ontario"
+      },
+      {
+        "number": "2",
+        "name": "Mount Brydges Fire Station",
+        "locality": "Mount Brydges",
+        "address": "688 Bowan Street",
+        "addressKeyword": "BOWAN",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 22861,
+          "expectedProperties": {
+            "MUNNUMBER": "688",
+            "STREET_NAM": "BOWAN",
+            "STREET_TYP": "ST",
+            "FULLADDRES": "688 BOWAN ST  "
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "3",
+        "name": "Melbourne Fire Station",
+        "locality": "Melbourne",
+        "address": "21912 Melbourne Road",
+        "addressKeyword": "MELBOURNE",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 21589,
+          "expectedProperties": {
+            "MUNNUMBER": "21912",
+            "STREET_NAM": "MELBOURNE",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "21912 MELBOURNE RD  "
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Thames Centre",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.thamescentre.on.ca/home-property-and-utilities/fire-services/",
+    "operator": "Thames Centre Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "stations": [
+      {
+        "number": "1",
+        "name": "Dorchester Fire Station",
+        "locality": "Dorchester",
+        "address": "2156 Dorchester Road",
+        "addressKeyword": "DORCHESTER",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 10131,
+          "expectedProperties": {
+            "MUNNUMBER": "2156",
+            "STREET_NAM": "DORCHESTER",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "2156 DORCHESTER RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "2",
+        "name": "Thorndale Fire Station",
+        "locality": "Thorndale",
+        "address": "17198 Thorndale Road",
+        "addressKeyword": "THORNDALE",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 9605,
+          "expectedProperties": {
+            "MUNNUMBER": "17198",
+            "STREET_NAM": "THORNDALE",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "17198 THORNDALE RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Newbury",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "source": "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations",
+    "operator": "Newbury Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewSources": [
+      "https://www.middlesex.ca/departments/emergency-services/fire/fire-stations"
+    ],
+    "stations": [
+      {
+        "number": "main",
+        "name": "Newbury Fire Station",
+        "locality": "Newbury",
+        "address": "22902 Hagerty Road",
+        "addressKeyword": "HAGERTY",
+        "point": {
+          "file": "middlesex-wave4-civic.geojson",
+          "id": 26882,
+          "expectedProperties": {
+            "MUNNUMBER": "22902",
+            "STREET_NAM": "HAGERTY",
+            "STREET_TYP": "RD",
+            "FULLADDRES": "22902 HAGERTY RD"
+          }
+        },
+        "coordinateSource": "https://services.arcgis.com/vhh9rYcMiBEBPGYb/arcgis/rest/services/mc_address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Bluewater",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.municipalityofbluewater.ca/living-in-bluewater/fire-and-emergency-services/",
+    "operator": "Bluewater Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "Use the department page's Bayfield 4 Municipal Street and Brucefield 25 Mill Road West addresses rather than the incomplete or differing road names in the historical facility report.",
+    "stations": [
+      {
+        "number": "bayfield",
+        "name": "Bayfield Fire Station",
+        "locality": "Bayfield",
+        "address": "4 Municipal Street",
+        "addressKeyword": "MUNICIPAL",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 9072,
+          "expectedProperties": {
+            "FullAddress": "4 MUNICIPAL ROAD",
+            "StreetNumber": "4",
+            "Mun": "Bluewater",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "brucefield",
+        "name": "Brucefield Fire Station",
+        "locality": "Brucefield",
+        "address": "25 Mill Road West",
+        "addressKeyword": "MILL",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 7433,
+          "expectedProperties": {
+            "FullAddress": "25 MILL ROAD WEST",
+            "StreetNumber": "25",
+            "Mun": "Bluewater",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "hensall",
+        "name": "Hensall Fire Station",
+        "locality": "Hensall",
+        "address": "103 Queen Street",
+        "addressKeyword": "QUEEN",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 6565,
+          "expectedProperties": {
+            "FullAddress": "103 QUEEN STREET",
+            "StreetNumber": "103",
+            "Mun": "Bluewater",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "zurich",
+        "name": "Zurich Fire Station",
+        "locality": "Zurich",
+        "address": "19 Mill Avenue",
+        "addressKeyword": "MILL",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 32882,
+          "expectedProperties": {
+            "FullAddress": "19 MILL AVENUE",
+            "StreetNumber": "19",
+            "Mun": "Bluewater",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "South Huron",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.southhuron.ca/services/fire-emergency-services/",
+    "operator": "South Huron Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "The current department page explicitly lists two response stations, Exeter and Dashwood. The historical Huron Park fire-station property is not part of that current roster and is excluded. Addresses are cross-referenced to the municipal facility report and current county civic records.",
+    "stations": [
+      {
+        "number": "exeter",
+        "name": "Exeter Fire Station",
+        "locality": "Exeter",
+        "address": "55 William Street",
+        "addressKeyword": "WILLIAM",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 1481,
+          "expectedProperties": {
+            "FullAddress": "55 WILLIAM STREET",
+            "StreetNumber": "55",
+            "Mun": "South Huron",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "dashwood",
+        "name": "Dashwood Fire Station",
+        "locality": "Dashwood",
+        "address": "145 Roland Street",
+        "addressKeyword": "ROLAND",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 1005,
+          "expectedProperties": {
+            "FullAddress": "145 ROLAND STREET",
+            "StreetNumber": "145",
+            "Mun": "South Huron",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Huron East",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.huroneast.com/emergency-services/fire-services/",
+    "operator": "Huron East Fire Department",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "brussels",
+        "name": "Brussels Fire Station",
+        "locality": "Brussels",
+        "address": "51 CN Road",
+        "addressKeyword": "CN",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 20759,
+          "expectedProperties": {
+            "FullAddress": "51 CN ROAD",
+            "StreetNumber": "51",
+            "Mun": "Huron East",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "ethel",
+        "name": "Ethel Fire Station",
+        "locality": "Ethel",
+        "address": "44358 Brandon Road",
+        "addressKeyword": "BRANDON",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 30150,
+          "expectedProperties": {
+            "FullAddress": "44358 BRANDON ROAD",
+            "StreetNumber": "44358",
+            "Mun": "Huron East",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "seaforth",
+        "name": "Seaforth Fire Station",
+        "locality": "Seaforth",
+        "address": "31 Birch Street",
+        "addressKeyword": "BIRCH",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 19525,
+          "expectedProperties": {
+            "FullAddress": "31 BIRCH STREET",
+            "StreetNumber": "31",
+            "Mun": "Huron East",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "North Huron",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.northhuron.ca/living-here/fire-department/",
+    "operator": "Fire Department of North Huron",
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "The current department lists Wingham and Blyth. It also serves neighbouring municipalities, but the two physical halls are not duplicated for those service areas. Addresses are cross-referenced to the municipal facility report and current county civic records.",
+    "stations": [
+      {
+        "number": "wingham",
+        "name": "Wingham Fire Station",
+        "locality": "Wingham",
+        "address": "369 Josephine Street",
+        "addressKeyword": "JOSEPHINE",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 23871,
+          "expectedProperties": {
+            "FullAddress": "369 JOSEPHINE STREET",
+            "StreetNumber": "369",
+            "Mun": "North Huron",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "blyth",
+        "name": "Blyth Fire Station",
+        "locality": "Blyth",
+        "address": "685 Queen Street",
+        "addressKeyword": "QUEEN",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 35305,
+          "expectedProperties": {
+            "FullAddress": "685 QUEEN STREET",
+            "StreetNumber": "685",
+            "Mun": "North Huron",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Howick",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.howick.ca/living-here/fire-department",
+    "operator": "Howick Township Fire Department",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "gorrie",
+        "name": "Gorrie Fire Station",
+        "locality": "Gorrie",
+        "address": "2005 Nelson Street",
+        "addressKeyword": "NELSON",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 22731,
+          "expectedProperties": {
+            "FullAddress": "2005 NELSON STREET NORTH",
+            "StreetNumber": "2005",
+            "Mun": "Howick",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Goderich",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.goderich.ca/living-here/fire-and-emergency-management/fire-services/",
+    "operator": "Goderich Fire Department",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "main",
+        "name": "Goderich Fire Station",
+        "locality": "Goderich",
+        "address": "248 Suncoast Drive East",
+        "addressKeyword": "SUNCOAST",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 10279,
+          "expectedProperties": {
+            "FullAddress": "248 SUNCOAST DRIVE EAST",
+            "StreetNumber": "248",
+            "Mun": "Goderich",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Central Huron",
+    "area": "Huron",
+    "areaLabel": "Huron County",
+    "source": "https://www.centralhuron.ca/fire-and-emergency-services",
+    "operator": "Central Huron Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "The operating Clinton hall is cross-referenced to the municipal facility report, county civic record and department location listing. Neighbouring Goderich and North Huron halls also serve parts of Central Huron but are not duplicated as physical Central Huron stations.",
+    "stations": [
+      {
+        "number": "clinton",
+        "name": "Clinton Fire Station",
+        "locality": "Clinton",
+        "address": "401 Beech Street",
+        "addressKeyword": "BEECH",
+        "point": {
+          "file": "huron-wave4-civic.geojson",
+          "id": 15016,
+          "expectedProperties": {
+            "FullAddress": "401 BEECH STREET",
+            "StreetNumber": "401",
+            "Mun": "Central Huron",
+            "Status": null
+          }
+        },
+        "coordinateSource": "https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Municipal_911_Address/FeatureServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Arran-Elderslie",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.arran-elderslie.ca/living-here/fire-and-emergency-services/fire-department/",
+    "operator": "Arran-Elderslie Fire and Emergency Services",
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "The current municipal roster gives three halls. The 7 December 2026 municipal construction update says work on the replacement Paisley hall is beginning; it is not yet an operating replacement. Retain the current Station 80 at 382 Goldie Street.",
+    "stations": [
+      {
+        "number": "90",
+        "name": "Chesley Fire Station",
+        "locality": "Chesley",
+        "address": "211 1st Avenue North",
+        "addressKeyword": "AVE",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 11933,
+          "expectedProperties": {
+            "CivicAddress": "211 1ST AVE N",
+            "Municipality": "Arran-Elderslie",
+            "AddrNum": "211",
+            "RoadName": "1ST AVE N",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "80",
+        "name": "Paisley Fire Station",
+        "locality": "Paisley",
+        "address": "382 Goldie Street",
+        "addressKeyword": "GOLDIE",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 12927,
+          "expectedProperties": {
+            "CivicAddress": "382 GOLDIE ST",
+            "Municipality": "Arran-Elderslie",
+            "AddrNum": "382",
+            "RoadName": "GOLDIE ST",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "70",
+        "name": "Tara Fire Station",
+        "locality": "Tara",
+        "address": "72 Yonge Street North",
+        "addressKeyword": "YONGE",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 13859,
+          "expectedProperties": {
+            "CivicAddress": "72 YONGE ST N",
+            "Municipality": "Arran-Elderslie",
+            "AddrNum": "72",
+            "RoadName": "YONGE ST N",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      }
+    ],
+    "reviewSources": [
+      "https://www.arran-elderslie.ca/news/posts/construction-moving-forward-on-new-paisley-firehall/"
+    ]
+  },
+  {
+    "city": "Brockton",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.brockton.ca/living-here/fire-and-emergency-services/",
+    "operator": "Brockton Fire Department",
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "The county civic record places the joint Elmwood hall in Brockton. Publish it once here, not again under West Grey. County data spells the road DIRSTIEN; retain the municipal spelling Dirstein Street South and select the south-side 25 address, not 25 Dirstien Street North.",
+    "stations": [
+      {
+        "number": "walkerton",
+        "name": "Walkerton Fire Station",
+        "locality": "Walkerton",
+        "address": "510 Napier Street East",
+        "addressKeyword": "NAPIER",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 16705,
+          "expectedProperties": {
+            "CivicAddress": "510 NAPIER ST E",
+            "Municipality": "Brockton",
+            "AddrNum": "510",
+            "RoadName": "NAPIER ST E",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "elmwood",
+        "name": "Elmwood Fire Station",
+        "locality": "Elmwood",
+        "address": "25 Dirstein Street South",
+        "addressKeyword": "DIRST",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 15893,
+          "expectedProperties": {
+            "CivicAddress": "25 DIRSTIEN ST S",
+            "Municipality": "Brockton",
+            "AddrNum": "25",
+            "RoadName": "DIRSTIEN ST S",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      }
+    ],
+    "reviewSources": [
+      "https://www.brockton.ca/living-here/about-brockton/communities/elmwood/"
+    ]
+  },
+  {
+    "city": "Huron-Kinloss",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.huronkinloss.com/live-here/fire-and-emergency-services/fire-services/",
+    "operator": "Huron-Kinloss Fire and Emergency Services",
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "The municipal page gives both current hall addresses. Lucknow also serves part of Ashfield-Colborne-Wawanosh; list the physical hall once, not once per service municipality.",
+    "stations": [
+      {
+        "number": "lucknow",
+        "name": "Lucknow Fire Station",
+        "locality": "Lucknow",
+        "address": "725 Campbell Street",
+        "addressKeyword": "CAMPBELL",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 810,
+          "expectedProperties": {
+            "CivicAddress": "725 CAMPBELL ST",
+            "Municipality": "Huron-Kinloss",
+            "AddrNum": "725",
+            "RoadName": "CAMPBELL ST",
+            "Unit": null
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "ripley",
+        "name": "Ripley Fire Station",
+        "locality": "Ripley",
+        "address": "74 Huron Street",
+        "addressKeyword": "HURON",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 24933,
+          "expectedProperties": {
+            "CivicAddress": "74 HURON ST",
+            "Municipality": "Huron-Kinloss",
+            "AddrNum": "74",
+            "RoadName": "HURON ST",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Kincardine",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.kincardine.ca/our-services/fire-and-emergency/",
+    "operator": "Kincardine Fire and Emergency Services",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "11",
+        "name": "Tiverton Fire Station",
+        "locality": "Tiverton",
+        "address": "15 McLaren Street",
+        "addressKeyword": "MCLAREN",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 30753,
+          "expectedProperties": {
+            "CivicAddress": "15 MCLAREN ST",
+            "Municipality": "Kincardine",
+            "AddrNum": "15",
+            "RoadName": "MCLAREN ST",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "12",
+        "name": "Kincardine Fire Station",
+        "locality": "Kincardine",
+        "address": "127 Mahood Johnston Drive",
+        "addressKeyword": "MAHOOD",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 29258,
+          "expectedProperties": {
+            "CivicAddress": "127 MAHOOD-JOHNSTON DR",
+            "Municipality": "Kincardine",
+            "AddrNum": "127",
+            "RoadName": "MAHOOD-JOHNSTON DR",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Northern Bruce Peninsula",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.northbrucepeninsula.ca/community/fire-emergency-services/",
+    "operator": "Northern Bruce Peninsula Fire and Emergency Services",
+    "reviewedOn": "2026-12-29",
+    "reviewNote": "The current department page identifies Station 10 Tobermory and Station 20 Lion’s Head. Their addresses are cross-referenced to the municipal 2024 facility report and county civic records.",
+    "stations": [
+      {
+        "number": "10",
+        "name": "Tobermory Fire Station",
+        "locality": "Tobermory",
+        "address": "7 Nicholas Street",
+        "addressKeyword": "NICHOLAS",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 35875,
+          "expectedProperties": {
+            "CivicAddress": "7 NICHOLAS ST",
+            "Municipality": "Northern Bruce Peninsula",
+            "AddrNum": "7",
+            "RoadName": "NICHOLAS ST",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "20",
+        "name": "Lion’s Head Fire Station",
+        "locality": "Lion’s Head",
+        "address": "90 Main Street",
+        "addressKeyword": "MAIN",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 33194,
+          "expectedProperties": {
+            "CivicAddress": "90 MAIN ST",
+            "Municipality": "Northern Bruce Peninsula",
+            "AddrNum": "90",
+            "RoadName": "MAIN ST",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Saugeen Shores",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.saugeenshores.ca/health-safety-and-community-support/fire-department/",
+    "operator": "Saugeen Shores Fire Department",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "southampton",
+        "name": "Southampton Fire Station",
+        "locality": "Southampton",
+        "address": "50 Victoria Street South",
+        "addressKeyword": "VICTORIA",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 41305,
+          "expectedProperties": {
+            "CivicAddress": "50 VICTORIA ST S",
+            "Municipality": "Saugeen Shores",
+            "AddrNum": "50",
+            "RoadName": "VICTORIA ST S",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "port-elgin",
+        "name": "Port Elgin Fire Station",
+        "locality": "Port Elgin",
+        "address": "612 Emma Street",
+        "addressKeyword": "EMMA",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 37886,
+          "expectedProperties": {
+            "CivicAddress": "612 EMMA ST",
+            "Municipality": "Saugeen Shores",
+            "AddrNum": "612",
+            "RoadName": "EMMA ST",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "South Bruce",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://www.southbruce.ca/fire-and-emergency-services/",
+    "operator": "South Bruce Fire Rescue",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "170",
+        "name": "Teeswater Fire Station",
+        "locality": "Teeswater",
+        "address": "22 Clinton Street South",
+        "addressKeyword": "CLINTON",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 20338,
+          "expectedProperties": {
+            "CivicAddress": "22 CLINTON ST S",
+            "Municipality": "South Bruce",
+            "AddrNum": "22",
+            "RoadName": "CLINTON ST S",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "180",
+        "name": "Mildmay Fire Station",
+        "locality": "Mildmay",
+        "address": "9 Absalom Street East",
+        "addressKeyword": "ABSALOM",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 19249,
+          "expectedProperties": {
+            "CivicAddress": "9 ABSALOM ST E",
+            "Municipality": "South Bruce",
+            "AddrNum": "9",
+            "RoadName": "ABSALOM ST E",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "South Bruce Peninsula",
+    "area": "Bruce",
+    "areaLabel": "Bruce County",
+    "source": "https://southbrucepeninsula.com/neighbourhood-services/fire-emergency-services/",
+    "operator": "South Bruce Peninsula Fire Department",
+    "reviewedOn": "2026-12-29",
+    "stations": [
+      {
+        "number": "30",
+        "name": "Wiarton Fire Station",
+        "locality": "Wiarton",
+        "address": "382 George Street",
+        "addressKeyword": "GEORGE",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 8799,
+          "expectedProperties": {
+            "CivicAddress": "382 GEORGE ST",
+            "Municipality": "South Bruce Peninsula",
+            "AddrNum": "382",
+            "RoadName": "GEORGE ST",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "40",
+        "name": "Sauble Beach Fire Station",
+        "locality": "Sauble Beach",
+        "address": "21 Sauble Falls Parkway",
+        "addressKeyword": "SAUBLE",
+        "point": {
+          "file": "bruce-wave4-civic.geojson",
+          "id": 5445,
+          "expectedProperties": {
+            "CivicAddress": "21 SAUBLE FALLS PKWY",
+            "Municipality": "South Bruce Peninsula",
+            "AddrNum": "21",
+            "RoadName": "SAUBLE FALLS PKWY",
+            "Unit": ""
+          }
+        },
+        "coordinateSource": "https://maps.brucecounty.on.ca/arcgisserver/rest/services/public/bruce_open_data/MapServer/3",
+        "coordinatePrecision": "address"
+      }
+    ]
+  }
+]
