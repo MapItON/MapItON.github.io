@@ -1,4 +1,4 @@
-# Ontario community map
+# MapItON
 
 An independent portfolio app for exploring Ontario public places. It uses React, TypeScript, Vite, Tailwind utility classes, Mapbox GL JS, and the official Ontario Design System React package. The current build bundles 704 municipal fire stations, 100 Toronto Public Library branches, 92 DriveTest locations and 280 ServiceOntario locations; there is no backend. Coverage is expanding.
 
@@ -23,11 +23,11 @@ The token is bundled into client-side JavaScript, as Mapbox GL JS requires. Conf
 
 The [deployment workflow](.github/workflows/deploy-pages.yml) validates the reviewed location data, builds the app with Node.js 24 and deploys only `dist/` to GitHub Pages on each push to `main`. It can also be run manually from the repository's Actions tab.
 
-For [OntarioCommunityMap/OntarioCommunityMap.github.io](https://github.com/OntarioCommunityMap/OntarioCommunityMap.github.io), the site is served at [ontariocommunitymap.github.io](https://ontariocommunitymap.github.io/). Vite uses `/` as its base because this is an organization site at the domain root.
+For [MapItON/MapItON.github.io](https://github.com/MapItON/MapItON.github.io), the site is served at [mapiton.github.io](https://mapiton.github.io/). Vite uses `/` as its base because this is an organization site at the domain root.
 
 In repository settings, select **Pages → Build and deployment → Source → GitHub Actions**. Under **Secrets and variables → Actions**, add a repository variable or secret named `VITE_MAPBOX_TOKEN` containing the Mapbox public token. A secret takes precedence when both exist. The workflow stops with a configuration message if a public token is missing. Local `.env` files, generated builds and local hosting configuration are excluded from Git.
 
-The Mapbox public token is included in the deployed JavaScript, as required by the map library. Allow `https://ontariocommunitymap.github.io/*` in the token's URL restrictions when using restricted tokens. See [Vite's Pages guide](https://vite.dev/guide/static-deploy.html#github-pages) and [GitHub's custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+The Mapbox public token is included in the deployed JavaScript, as required by the map library. Allow `https://mapiton.github.io/*` in the token's URL restrictions when using restricted tokens. See [Vite's Pages guide](https://vite.dev/guide/static-deploy.html#github-pages) and [GitHub's custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
 ## Fire station data
 

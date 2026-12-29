@@ -85,7 +85,7 @@ export default function App() {
       <a className="skip-link" href="#main-content">Skip to main content</a>
       <header className="site-header"><div className="site-header__inner">
         <div className="site-header__identity">
-          <span className="site-header__name">Ontario community map</span>
+          <span className="site-header__name">MapItON</span>
           <span className="site-header__divider" aria-hidden="true" />
           <span className="site-header__descriptor">Independent map</span>
         </div>
@@ -194,7 +194,7 @@ export default function App() {
         </section>
       </main>
       <footer className="site-footer"><div className="site-footer__inner">
-        <span>Ontario community map</span>
+        <span>MapItON</span>
         <span>Independent portfolio project · Built with the Ontario Design System</span>
       </div></footer>
     </div>
