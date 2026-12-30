@@ -1,0 +1,328 @@
+{
+  "metadata": {
+    "id": "e0b601aeb7e148fba9c9cd48c444d25a",
+    "owner": "GISCOB",
+    "ownerId": "8132a5669758a7e08c27a96d0447911a",
+    "orgId": "xbWF6o8qyXoMFa8L",
+    "created": 1503343420000,
+    "modified": 1684294642000,
+    "guid": null,
+    "name": null,
+    "title": "Libraries",
+    "type": "Feature Service",
+    "typeKeywords": [
+      "ArcGIS Server",
+      "Data",
+      "Feature Access",
+      "Feature Service",
+      "Service"
+    ],
+    "description": "City of Burlington's libraries",
+    "tags": [
+      "Library",
+      "Burlington Ontario",
+      "Recreation and Culture",
+      "Open Data"
+    ],
+    "snippet": "City of Burlington Libraries",
+    "thumbnail": "thumbnail/thumbnail.png",
+    "documentation": null,
+    "extent": [
+      [
+        -79.98,
+        43.29
+      ],
+      [
+        -79.72,
+        43.51
+      ]
+    ],
+    "categories": [],
+    "spatialReference": null,
+    "accessInformation": "City of Burlington",
+    "classification": null,
+    "licenseInfo": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>The use of the data is subject only to the </span><a href='https://opendata.burlington.ca/opendata-terms-of-use/City%20of%20Burlington%20-%20Open%20Data%20Terms%20of%20Use.pdf' style='color:rgb(0, 121, 193); text-decoration-line:none; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data Terms of Use</a>",
+    "culture": "en-us",
+    "properties": null,
+    "advancedSettings": null,
+    "url": "https://mapping.burlington.ca/arcgisweb/rest/services/COB/Municipal_Services/MapServer/1",
+    "proxyFilter": null,
+    "access": "public",
+    "size": 88,
+    "subInfo": 0,
+    "appCategories": [],
+    "industries": [],
+    "languages": [],
+    "largeThumbnail": null,
+    "banner": null,
+    "screenshots": [],
+    "listed": false,
+    "commentsEnabled": true,
+    "numComments": 0,
+    "numRatings": 0,
+    "avgRating": 0,
+    "numViews": 17977,
+    "scoreCompleteness": 61,
+    "groupDesignations": null,
+    "apiToken1ExpirationDate": -1,
+    "apiToken2ExpirationDate": -1,
+    "lastViewed": 1798567200000
+  },
+  "service": {
+    "currentVersion": 11.5,
+    "cimVersion": "3.5.0",
+    "id": 1,
+    "name": "Libraries",
+    "type": "Feature Layer",
+    "description": "City of Burlington's libraries",
+    "geometryType": "esriGeometryPoint",
+    "sourceSpatialReference": {
+      "wkid": 26917,
+      "latestWkid": 26917,
+      "xyTolerance": 0.00008000000000000029,
+      "zTolerance": 0.002,
+      "mTolerance": 0.002,
+      "falseX": -5120899.99996002,
+      "falseY": -9998099.99996006,
+      "xyUnits": 99999.9999999996,
+      "falseZ": 0,
+      "zUnits": 1,
+      "falseM": 0,
+      "mUnits": 1
+    },
+    "spatialReference": {
+      "wkid": 26917,
+      "latestWkid": 26917,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -5120900,
+      "falseY": -9998100,
+      "xyUnits": 450445547.3910538,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "copyrightText": "City of Burlington",
+    "parentLayer": null,
+    "subLayers": [],
+    "minScale": 100000,
+    "maxScale": 0,
+    "referenceScale": 0,
+    "drawingInfo": {
+      "renderer": {
+        "type": "simple",
+        "symbol": {
+          "type": "esriPMS",
+          "url": "b345cf1199de4ecebd9239b4c1d11e0a",
+          "imageData": "iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACCElEQVRIieWWT6gpURzHvxN6l2ywIPlTtsoOO1m9x0Z2FlJKysKrV7NStuotZEixUGJhykIJC3ejvCV7LNiRDTYimTSvmYVe7w6XudxevW9Nc87v/PnM+f3O+Z2R4pMl/b+Ay+XyJ03TPxiGIR4xOUEQrNfr/WWz2b4KAgeDwTeSJL/gsXJdc+nVlVksFry8vGA8HoNl2ZtoLMsSomKYz+cRj8f5crfbhc/nA8Mwtw6/D2i3288wTh6PB8FgEJVKBU8BarXam2wPA/b7fczncxgMBr6+3+/RaDSeB9xut3C5XKjVaphMJqAoCtPp9HlAp9OJer0Os9mMUCiE2Wwm2I8giHd377tAlUqFZrMJnU4n2M4dE7/fD6PRiN1uh0Kh8DFgIBC4CONULBYRDof58maz4T2xXq/FA/V6/cW2aDR6hnFSq9VIpVKIxWLigVxchGS1WpHL5d7YI5EIkskkVquVOOAlVatVyOXyN/ZEInER9iFgJpNBqVSCQqE428rlMtLp9NVxooE0TWM0GqHVavE7lEsO12InGtjr9XA8Hs91jUbDv9vt9k3JXHov0GQyCdoXi8Xn/GJks1nevcPh8DFAiqKuXkPcyg6Hw80fKP2zIpFITn934LIH94iVTCZjLwLdbne+0+l8P51OEjxGrMPheCVJUhioVCo5391/jd8h6TMn/yeAvwHwZbJWFYqjCgAAAABJRU5ErkJggg==",
+          "contentType": "image/png",
+          "width": 21,
+          "height": 21,
+          "angle": 0,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        "label": "Libraries"
+      },
+      "scaleSymbols": true,
+      "transparency": 0,
+      "labelingInfo": null
+    },
+    "defaultVisibility": true,
+    "extent": {
+      "xmin": 586078.2615900021,
+      "ymin": 4797022.927099999,
+      "xmax": 600293.3232700024,
+      "ymax": 4808839.851109998,
+      "spatialReference": {
+        "wkid": 26917,
+        "latestWkid": 26917,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -5120900,
+        "falseY": -9998100,
+        "xyUnits": 450445547.3910538,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "hasAttachments": false,
+    "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+    "displayField": "NAME",
+    "typeIdField": null,
+    "subtypeFieldName": null,
+    "subtypeField": null,
+    "defaultSubtypeCode": null,
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "domain": null
+      },
+      {
+        "name": "NAME",
+        "type": "esriFieldTypeString",
+        "alias": "Name",
+        "length": 40,
+        "domain": null
+      },
+      {
+        "name": "HTML",
+        "type": "esriFieldTypeString",
+        "alias": "HTML",
+        "length": 250,
+        "domain": null
+      },
+      {
+        "name": "FULLADDR",
+        "type": "esriFieldTypeString",
+        "alias": "Address",
+        "length": 150,
+        "domain": null
+      },
+      {
+        "name": "AGENCYURL",
+        "type": "esriFieldTypeString",
+        "alias": "Website",
+        "length": 255,
+        "domain": null
+      },
+      {
+        "name": "SHAPE",
+        "type": "esriFieldTypeGeometry",
+        "alias": "Shape",
+        "domain": null
+      },
+      {
+        "name": "ADDRESS",
+        "type": "esriFieldTypeString",
+        "alias": "Address",
+        "length": 50,
+        "domain": null
+      },
+      {
+        "name": "CREATED_USER",
+        "type": "esriFieldTypeString",
+        "alias": "CREATED_USER",
+        "length": 255,
+        "domain": null
+      },
+      {
+        "name": "CREATED_DATE",
+        "type": "esriFieldTypeDate",
+        "alias": "CREATED_DATE",
+        "length": 8,
+        "domain": null
+      },
+      {
+        "name": "LAST_EDITED_USER",
+        "type": "esriFieldTypeString",
+        "alias": "LAST_EDITED_USER",
+        "length": 255,
+        "domain": null
+      },
+      {
+        "name": "LAST_EDITED_DATE",
+        "type": "esriFieldTypeDate",
+        "alias": "LAST_EDITED_DATE",
+        "length": 8,
+        "domain": null
+      }
+    ],
+    "geometryField": {
+      "name": "SHAPE",
+      "type": "esriFieldTypeGeometry",
+      "alias": "Shape"
+    },
+    "indexes": [
+      {
+        "name": "R767_pk",
+        "fields": "OBJECTID",
+        "isAscending": true,
+        "isUnique": true,
+        "description": ""
+      },
+      {
+        "name": "S680_idx",
+        "fields": "SHAPE",
+        "isAscending": true,
+        "isUnique": true,
+        "description": ""
+      }
+    ],
+    "subtypes": [],
+    "relationships": [],
+    "canModifyLayer": true,
+    "canScaleSymbols": false,
+    "hasLabels": false,
+    "capabilities": "Map,Query,Data",
+    "maxRecordCount": 2000,
+    "maxSelectionCount": 2000,
+    "supportsStatistics": true,
+    "supportsExceedsLimitStatistics": true,
+    "supportsAdvancedQueries": true,
+    "supportedQueryFormats": "JSON, geoJSON, PBF",
+    "isDataVersioned": false,
+    "ownershipBasedAccessControlForFeatures": {
+      "allowOthersToQuery": true
+    },
+    "useStandardizedQueries": true,
+    "supportedSpatialRelationships": [
+      "esriSpatialRelIntersects",
+      "esriSpatialRelContains",
+      "esriSpatialRelCrosses",
+      "esriSpatialRelEnvelopeIntersects",
+      "esriSpatialRelIndexIntersects",
+      "esriSpatialRelOverlaps",
+      "esriSpatialRelTouches",
+      "esriSpatialRelWithin",
+      "esriSpatialRelRelation"
+    ],
+    "advancedQueryCapabilities": {
+      "useStandardizedQueries": true,
+      "supportsStatistics": true,
+      "supportsPercentileStatistics": true,
+      "supportsHavingClause": true,
+      "supportsOrderBy": true,
+      "supportsDistinct": true,
+      "supportsCountDistinct": true,
+      "supportsAdvancedQueryRelated": true,
+      "supportsQueryRelatedPagination": true,
+      "supportsPagination": true,
+      "supportsLod": false,
+      "supportsQueryWithLodSR": false,
+      "supportsTrueCurve": true,
+      "supportsQueryWithDatumTransformation": true,
+      "supportsReturningQueryExtent": true,
+      "supportsQueryWithDistance": true,
+      "supportsSqlExpression": true,
+      "supportsTimeRelation": true,
+      "supportsSqlFormat": false,
+      "supportsQueryAnalytic": true,
+      "supportsCurrentUserQueries": true
+    },
+    "supportsDatumTransformation": true,
+    "advancedQueryAnalyticCapabilities": {
+      "supportsLinearRegression": true,
+      "supportsAsync": false,
+      "supportsPercentileAnalytic": true
+    },
+    "dateFieldsTimeReference": null,
+    "preferredTimeReference": null,
+    "datesInUnknownTimezone": false,
+    "hasMetadata": true,
+    "isDataArchived": false,
+    "archivingInfo": {
+      "supportsQueryWithHistoricMoment": false,
+      "startArchivingMoment": -1
+    },
+    "supportsCoordinatesQuantization": true,
+    "supportsDynamicLegends": true
+  }
+}

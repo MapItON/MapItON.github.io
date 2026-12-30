@@ -1,0 +1,20 @@
+{
+  "key": "mississauga",
+  "url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0",
+  "where": "UPPER(TYPEDESC) LIKE '%LIBRA%' OR LANDMARKTYPE LIKE '%LIB%'",
+  "outFields": [
+    "OBJECTID",
+    "LANDMARKTYPE",
+    "TYPEDESC",
+    "LANDMARKNAME",
+    "LANDMARKWEBSITE",
+    "STNO",
+    "STNAME",
+    "SUFFIX",
+    "POSTDIR",
+    "STSUB",
+    "CITY",
+    "SERVSTAT"
+  ],
+  "expectedFeatures": 17
+}

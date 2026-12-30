@@ -1,0 +1,18 @@
+{
+  "key": "ottawa",
+  "url": "https://services.arcgis.com/G6F8XLCl5KtAlZ2G/arcgis/rest/services/Ottawa_Public_Library_Locations_2024/FeatureServer/0",
+  "where": "1=1",
+  "outFields": [
+    "ObjectId2",
+    "Name",
+    "Acronym",
+    "Street_Address",
+    "City",
+    "Province",
+    "Postal_Code",
+    "F_LATITUDE",
+    "F_LONGITUDE",
+    "F_Precision"
+  ],
+  "expectedFeatures": 34
+}

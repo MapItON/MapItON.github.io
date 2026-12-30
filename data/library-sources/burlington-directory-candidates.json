@@ -1,0 +1,49 @@
+{
+  "key": "burlington",
+  "source": "https://www.bpl.on.ca/about/locations-hours",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Central Branch",
+      "address": "2331 New Street",
+      "website": "https://www.bpl.on.ca/about/locations-hours/ct",
+      "id": "central-branch"
+    },
+    {
+      "name": "Aldershot Branch",
+      "address": "550 Plains Road East",
+      "website": "https://www.bpl.on.ca/about/locations-hours/al",
+      "id": "aldershot-branch"
+    },
+    {
+      "name": "Alton Branch",
+      "address": "3040 Tim Dobbie Drive",
+      "website": "https://www.bpl.on.ca/about/locations-hours/at",
+      "id": "alton-branch"
+    },
+    {
+      "name": "Brant Hills Branch",
+      "address": "2255 Brant Street",
+      "website": "https://www.bpl.on.ca/about/locations-hours/bh",
+      "id": "brant-hills-branch"
+    },
+    {
+      "name": "Kilbride Branch",
+      "address": "6611 Panton Street",
+      "website": "https://www.bpl.on.ca/about/locations-hours/ki",
+      "id": "kilbride-branch"
+    },
+    {
+      "name": "New Appleby Branch",
+      "address": "5151 New Street",
+      "website": "https://www.bpl.on.ca/about/locations-hours/na",
+      "id": "new-appleby-branch"
+    },
+    {
+      "name": "Tansley Woods Branch",
+      "address": "1996 Itabashi Way",
+      "website": "https://www.bpl.on.ca/about/locations-hours/ta",
+      "id": "tansley-woods-branch"
+    }
+  ]
+}

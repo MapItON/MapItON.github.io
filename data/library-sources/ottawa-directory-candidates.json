@@ -1,0 +1,337 @@
+{
+  "key": "ottawa",
+  "source": "https://about.biblioottawalibrary.ca/en/library",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "1015",
+      "name": "Blackburn Hamlet",
+      "address": "199 Glen Park",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/blackburn-hamlet",
+      "coordinates": [
+        -75.564533,
+        45.43091
+      ]
+    },
+    {
+      "id": "1023",
+      "name": "Carlingwood",
+      "address": "281 Woodroffe",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/carlingwood",
+      "coordinates": [
+        -75.77204,
+        45.3732
+      ]
+    },
+    {
+      "id": "1031",
+      "name": "Centennial",
+      "address": "3870 Old Richmond",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/centennial",
+      "coordinates": [
+        -75.826202,
+        45.320702
+      ]
+    },
+    {
+      "id": "1039",
+      "name": "Constance Bay",
+      "address": "262 Len Purcell",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/constance-bay",
+      "coordinates": [
+        -76.093498,
+        45.499001
+      ]
+    },
+    {
+      "id": "1051",
+      "name": "Elmvale Acres",
+      "address": "1910 St-Laurent",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/elmvale-acres",
+      "coordinates": [
+        -75.624702,
+        45.399899
+      ]
+    },
+    {
+      "id": "1057",
+      "name": "Emerald Plaza",
+      "address": "1547 Merivale",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/emerald-plaza",
+      "coordinates": [
+        -75.733398,
+        45.354698
+      ]
+    },
+    {
+      "id": "1065",
+      "name": "Fitzroy Harbour",
+      "address": "100 Clifford Campbell",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/fitzroy-harbour",
+      "coordinates": [
+        -76.206299,
+        45.4701
+      ]
+    },
+    {
+      "id": "1071",
+      "name": "Greely",
+      "address": "1448 Meadow Drive",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/greely",
+      "coordinates": [
+        -75.557198,
+        45.2612
+      ]
+    },
+    {
+      "id": "1079",
+      "name": "Greenboro",
+      "address": "363 Lorry Greenberg",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/greenboro",
+      "coordinates": [
+        -75.635399,
+        45.3634
+      ]
+    },
+    {
+      "id": "1085",
+      "name": "Hazeldean",
+      "address": "50 Castlefrank",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/hazeldean",
+      "coordinates": [
+        -75.885902,
+        45.295399
+      ]
+    },
+    {
+      "id": "1093",
+      "name": "Manotick",
+      "address": "5499 South River",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/manotick",
+      "coordinates": [
+        -75.679604,
+        45.230301
+      ]
+    },
+    {
+      "id": "1101",
+      "name": "Metcalfe village",
+      "address": "8243 Victoria St",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/metcalfe-village",
+      "coordinates": [
+        -75.471778,
+        45.236744
+      ]
+    },
+    {
+      "id": "1105",
+      "name": "Munster",
+      "address": "7749 Bleeks",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/munster",
+      "coordinates": [
+        -75.939102,
+        45.165199
+      ]
+    },
+    {
+      "id": "1109",
+      "name": "Nepean Centrepointe",
+      "address": "101 Centrepointe",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/nepean-centrepointe",
+      "coordinates": [
+        -75.762703,
+        45.3442
+      ]
+    },
+    {
+      "id": "1113",
+      "name": "North Gloucester",
+      "address": "2036 Ogilvie",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/north-gloucester",
+      "coordinates": [
+        -75.600899,
+        45.438301
+      ]
+    },
+    {
+      "id": "1117",
+      "name": "North Gower",
+      "address": "6579 Fourth Line",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/north-gower",
+      "coordinates": [
+        -75.717598,
+        45.132801
+      ]
+    },
+    {
+      "id": "1122",
+      "name": "Orléans",
+      "address": "1705 Orléans",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/orleans",
+      "coordinates": [
+        -75.5242,
+        45.4566
+      ]
+    },
+    {
+      "id": "1125",
+      "name": "Osgoode",
+      "address": "5630 Osgoode Main",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/osgoode",
+      "coordinates": [
+        -75.603203,
+        45.1474
+      ]
+    },
+    {
+      "id": "1430",
+      "name": "Richmond",
+      "address": "6240 Perth Street",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/richmond",
+      "coordinates": [
+        -75.843903,
+        45.190899
+      ]
+    },
+    {
+      "id": "1436",
+      "name": "Rideau",
+      "address": "377 Rideau",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/rideau",
+      "coordinates": [
+        -75.683098,
+        45.430099
+      ]
+    },
+    {
+      "id": "1440",
+      "name": "Rockcliffe Park",
+      "address": "380 Springfield",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/rockcliffe-park",
+      "coordinates": [
+        -75.6791,
+        45.451
+      ]
+    },
+    {
+      "id": "1448",
+      "name": "Ruth E. Dickinson",
+      "address": "100 Malvern",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/ruth-e-dickinson",
+      "coordinates": [
+        -75.761497,
+        45.2799
+      ]
+    },
+    {
+      "id": "1452",
+      "name": "St-Laurent",
+      "address": "515 Côté",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/st-laurent",
+      "coordinates": [
+        -75.647903,
+        45.436199
+      ]
+    },
+    {
+      "id": "1456",
+      "name": "Stittsville",
+      "address": "1637 Stittsville Main",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/stittsville",
+      "coordinates": [
+        -75.915497,
+        45.2542
+      ]
+    },
+    {
+      "id": "1651",
+      "name": "Sunnyside",
+      "address": "1049 Bank",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/sunnyside",
+      "coordinates": [
+        -75.683899,
+        45.3955
+      ]
+    },
+    {
+      "id": "1653",
+      "name": "Vanier",
+      "address": "310 Pères Blancs",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/vanier",
+      "coordinates": [
+        -75.6604,
+        45.444302
+      ]
+    },
+    {
+      "id": "1655",
+      "name": "Vernon",
+      "address": "8682 Bank",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/vernon",
+      "coordinates": [
+        -75.463799,
+        45.1633
+      ]
+    },
+    {
+      "id": "178319",
+      "name": "Rosemount",
+      "address": "18 Rosemount",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/rosemount",
+      "coordinates": [
+        -75.726315,
+        45.401637
+      ]
+    },
+    {
+      "id": "20865",
+      "name": "Beaverbrook",
+      "address": "2500 Campeau",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/beaverbrook",
+      "coordinates": [
+        -75.895303,
+        45.321871
+      ]
+    },
+    {
+      "id": "575",
+      "name": "Cumberland",
+      "address": "1599 Tenth Line",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/cumberland",
+      "coordinates": [
+        -75.493202,
+        45.471199
+      ]
+    },
+    {
+      "id": "70001817",
+      "name": "Carp",
+      "address": "3911 Carp",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/carp",
+      "coordinates": [
+        -76.047203,
+        45.351002
+      ]
+    },
+    {
+      "id": "79",
+      "name": "Alta Vista",
+      "address": "2516 Alta Vista",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/alta-vista",
+      "coordinates": [
+        -75.6617202,
+        45.3781111
+      ]
+    },
+    {
+      "id": "80",
+      "name": "Main",
+      "address": "120 Metcalfe",
+      "website": "https://about.biblioottawalibrary.ca/en/branch/main",
+      "coordinates": [
+        -75.695396,
+        45.4203
+      ]
+    }
+  ]
+}

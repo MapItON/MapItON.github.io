@@ -1,0 +1,402 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9834642052131,
+          43.2814750867459
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "NAME": "Greensville Library",
+        "ADDRESS": "625 Harvest Road",
+        "COMMUNITY": "Flamborough"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7885787868725,
+          43.2438181823135
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "NAME": "Parkdale Library",
+        "ADDRESS": "256 Parkdale Avenue North",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9766606319236,
+          43.2253091724181
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "NAME": "Ancaster Library",
+        "ADDRESS": "300 WIlson Street East",
+        "COMMUNITY": "Ancaster"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.841218980779,
+          43.2580316982165
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "NAME": "Barton Library",
+        "ADDRESS": "571 Barton Street East",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8034294718695,
+          43.1217043776407
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "NAME": "Binbrook Library",
+        "ADDRESS": "2641 Regional Road 56",
+        "COMMUNITY": "Glanbrook"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9810862106942,
+          43.3960533849985
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "NAME": "Carlisle Library",
+        "ADDRESS": "1496 Centre Road",
+        "COMMUNITY": "Flamborough"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.851368251374,
+          43.2410415979924
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "NAME": "Concession Library",
+        "ADDRESS": "565 Concession Street",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9549487119011,
+          43.2654838909151
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "NAME": "Dundas Library",
+        "ADDRESS": "18 Ogilvie Street",
+        "COMMUNITY": "Dundas"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0387664534087,
+          43.3979334076947
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "NAME": "Freelton Library",
+        "ADDRESS": "1803 Brock Road",
+        "COMMUNITY": "Flamborough"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8706997154245,
+          43.2589415595873
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "NAME": "Hamilton Central Library",
+        "ADDRESS": "55 York Boulevard",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8088416290446,
+          43.2434982359537
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11,
+        "NAME": "Kenilworth Library",
+        "ADDRESS": "103 Kenilworth Avenue North",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88702203815,
+          43.2518228531022
+        ]
+      },
+      "properties": {
+        "OBJECTID": 12,
+        "NAME": "Locke Library",
+        "ADDRESS": "285 Locke Street South",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1465953701821,
+          43.2365602043613
+        ]
+      },
+      "properties": {
+        "OBJECTID": 13,
+        "NAME": "Lynden Library",
+        "ADDRESS": "110 Lynden Road",
+        "COMMUNITY": "Flamborough"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.912062199569,
+          43.1605798700883
+        ]
+      },
+      "properties": {
+        "OBJECTID": 14,
+        "NAME": "Mount Hope Library",
+        "ADDRESS": "3027 Homestead Drive",
+        "COMMUNITY": "Glanbrook"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7719447194831,
+          43.2302821131822
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15,
+        "NAME": "Red Hill Library",
+        "ADDRESS": "695 Queenston Road",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7450750927174,
+          43.2222924482185
+        ]
+      },
+      "properties": {
+        "OBJECTID": 16,
+        "NAME": "Saltfleet Library",
+        "ADDRESS": "131 Gray Road",
+        "COMMUNITY": "Stoney Creek"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8286176855959,
+          43.2265691276637
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17,
+        "NAME": "Sherwood Library",
+        "ADDRESS": "467 Upper Ottawa Street",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6914052963781,
+          43.2128643456736
+        ]
+      },
+      "properties": {
+        "OBJECTID": 18,
+        "NAME": "Stoney Creek Library",
+        "ADDRESS": "777 Highway 8",
+        "COMMUNITY": "Stoney Creek"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8867490823341,
+          43.2303142787307
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19,
+        "NAME": "Terryberry Library",
+        "ADDRESS": "100 Mohawk Road West",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8786278607314,
+          43.1984670458157
+        ]
+      },
+      "properties": {
+        "OBJECTID": 20,
+        "NAME": "Turner Park Library",
+        "ADDRESS": "352 Rymal Road East",
+        "COMMUNITY": "Hamilton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.797900012033,
+          43.1930959393077
+        ]
+      },
+      "properties": {
+        "OBJECTID": 21,
+        "NAME": "Valley Park Library",
+        "ADDRESS": "1050 Paramount Drive, Unit 12",
+        "COMMUNITY": "Stoney Creek"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9047981938775,
+          43.3236293985765
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22,
+        "NAME": "Waterdown Library",
+        "ADDRESS": "163 Dundas Street East",
+        "COMMUNITY": "Flamborough"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9034767655093,
+          43.262568620721
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23,
+        "NAME": "Westdale Library",
+        "ADDRESS": "955 King Street West",
+        "COMMUNITY": "Hamilton"
+      }
+    }
+  ]
+}

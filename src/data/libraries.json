@@ -1798,5 +1798,2613 @@
     "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
     "reviewedOn": "2026-12-10",
     "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "lib-hamilton-3",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Ancaster Library",
+    "address": "300 Wilson St. E.",
+    "locality": "Ancaster",
+    "coordinates": [
+      -79.9766606319236,
+      43.2253091724181
+    ],
+    "website": "https://hpl.ca/locations/3",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-4",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Barton Library",
+    "address": "571 Barton Street East",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.841218980779,
+      43.2580316982165
+    ],
+    "website": "https://hpl.ca/locations/4",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-5",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Binbrook Library",
+    "address": "2641 Regional Road 56",
+    "locality": "Binbrook",
+    "coordinates": [
+      -79.8034294718695,
+      43.1217043776407
+    ],
+    "website": "https://hpl.ca/locations/5",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-7",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Carlisle Library",
+    "address": "277 Carlisle Road",
+    "locality": "Carlisle",
+    "coordinates": [
+      -79.9811889386404,
+      43.396735117212636
+    ],
+    "website": "https://hpl.ca/locations/7",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://hpl.bibliocommons.com/v2/locations"
+  },
+  {
+    "id": "lib-hamilton-8",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Central Library",
+    "address": "55 York Boulevard",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.8706997154245,
+      43.2589415595873
+    ],
+    "website": "https://hpl.ca/locations/8",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-9",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Concession Library",
+    "address": "565 Concession Street",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.851368251374,
+      43.2410415979924
+    ],
+    "website": "https://hpl.ca/locations/9",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-10",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Dundas Library",
+    "address": "18 Ogilvie Street",
+    "locality": "Dundas",
+    "coordinates": [
+      -79.9549487119011,
+      43.2654838909151
+    ],
+    "website": "https://hpl.ca/locations/10",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-12",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Freelton Library",
+    "address": "1803 Brock Road",
+    "locality": "Freelton",
+    "coordinates": [
+      -80.0387664534087,
+      43.3979334076947
+    ],
+    "website": "https://hpl.ca/locations/12",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-13",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Greensville Library",
+    "address": "625 Harvest Road",
+    "locality": "Greensville",
+    "coordinates": [
+      -79.9834642052131,
+      43.2814750867459
+    ],
+    "website": "https://hpl.ca/locations/13",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-15",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Kenilworth Library",
+    "address": "103 Kenilworth Avenue North",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.8088416290446,
+      43.2434982359537
+    ],
+    "website": "https://hpl.ca/locations/15",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-17",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Locke Library",
+    "address": "285 Locke Street South",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.88702203815,
+      43.2518228531022
+    ],
+    "website": "https://hpl.ca/locations/17",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-18",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Lynden Library",
+    "address": "110 Lynden Road",
+    "locality": "Lynden",
+    "coordinates": [
+      -80.1465953701821,
+      43.2365602043613
+    ],
+    "website": "https://hpl.ca/locations/18",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-19",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Mount Hope Library",
+    "address": "3027 Homestead Drive",
+    "locality": "Mount Hope",
+    "coordinates": [
+      -79.912062199569,
+      43.1605798700883
+    ],
+    "website": "https://hpl.ca/locations/19",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-20",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Red Hill Library",
+    "address": "695 Queenston Road",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.7719447194831,
+      43.2302821131822
+    ],
+    "website": "https://hpl.ca/locations/20",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-21",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Saltfleet Library",
+    "address": "131 Gray Road",
+    "locality": "Stoney Creek",
+    "coordinates": [
+      -79.7450750927174,
+      43.2222924482185
+    ],
+    "website": "https://hpl.ca/locations/21",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-22",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Sherwood Library",
+    "address": "467 Upper Ottawa Street",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.8286176855959,
+      43.2265691276637
+    ],
+    "website": "https://hpl.ca/locations/22",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-23",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Stoney Creek Library",
+    "address": "777 Highway 8",
+    "locality": "Stoney Creek",
+    "coordinates": [
+      -79.6914052963781,
+      43.2128643456736
+    ],
+    "website": "https://hpl.ca/locations/23",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-24",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Terryberry Library",
+    "address": "100 Mohawk Road West",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.8867490823341,
+      43.2303142787307
+    ],
+    "website": "https://hpl.ca/locations/24",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-25",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Turner Park Library",
+    "address": "352 Rymal Road East",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.8786278607314,
+      43.1984670458157
+    ],
+    "website": "https://hpl.ca/locations/25",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-26",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Valley Park Library",
+    "address": "970 Paramount Drive",
+    "locality": "Stoney Creek",
+    "coordinates": [
+      -79.79378747913321,
+      43.19930885679614
+    ],
+    "website": "https://hpl.ca/locations/26",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://hpl.bibliocommons.com/v2/locations"
+  },
+  {
+    "id": "lib-hamilton-28",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Waterdown Library",
+    "address": "163 Dundas Street East",
+    "locality": "Waterdown",
+    "coordinates": [
+      -79.9047981938775,
+      43.3236293985765
+    ],
+    "website": "https://hpl.ca/locations/28",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-29",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Westdale Library",
+    "address": "955 King Street West",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.9034767655093,
+      43.262568620721
+    ],
+    "website": "https://hpl.ca/locations/29",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-69",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "Parkdale Library",
+    "address": "256 Parkdale Ave N",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.7885787868725,
+      43.2438181823135
+    ],
+    "website": "https://hpl.ca/locations/69",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1"
+  },
+  {
+    "id": "lib-hamilton-70",
+    "kind": "library",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "system": "Hamilton Public Library",
+    "name": "West Harbour Library",
+    "address": "77 Harbourside Way",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.8609363,
+      43.2776255
+    ],
+    "website": "https://hpl.ca/locations/70",
+    "source": "https://hpl.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://hpl.bibliocommons.com/v2/locations"
+  },
+  {
+    "id": "lib-mississauga-burnhamthorpe-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Burnhamthorpe Library",
+    "address": "3650 Dixie Rd #101",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6030471811188,
+      43.62101527796
+    ],
+    "website": "https://www.mississauga.ca/library/locations/burnhamthorpe-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-churchill-meadows-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Churchill Meadows Library",
+    "address": "3801 Thomas Street",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.7465348210177,
+      43.552716313326
+    ],
+    "website": "https://www.mississauga.ca/library/locations/churchill-meadows-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-clarkson-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Clarkson Library",
+    "address": "2475 Truscott Drive",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6504776875865,
+      43.5115063498828
+    ],
+    "website": "https://www.mississauga.ca/library/locations/clarkson-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-cooksville-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Cooksville Library",
+    "address": "3024 Hurontario Street",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6176842295259,
+      43.5805361665083
+    ],
+    "website": "https://www.mississauga.ca/library/locations/cooksville-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-courtneypark-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Courtneypark Library",
+    "address": "730 Courtneypark Drive West",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.7106116275971,
+      43.6239578256907
+    ],
+    "website": "https://www.mississauga.ca/library/locations/courtneypark-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-erin-meadows-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Erin Meadows Library",
+    "address": "2800 Erin Centre Boulevard",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.7173708049787,
+      43.5568441644411
+    ],
+    "website": "https://www.mississauga.ca/library/locations/erin-meadows-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-frank-mckechnie-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Frank McKechnie Library",
+    "address": "310 Bristol Road East",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6534586067284,
+      43.6165807531013
+    ],
+    "website": "https://www.mississauga.ca/library/locations/frank-mckechnie-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-hazel-mccallion-central-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Hazel McCallion Central Library",
+    "address": "301 Burnhamthorpe Road West",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6436267626892,
+      43.5875760271776
+    ],
+    "website": "https://www.mississauga.ca/library/locations/hazel-mccallion-central-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-lakeview-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Lakeview Library",
+    "address": "1110 Atwater Avenue",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.5632658594623,
+      43.5834064939797
+    ],
+    "website": "https://www.mississauga.ca/library/locations/lakeview-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-lorne-park-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Lorne Park Library",
+    "address": "1474 Truscott Drive",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6276731889352,
+      43.5310146073662
+    ],
+    "website": "https://www.mississauga.ca/library/locations/lorne-park-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-malton-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Malton Library",
+    "address": "3540 Morning Star Drive",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.638408481588,
+      43.7233998088259
+    ],
+    "website": "https://www.mississauga.ca/library/locations/malton-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-meadowvale-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Meadowvale Library",
+    "address": "6655 Glen Erin Drive",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.7561263498529,
+      43.5859489936226
+    ],
+    "website": "https://www.mississauga.ca/library/locations/meadowvale-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-mississauga-valley-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Mississauga Valley Library",
+    "address": "1275 Mississauga Valley Boulevard",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6243451730369,
+      43.5970347414793
+    ],
+    "website": "https://www.mississauga.ca/library/locations/mississauga-valley-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-port-credit-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Port Credit Library",
+    "address": "20 Lakeshore Road East",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.5864490060514,
+      43.5516653320394
+    ],
+    "website": "https://www.mississauga.ca/library/locations/port-credit-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-sheridan-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Sheridan Library",
+    "address": "2225 Erin Mills Parkway",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6531293701546,
+      43.5305617406984
+    ],
+    "website": "https://www.mississauga.ca/library/locations/sheridan-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-south-common-pop-up-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "South Common Pop Up Library",
+    "address": "2150 Burnhamthorpe Road West",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6833621,
+      43.5439733
+    ],
+    "website": "https://www.mississauga.ca/library/locations/south-common-pop-up-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)",
+    "locationNote": "Temporary South Common Library service at 2150 Burnhamthorpe Road West while the permanent branch is renovated."
+  },
+  {
+    "id": "lib-mississauga-streetsville-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Streetsville Library",
+    "address": "112 Queen Street South",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.716937123494,
+      43.5837434721481
+    ],
+    "website": "https://www.mississauga.ca/library/locations/streetsville-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-mississauga-woodlands-library",
+    "kind": "library",
+    "city": "Mississauga",
+    "area": "Peel",
+    "system": "Mississauga Library",
+    "name": "Woodlands Library",
+    "address": "3255 Erindale Station Road",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.6495266823611,
+      43.5627295044423
+    ],
+    "website": "https://www.mississauga.ca/library/locations/woodlands-library/",
+    "source": "https://www.mississauga.ca/library/locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-chinguacousy-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "Chinguacousy Branch Library",
+    "address": "9050 Bramalea Road",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.7221374655051,
+      43.7258167694149
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/chinguacousy-library-branch",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-claireville-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "Claireville Branch Library",
+    "address": "8750 The Gore Road, 2nd floor",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.6568244593864,
+      43.7664727044009
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/claireville-branch-library",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-cyril-clark-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "Cyril Clark Branch Library",
+    "address": "20 Loafer’s Lake Lane",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.8001225331519,
+      43.7257526904002
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/cyril-clark-branch-library-branch",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/Libraries/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-four-corners-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "Four Corners Branch Library",
+    "address": "65 Queen Street East",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.7577594691687,
+      43.6874978010437
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/four-corners-library-branch",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/Libraries/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-gore-meadows-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "Gore Meadows Branch Library",
+    "address": "10150 The Gore Road",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.6941064802634,
+      43.7938841058638
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/gore-meadows-library-branch",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/Libraries/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-mount-pleasant-village-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "Mount Pleasant Village Branch Library",
+    "address": "100 Commuter Drive",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.8234763791276,
+      43.676607971103
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/mount-pleasant-village-library-branch",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/Libraries/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-south-fletcher-s-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "South Fletcher's Branch Library",
+    "address": "500 Ray Lawson Boulevard",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.7364444470802,
+      43.6521703670007
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/south-fletcher-s-at-shopper-s-world",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/Libraries/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-south-west-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "South West Branch Library",
+    "address": "8405 Financial Drive",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.7901643666209,
+      43.635338211076
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/south-west-library-branch",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0"
+  },
+  {
+    "id": "lib-brampton-springdale-branch-library",
+    "kind": "library",
+    "city": "Brampton",
+    "area": "Peel",
+    "system": "Brampton Library",
+    "name": "Springdale Branch Library",
+    "address": "10705 Bramalea Road",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.761025571335,
+      43.7582452621311
+    ],
+    "website": "https://www.bramptonlibrary.ca/your-library/branches/springdale-library-branch",
+    "source": "https://www.bramptonlibrary.ca/your-library/branches",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0"
+  },
+  {
+    "id": "lib-caledon-albion-bolton-branch-ab",
+    "kind": "library",
+    "city": "Caledon",
+    "area": "Peel",
+    "system": "Caledon Public Library",
+    "name": "Albion Bolton Library",
+    "address": "150 Queen Street South",
+    "locality": "Bolton",
+    "coordinates": [
+      -79.7346436821668,
+      43.8763277405294
+    ],
+    "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "source": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Points_of_Interest/FeatureServer/0"
+  },
+  {
+    "id": "lib-caledon-alton-branch-alt",
+    "kind": "library",
+    "city": "Caledon",
+    "area": "Peel",
+    "system": "Caledon Public Library",
+    "name": "Alton Library",
+    "address": "35 Station Street",
+    "locality": "Alton",
+    "coordinates": [
+      -80.0641505896805,
+      43.8588105072871
+    ],
+    "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "source": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Points_of_Interest/FeatureServer/0"
+  },
+  {
+    "id": "lib-caledon-caledon-east-branch-ce",
+    "kind": "library",
+    "city": "Caledon",
+    "area": "Peel",
+    "system": "Caledon Public Library",
+    "name": "Caledon East Library",
+    "address": "6215 Old Church Road",
+    "locality": "Caledon East",
+    "coordinates": [
+      -79.8608057680628,
+      43.8737790172149
+    ],
+    "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "source": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0"
+  },
+  {
+    "id": "lib-caledon-caledon-village-branch-cv",
+    "kind": "library",
+    "city": "Caledon",
+    "area": "Peel",
+    "system": "Caledon Public Library",
+    "name": "Caledon Village Library",
+    "address": "18313 Hurontario Street",
+    "locality": "Caledon Village",
+    "coordinates": [
+      -79.9929818331738,
+      43.8590176261588
+    ],
+    "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "source": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Points_of_Interest/FeatureServer/0",
+    "locationNote": "Renovation closure announced for 4 January to July 2027. Check the official page before visiting."
+  },
+  {
+    "id": "lib-caledon-inglewood-branch-ing",
+    "kind": "library",
+    "city": "Caledon",
+    "area": "Peel",
+    "system": "Caledon Public Library",
+    "name": "Inglewood Library",
+    "address": "15825 McLaughlin Road",
+    "locality": "Inglewood",
+    "coordinates": [
+      -79.9363342804641,
+      43.8005893997725
+    ],
+    "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "source": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Points_of_Interest/FeatureServer/0"
+  },
+  {
+    "id": "lib-caledon-margaret-dunn-valleywood-collaboration-studio-mdv",
+    "kind": "library",
+    "city": "Caledon",
+    "area": "Peel",
+    "system": "Caledon Public Library",
+    "name": "Margaret Dunn Valleywood Collaboration Studio",
+    "address": "20 Snelcrest Drive",
+    "locality": "Caledon",
+    "coordinates": [
+      -79.8334569217068,
+      43.7436847444675
+    ],
+    "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "source": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Points_of_Interest/FeatureServer/0",
+    "locationNote": "Public library collaboration studio. Check the official page for available facilities and services."
+  },
+  {
+    "id": "lib-caledon-southfields-village-branch-sfv",
+    "kind": "library",
+    "city": "Caledon",
+    "area": "Peel",
+    "system": "Caledon Public Library",
+    "name": "Southfields Village Library",
+    "address": "225 Dougall Ave.",
+    "locality": "Southfields Village",
+    "coordinates": [
+      -79.8263305153139,
+      43.7567710790272
+    ],
+    "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "source": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0"
+  },
+  {
+    "id": "lib-burlington-central-branch",
+    "kind": "library",
+    "city": "Burlington",
+    "area": "Halton",
+    "system": "Burlington Public Library",
+    "name": "Central Library",
+    "address": "2331 New Street",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.7900661,
+      43.3358039
+    ],
+    "website": "https://www.bpl.on.ca/about/locations-hours/ct",
+    "source": "https://www.bpl.on.ca/about/locations-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-burlington-aldershot-branch",
+    "kind": "library",
+    "city": "Burlington",
+    "area": "Halton",
+    "system": "Burlington Public Library",
+    "name": "Aldershot Library",
+    "address": "550 Plains Road East",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.83444891999999,
+      43.32046415000001
+    ],
+    "website": "https://www.bpl.on.ca/about/locations-hours/al",
+    "source": "https://www.bpl.on.ca/about/locations-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/"
+  },
+  {
+    "id": "lib-burlington-alton-branch",
+    "kind": "library",
+    "city": "Burlington",
+    "area": "Halton",
+    "system": "Burlington Public Library",
+    "name": "Alton Library",
+    "address": "3040 Tim Dobbie Drive",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.8198259,
+      43.3986633
+    ],
+    "website": "https://www.bpl.on.ca/about/locations-hours/at",
+    "source": "https://www.bpl.on.ca/about/locations-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-burlington-brant-hills-branch",
+    "kind": "library",
+    "city": "Burlington",
+    "area": "Halton",
+    "system": "Burlington Public Library",
+    "name": "Brant Hills Library",
+    "address": "2255 Brant Street",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.8497683,
+      43.3615234
+    ],
+    "website": "https://www.bpl.on.ca/about/locations-hours/bh",
+    "source": "https://www.bpl.on.ca/about/locations-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-burlington-kilbride-branch",
+    "kind": "library",
+    "city": "Burlington",
+    "area": "Halton",
+    "system": "Burlington Public Library",
+    "name": "Kilbride Library",
+    "address": "6611 Panton Street",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.9370277,
+      43.4274296
+    ],
+    "website": "https://www.bpl.on.ca/about/locations-hours/ki",
+    "source": "https://www.bpl.on.ca/about/locations-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-burlington-new-appleby-branch",
+    "kind": "library",
+    "city": "Burlington",
+    "area": "Halton",
+    "system": "Burlington Public Library",
+    "name": "New Appleby Library",
+    "address": "5151 New Street",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.7504104,
+      43.3720242
+    ],
+    "website": "https://www.bpl.on.ca/about/locations-hours/na",
+    "source": "https://www.bpl.on.ca/about/locations-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-burlington-tansley-woods-branch",
+    "kind": "library",
+    "city": "Burlington",
+    "area": "Halton",
+    "system": "Burlington Public Library",
+    "name": "Tansley Woods Library",
+    "address": "1996 Itabashi Way",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.8012734,
+      43.3822616
+    ],
+    "website": "https://www.bpl.on.ca/about/locations-hours/ta",
+    "source": "https://www.bpl.on.ca/about/locations-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-oakville-45",
+    "kind": "library",
+    "city": "Oakville",
+    "area": "Halton",
+    "system": "Oakville Public Library",
+    "name": "Central Library",
+    "address": "120 Navy Street",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.6709155,
+      43.4439675
+    ],
+    "website": "https://opl.ca/locations",
+    "source": "https://opl.ca/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-oakville-46",
+    "kind": "library",
+    "city": "Oakville",
+    "area": "Halton",
+    "system": "Oakville Public Library",
+    "name": "Clearview Library",
+    "address": "2860 Kingsway Dr.",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.6610681,
+      43.5014798
+    ],
+    "website": "https://opl.ca/locations",
+    "source": "https://opl.ca/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-oakville-47",
+    "kind": "library",
+    "city": "Oakville",
+    "area": "Halton",
+    "system": "Oakville Public Library",
+    "name": "Glen Abbey Library",
+    "address": "1415 Third Line",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.7408563523582,
+      43.43603504418643
+    ],
+    "website": "https://opl.ca/locations",
+    "source": "https://opl.ca/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/"
+  },
+  {
+    "id": "lib-oakville-48",
+    "kind": "library",
+    "city": "Oakville",
+    "area": "Halton",
+    "system": "Oakville Public Library",
+    "name": "Iroquois Ridge Library",
+    "address": "1051 Glenashton Dr.",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.7008804,
+      43.4882696
+    ],
+    "website": "https://opl.ca/locations",
+    "source": "https://opl.ca/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-oakville-53",
+    "kind": "library",
+    "city": "Oakville",
+    "area": "Halton",
+    "system": "Oakville Public Library",
+    "name": "Sixteen Mile Library",
+    "address": "3070 Neyagawa Blvd",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.7493374,
+      43.466263
+    ],
+    "website": "https://opl.ca/locations",
+    "source": "https://opl.ca/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-oakville-58",
+    "kind": "library",
+    "city": "Oakville",
+    "area": "Halton",
+    "system": "Oakville Public Library",
+    "name": "White Oaks Library",
+    "address": "1070 McCraney Street East",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.7024422,
+      43.4644488
+    ],
+    "website": "https://opl.ca/locations",
+    "source": "https://opl.ca/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-oakville-59",
+    "kind": "library",
+    "city": "Oakville",
+    "area": "Halton",
+    "system": "Oakville Public Library",
+    "name": "Woodside Library",
+    "address": "1274 Rebecca St.",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.6983344,
+      43.4172546
+    ],
+    "website": "https://opl.ca/locations",
+    "source": "https://opl.ca/locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-milton-main-library",
+    "kind": "library",
+    "city": "Milton",
+    "area": "Halton",
+    "system": "Milton Public Library",
+    "name": "Main Library",
+    "address": "1010 Main Street East",
+    "locality": "Milton",
+    "coordinates": [
+      -79.86669269757539,
+      43.52834304792498
+    ],
+    "website": "https://beinspired.ca/main-library/",
+    "source": "https://beinspired.ca/hours-and-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/"
+  },
+  {
+    "id": "lib-milton-sherwood-branch",
+    "kind": "library",
+    "city": "Milton",
+    "area": "Halton",
+    "system": "Milton Public Library",
+    "name": "Sherwood Library",
+    "address": "6355 Main Street West",
+    "locality": "Milton",
+    "coordinates": [
+      -79.8947722,
+      43.4999664
+    ],
+    "website": "https://beinspired.ca/sherwood-branch/",
+    "source": "https://beinspired.ca/hours-and-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-milton-beaty-branch",
+    "kind": "library",
+    "city": "Milton",
+    "area": "Halton",
+    "system": "Milton Public Library",
+    "name": "Beaty Library",
+    "address": "945 Fourth Line",
+    "locality": "Milton",
+    "coordinates": [
+      -79.8305119,
+      43.519162
+    ],
+    "website": "https://beinspired.ca/beaty-branch/",
+    "source": "https://beinspired.ca/hours-and-locations/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-halton-hills-georgetown-branch",
+    "kind": "library",
+    "city": "Halton Hills",
+    "area": "Halton",
+    "system": "Halton Hills Public Library",
+    "name": "Georgetown Library",
+    "address": "9 Church Street",
+    "locality": "Georgetown",
+    "coordinates": [
+      -79.925772,
+      43.6482213
+    ],
+    "website": "https://www.hhpl.ca/hours-and-locations",
+    "source": "https://www.hhpl.ca/hours-and-locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-halton-hills-acton-branch",
+    "kind": "library",
+    "city": "Halton Hills",
+    "area": "Halton",
+    "system": "Halton Hills Public Library",
+    "name": "Acton Library",
+    "address": "17 River Street",
+    "locality": "Acton",
+    "coordinates": [
+      -80.0431543,
+      43.6321469
+    ],
+    "website": "https://www.hhpl.ca/hours-and-locations",
+    "source": "https://www.hhpl.ca/hours-and-locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-ottawa-1015",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Blackburn Hamlet Library",
+    "address": "199 Glen Park",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.564533,
+      45.43091
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/blackburn-hamlet",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1023",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Carlingwood Library",
+    "address": "281 Woodroffe",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.77204,
+      45.3732
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/carlingwood",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1031",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Centennial Library",
+    "address": "3870 Old Richmond",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.826202,
+      45.320702
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/centennial",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1039",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Constance Bay Library",
+    "address": "262 Len Purcell",
+    "locality": "Ottawa",
+    "coordinates": [
+      -76.093498,
+      45.499001
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/constance-bay",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1051",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Elmvale Acres Library",
+    "address": "1910 St-Laurent",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.624702,
+      45.399899
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/elmvale-acres",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1057",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Emerald Plaza Library",
+    "address": "1547 Merivale",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.733398,
+      45.354698
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/emerald-plaza",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1065",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Fitzroy Harbour Library",
+    "address": "100 Clifford Campbell",
+    "locality": "Ottawa",
+    "coordinates": [
+      -76.206299,
+      45.4701
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/fitzroy-harbour",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1071",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Greely Library",
+    "address": "1448 Meadow Drive",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.557198,
+      45.2612
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/greely",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1079",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Greenboro Library",
+    "address": "363 Lorry Greenberg",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.635399,
+      45.3634
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/greenboro",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1085",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Hazeldean Library",
+    "address": "50 Castlefrank",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.885902,
+      45.295399
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/hazeldean",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1093",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Manotick Library",
+    "address": "5499 South River",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.679604,
+      45.230301
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/manotick",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1101",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Metcalfe village Library",
+    "address": "8243 Victoria St",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.471778,
+      45.236744
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/metcalfe-village",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1105",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Munster Library",
+    "address": "7749 Bleeks",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.939102,
+      45.165199
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/munster",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1109",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Nepean Centrepointe Library",
+    "address": "101 Centrepointe",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.762703,
+      45.3442
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/nepean-centrepointe",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1113",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "North Gloucester Library",
+    "address": "2036 Ogilvie",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.600899,
+      45.438301
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/north-gloucester",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1117",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "North Gower Library",
+    "address": "6579 Fourth Line",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.717598,
+      45.132801
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/north-gower",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1122",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Orléans Library",
+    "address": "1705 Orléans",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.5242,
+      45.4566
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/orleans",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1125",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Osgoode Library",
+    "address": "5630 Osgoode Main",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.603203,
+      45.1474
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/osgoode",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1430",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Richmond Library",
+    "address": "6240 Perth Street",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.843903,
+      45.190899
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/richmond",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1436",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Rideau Library",
+    "address": "377 Rideau",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.683098,
+      45.430099
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/rideau",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1440",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Rockcliffe Park Library",
+    "address": "380 Springfield",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.6791,
+      45.451
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/rockcliffe-park",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1448",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Ruth E. Dickinson Library",
+    "address": "100 Malvern",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.761497,
+      45.2799
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/ruth-e-dickinson",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1452",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "St-Laurent Library",
+    "address": "515 Côté",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.647903,
+      45.436199
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/st-laurent",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1456",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Stittsville Library",
+    "address": "1637 Stittsville Main",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.915497,
+      45.2542
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/stittsville",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1651",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Sunnyside Library",
+    "address": "1049 Bank",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.683899,
+      45.3955
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/sunnyside",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1653",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Vanier Library",
+    "address": "310 Pères Blancs",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.6604,
+      45.444302
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/vanier",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-1655",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Vernon Library",
+    "address": "8682 Bank",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.463799,
+      45.1633
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/vernon",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-178319",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Rosemount Library",
+    "address": "18 Rosemount",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.726315,
+      45.401637
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/rosemount",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-20865",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Beaverbrook Library",
+    "address": "2500 Campeau",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.895303,
+      45.321871
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/beaverbrook",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-575",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Cumberland Library",
+    "address": "1599 Tenth Line",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.493202,
+      45.471199
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/cumberland",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-70001817",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Carp Library",
+    "address": "3911 Carp",
+    "locality": "Ottawa",
+    "coordinates": [
+      -76.047203,
+      45.351002
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/carp",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-79",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Alta Vista Library",
+    "address": "2516 Alta Vista",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.6617202,
+      45.3781111
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/alta-vista",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-ottawa-80",
+    "kind": "library",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "system": "Ottawa Public Library",
+    "name": "Main Library",
+    "address": "120 Metcalfe",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.695396,
+      45.4203
+    ],
+    "website": "https://about.biblioottawalibrary.ca/en/branch/main",
+    "source": "https://about.biblioottawalibrary.ca/en/library",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://about.biblioottawalibrary.ca/en/library"
+  },
+  {
+    "id": "lib-kitchener-central-library",
+    "kind": "library",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "system": "Kitchener Public Library",
+    "name": "Central Library",
+    "address": "85 Queen Street North",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.48631691875747,
+      43.45271963288621
+    ],
+    "website": "https://www.kpl.org/your-library/locations-and-hours/central-library",
+    "source": "https://www.kpl.org/your-library/locations-and-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-kitchener-country-hills-library",
+    "kind": "library",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "system": "Kitchener Public Library",
+    "name": "Country Hills Library",
+    "address": "1500 Block Line Road",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.46690049676366,
+      43.42021997725111
+    ],
+    "website": "https://www.kpl.org/your-library/locations-and-hours/country-hills-library",
+    "source": "https://www.kpl.org/your-library/locations-and-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-kitchener-forest-heights-library",
+    "kind": "library",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "system": "Kitchener Public Library",
+    "name": "Forest Heights Library",
+    "address": "251 Fischer-Hallman Road",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.52330254539461,
+      43.42627042834337
+    ],
+    "website": "https://www.kpl.org/your-library/locations-and-hours/forest-heights-library",
+    "source": "https://www.kpl.org/your-library/locations-and-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-kitchener-grand-river-stanley-park-library",
+    "kind": "library",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "system": "Kitchener Public Library",
+    "name": "Grand River Stanley Park Library",
+    "address": "175 Indian Road",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.4370553909735,
+      43.45751221427706
+    ],
+    "website": "https://www.kpl.org/your-library/locations-and-hours/grand-river-stanley-park-library",
+    "source": "https://www.kpl.org/your-library/locations-and-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-kitchener-pioneer-park-library",
+    "kind": "library",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "system": "Kitchener Public Library",
+    "name": "Pioneer Park Library",
+    "address": "150 Pioneer Drive",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.43738785558358,
+      43.394090798700475
+    ],
+    "website": "https://www.kpl.org/your-library/locations-and-hours/pioneer-park-library",
+    "source": "https://www.kpl.org/your-library/locations-and-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-kitchener-southwest-library",
+    "kind": "library",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "system": "Kitchener Public Library",
+    "name": "Southwest Library",
+    "address": "100 Rosenberg Way",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.49848222654427,
+      43.395896407225464
+    ],
+    "website": "https://www.kpl.org/your-library/locations-and-hours/southwest-library",
+    "source": "https://www.kpl.org/your-library/locations-and-hours",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-main-library",
+    "kind": "library",
+    "city": "Waterloo",
+    "area": "Waterloo",
+    "system": "Waterloo Public Library",
+    "name": "Main Library",
+    "address": "35 Albert Street",
+    "locality": "Waterloo",
+    "coordinates": [
+      -80.52450109966213,
+      43.46598633119401
+    ],
+    "website": "https://www.wpl.ca/your-library/locations-hours/main-library",
+    "source": "https://www.wpl.ca/your-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-mccormick",
+    "kind": "library",
+    "city": "Waterloo",
+    "area": "Waterloo",
+    "system": "Waterloo Public Library",
+    "name": "McCormick Pop-Up Library",
+    "address": "500 Parkside Drive",
+    "locality": "Waterloo",
+    "coordinates": [
+      -80.5446631961184,
+      43.489102704609195
+    ],
+    "website": "https://www.wpl.ca/your-library/locations-hours/mccormick-branch",
+    "source": "https://www.wpl.ca/your-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0",
+    "locationNote": "Temporary service at Albert McCormick Community Centre while the branch is renovated. Check the official page for access and hours."
+  },
+  {
+    "id": "lib-waterloo-john-m-harper-branch",
+    "kind": "library",
+    "city": "Waterloo",
+    "area": "Waterloo",
+    "system": "Waterloo Public Library",
+    "name": "John M. Harper Library",
+    "address": "500 Fischer-Hallman Road North",
+    "locality": "Waterloo",
+    "coordinates": [
+      -80.57079185987514,
+      43.474203378043796
+    ],
+    "website": "https://www.wpl.ca/your-library/locations-hours/john-m-harper-branch",
+    "source": "https://www.wpl.ca/your-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-eastside-branch",
+    "kind": "library",
+    "city": "Waterloo",
+    "area": "Waterloo",
+    "system": "Waterloo Public Library",
+    "name": "Eastside Library",
+    "address": "2001 University Avenue East",
+    "locality": "Waterloo",
+    "coordinates": [
+      -80.5010384533083,
+      43.51992238804235
+    ],
+    "website": "https://www.wpl.ca/your-library/locations-hours/eastside-branch",
+    "source": "https://www.wpl.ca/your-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-cambridge-queen-s-square",
+    "kind": "library",
+    "city": "Cambridge",
+    "area": "Waterloo",
+    "system": "Cambridge Public Library",
+    "name": "Queen's Square Library",
+    "address": "1 North Square",
+    "locality": "Cambridge",
+    "coordinates": [
+      -80.3180177040762,
+      43.35947252706235
+    ],
+    "website": "https://cambridgepl.ca/location/queens-square",
+    "source": "https://cambridgepl.ca/hours-locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-cambridge-preston",
+    "kind": "library",
+    "city": "Cambridge",
+    "area": "Waterloo",
+    "system": "Cambridge Public Library",
+    "name": "Preston Library",
+    "address": "435 King St. East",
+    "locality": "Cambridge",
+    "coordinates": [
+      -80.36151209295762,
+      43.39784650915978
+    ],
+    "website": "https://cambridgepl.ca/location/preston",
+    "source": "https://cambridgepl.ca/hours-locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-cambridge-old-post-office",
+    "kind": "library",
+    "city": "Cambridge",
+    "area": "Waterloo",
+    "system": "Cambridge Public Library",
+    "name": "Old Post Office Library",
+    "address": "12 Water St. South",
+    "locality": "Cambridge",
+    "coordinates": [
+      -80.3155057,
+      43.3583556
+    ],
+    "website": "https://cambridgepl.ca/location/old-post-office",
+    "source": "https://cambridgepl.ca/hours-locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-cambridge-hespeler",
+    "kind": "library",
+    "city": "Cambridge",
+    "area": "Waterloo",
+    "system": "Cambridge Public Library",
+    "name": "Hespeler Library",
+    "address": "5 Tannery St. East",
+    "locality": "Cambridge",
+    "coordinates": [
+      -80.30954876617801,
+      43.431217246909405
+    ],
+    "website": "https://cambridgepl.ca/location/hespeler",
+    "source": "https://cambridgepl.ca/hours-locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-cambridge-clemens-mill",
+    "kind": "library",
+    "city": "Cambridge",
+    "area": "Waterloo",
+    "system": "Cambridge Public Library",
+    "name": "Clemens Mill Library",
+    "address": "50 Saginaw Parkway",
+    "locality": "Cambridge",
+    "coordinates": [
+      -80.30034740523314,
+      43.39273437429497
+    ],
+    "website": "https://cambridgepl.ca/location/clemens-mill",
+    "source": "https://cambridgepl.ca/hours-locations",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-ayr-branch",
+    "kind": "library",
+    "city": "North Dumfries",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "Ayr Library",
+    "address": "137 Stanley St.",
+    "locality": "Ayr",
+    "coordinates": [
+      -80.44878007726912,
+      43.2855047778296
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/ayr-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-baden-branch",
+    "kind": "library",
+    "city": "Wilmot",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "Baden Library",
+    "address": "115 Snyder's Rd. E.",
+    "locality": "Baden",
+    "coordinates": [
+      -80.664283070075,
+      43.404200981893844
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/baden-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-bloomingdale-branch",
+    "kind": "library",
+    "city": "Woolwich",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "Bloomingdale Library",
+    "address": "860A Sawmill Rd.",
+    "locality": "Bloomingdale",
+    "coordinates": [
+      -80.46260742671859,
+      43.510429797573636
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/bloomingdale-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-breslau-branch",
+    "kind": "library",
+    "city": "Woolwich",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "Breslau Library",
+    "address": "100 Andover Dr",
+    "locality": "Breslau",
+    "coordinates": [
+      -80.4165344725065,
+      43.471966598566326
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/breslau-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-clyde-satellite-branch",
+    "kind": "library",
+    "city": "North Dumfries",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "Clyde Satellite Library",
+    "address": "1459 Sheffield Rd.",
+    "locality": "Clyde",
+    "coordinates": [
+      -80.22006722892392,
+      43.35897523747892
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/clyde-satellite-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/",
+    "locationNote": "Satellite branch at Clyde and Scott’s Women’s Institute. Opens on scheduled dates; check the official branch page."
+  },
+  {
+    "id": "lib-waterloo-region-elmira-branch",
+    "kind": "library",
+    "city": "Woolwich",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "Elmira Library",
+    "address": "65 Arthur St. S.",
+    "locality": "Elmira",
+    "coordinates": [
+      -80.55871373489008,
+      43.59810980777201
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/elmira-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-linwood-branch",
+    "kind": "library",
+    "city": "Wellesley",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "Linwood Library",
+    "address": "5279 Ament Line",
+    "locality": "Linwood",
+    "coordinates": [
+      -80.72920644635853,
+      43.58380900244775
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/linwood-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-new-dundee-branch",
+    "kind": "library",
+    "city": "Wilmot",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "New Dundee Library",
+    "address": "1176 Queen St.",
+    "locality": "New Dundee",
+    "coordinates": [
+      -80.5378673,
+      43.3503606
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/new-dundee-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "address",
+    "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)"
+  },
+  {
+    "id": "lib-waterloo-region-new-hamburg-branch",
+    "kind": "library",
+    "city": "Wilmot",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "New Hamburg Library",
+    "address": "145 Huron St.",
+    "locality": "New Hamburg",
+    "coordinates": [
+      -80.71233672308763,
+      43.37807486442383
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/new-hamburg-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-st-clements-branch",
+    "kind": "library",
+    "city": "Wellesley",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "St. Clements Library",
+    "address": "3605 Lobsinger Line",
+    "locality": "St. Clements",
+    "coordinates": [
+      -80.65229254450267,
+      43.523333581877885
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/st-clements-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-st-jacobs-branch",
+    "kind": "library",
+    "city": "Woolwich",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "St. Jacobs Library",
+    "address": "29 Queensway Dr.",
+    "locality": "St. Jacobs",
+    "coordinates": [
+      -80.5546513571428,
+      43.539098703298315
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/st-jacobs-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
+  },
+  {
+    "id": "lib-waterloo-region-wellesley-branch",
+    "kind": "library",
+    "city": "Wellesley",
+    "area": "Waterloo",
+    "system": "Region of Waterloo Library",
+    "name": "Wellesley Library",
+    "address": "1137 Henry St.",
+    "locality": "Wellesley",
+    "coordinates": [
+      -80.76390398662603,
+      43.478835287744666
+    ],
+    "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/wellesley-branch/",
+    "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "coordinatePrecision": "mapped",
+    "coordinateSource": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0"
   }
 ]

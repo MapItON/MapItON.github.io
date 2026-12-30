@@ -1,0 +1,21 @@
+{
+  "key": "halton-hills",
+  "source": "https://www.hhpl.ca/hours-and-locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Georgetown Branch",
+      "address": "9 Church Street",
+      "locality": "Georgetown",
+      "website": "https://www.hhpl.ca/hours-and-locations",
+      "id": "georgetown-branch"
+    },
+    {
+      "name": "Acton Branch",
+      "address": "17 River Street",
+      "locality": "Acton",
+      "website": "https://www.hhpl.ca/hours-and-locations",
+      "id": "acton-branch"
+    }
+  ]
+}

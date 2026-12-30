@@ -1,0 +1,97 @@
+{
+  "key": "oakville",
+  "source": "https://opl.ca/locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "45",
+      "name": "Central Branch",
+      "address": "120 Navy Street",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "46",
+      "name": "Clearview Branch",
+      "address": "2860 Kingsway Dr.",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "47",
+      "name": "Glen Abbey Branch",
+      "address": "1415 Third Line",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "48",
+      "name": "Iroquois Ridge Branch",
+      "address": "1051 Glenashton Dr.",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "53",
+      "name": "Sixteen Mile Branch",
+      "address": "3070 Neyagawa Blvd",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "58",
+      "name": "White Oaks",
+      "address": "1070 McCraney Street East",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "59",
+      "name": "Woodside Branch",
+      "address": "1274 Rebecca St.",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "49",
+      "name": "OPL Express @ St Luke's Community Centre",
+      "address": "3114 Dundas St W",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "50",
+      "name": "OPL Express @ Queen Elizabeth Park Community and Cultural Centre",
+      "address": "2302 Bridge Road Oakville, L6L 3L5",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "52",
+      "name": "OPL Express @ Sixteen Mile Sports Complex",
+      "address": "3070 Neyagawa Blvd",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "51",
+      "name": "OPL Express @ River Oaks Community Centre",
+      "address": "2400 Sixth Line Oakville Ontario L6H 3M8",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "54",
+      "name": "StoryWalk @ Bronte Heritage Waterfront Park",
+      "address": "2340 Ontario St",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "55",
+      "name": "StoryWalk @ George Savage Park",
+      "address": "3200 George Savage Ave",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "56",
+      "name": "StoryWalk @ Memorial Park",
+      "address": "120 Oak Park Blvd",
+      "website": "https://opl.ca/locations"
+    },
+    {
+      "id": "57",
+      "name": "StoryWalk @ Tannery and Waterworks Parks",
+      "address": "5 Walker St",
+      "website": "https://opl.ca/locations"
+    }
+  ]
+}

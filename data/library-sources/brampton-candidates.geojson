@@ -1,0 +1,151 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7577594691687,
+          43.6874978010437
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "ID": 39,
+        "FACILITY_NAME": "FOUR CORNERS BRANCH",
+        "ADDRESS": "65 QUEEN ST E",
+        "TYPE": "LIBRARY BRANCH",
+        "STATUS": "ACTIVE",
+        "AGENCY": "CITY OF BRAMPTON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 83,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8234763791276,
+          43.676607971103
+        ]
+      },
+      "properties": {
+        "OBJECTID": 83,
+        "ID": 6,
+        "FACILITY_NAME": "MOUNT PLEASANT VILLAGE BRANCH",
+        "ADDRESS": "100 COMMUTER DR",
+        "TYPE": "LIBRARY BRANCH",
+        "STATUS": "ACTIVE",
+        "AGENCY": "CITY OF BRAMPTON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 85,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6941064802634,
+          43.7938841058638
+        ]
+      },
+      "properties": {
+        "OBJECTID": 85,
+        "ID": 9,
+        "FACILITY_NAME": "GORE MEADOWS BRANCH",
+        "ADDRESS": "10150 THE GORE RD",
+        "TYPE": "LIBRARY BRANCH",
+        "STATUS": "ACTIVE",
+        "AGENCY": "CITY OF BRAMPTON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 92,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7189749343202,
+          43.7182249095624
+        ]
+      },
+      "properties": {
+        "OBJECTID": 92,
+        "ID": 16,
+        "FACILITY_NAME": "CHINGUACOUSY BRANCH",
+        "ADDRESS": "150 CENTRAL PARK DR",
+        "TYPE": "LIBRARY BRANCH",
+        "STATUS": "ACTIVE",
+        "AGENCY": "CITY OF BRAMPTON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 95,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8001225331519,
+          43.7257526904002
+        ]
+      },
+      "properties": {
+        "OBJECTID": 95,
+        "ID": 20,
+        "FACILITY_NAME": "CYRIL CLARK BRANCH",
+        "ADDRESS": "20 LOAFERS LAKE LANE",
+        "TYPE": "LIBRARY BRANCH",
+        "STATUS": "ACTIVE",
+        "AGENCY": "CITY OF BRAMPTON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 99,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7281150982176,
+          43.7607849132316
+        ]
+      },
+      "properties": {
+        "OBJECTID": 99,
+        "ID": 24,
+        "FACILITY_NAME": "NORTHEAST INTERIM SITE",
+        "ADDRESS": "24-55 MOUNTAINASH RD",
+        "TYPE": "LIBRARY BRANCH",
+        "STATUS": "ACTIVE",
+        "AGENCY": "CITY OF BRAMPTON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 112,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7364444470802,
+          43.6521703670007
+        ]
+      },
+      "properties": {
+        "OBJECTID": 112,
+        "ID": 37,
+        "FACILITY_NAME": "SOUTH FLETCHER'S BRANCH",
+        "ADDRESS": "500 RAY LAWSON BLVD",
+        "TYPE": "LIBRARY BRANCH",
+        "STATUS": "ACTIVE",
+        "AGENCY": "CITY OF BRAMPTON"
+      }
+    }
+  ]
+}

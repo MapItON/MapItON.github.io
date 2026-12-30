@@ -1,0 +1,101 @@
+[
+  {
+    "key": "hamilton",
+    "url": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1",
+    "where": "1=1",
+    "outFields": [
+      "OBJECTID",
+      "NAME",
+      "ADDRESS",
+      "COMMUNITY"
+    ],
+    "expectedFeatures": 23,
+    "file": "hamilton-candidates.geojson"
+  },
+  {
+    "key": "brampton",
+    "url": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/Libraries/FeatureServer/0",
+    "where": "1=1",
+    "outFields": [
+      "OBJECTID",
+      "ID",
+      "FACILITY_NAME",
+      "ADDRESS",
+      "TYPE",
+      "STATUS",
+      "AGENCY"
+    ],
+    "expectedFeatures": 7,
+    "file": "brampton-candidates.geojson"
+  },
+  {
+    "key": "mississauga",
+    "url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0",
+    "where": "UPPER(TYPEDESC) LIKE '%LIBRA%' OR LANDMARKTYPE LIKE '%LIB%'",
+    "outFields": [
+      "OBJECTID",
+      "LANDMARKTYPE",
+      "TYPEDESC",
+      "LANDMARKNAME",
+      "LANDMARKWEBSITE",
+      "STNO",
+      "STNAME",
+      "SUFFIX",
+      "POSTDIR",
+      "STSUB",
+      "CITY",
+      "SERVSTAT"
+    ],
+    "expectedFeatures": 17,
+    "file": "mississauga-candidates.geojson"
+  },
+  {
+    "key": "peel",
+    "url": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Points_of_Interest/FeatureServer/0",
+    "where": "LM_TYPE='Library'",
+    "outFields": [
+      "OBJECTID",
+      "LM_ID",
+      "LM_NAME",
+      "STR_ADDR",
+      "MUN",
+      "POSTAL",
+      "WEBSITE",
+      "UPDATED"
+    ],
+    "expectedFeatures": 33,
+    "file": "peel-candidates.geojson"
+  },
+  {
+    "key": "waterloo",
+    "url": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0",
+    "where": "1=1",
+    "outFields": [
+      "OBJECTID",
+      "Name",
+      "Municipality",
+      "Address",
+      "Organization",
+      "Website",
+      "IN_RMW"
+    ],
+    "expectedFeatures": 70,
+    "file": "waterloo-candidates.geojson"
+  },
+  {
+    "key": "peel-library-civic",
+    "url": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0",
+    "where": "(STREETNUM='8405' AND UPPER(STREETNAME) LIKE '%FINANCIAL%' AND UPPER(MUNICIPALITY)='BRAMPTON') OR (STREETNUM='8750' AND UPPER(STREETNAME) LIKE '%GORE%' AND UPPER(MUNICIPALITY)='BRAMPTON') OR (STREETNUM='10705' AND UPPER(STREETNAME) LIKE '%BRAMALEA%' AND UPPER(MUNICIPALITY)='BRAMPTON') OR (STREETNUM='9050' AND UPPER(STREETNAME) LIKE '%BRAMALEA%' AND UPPER(MUNICIPALITY)='BRAMPTON') OR (STREETNUM='6215' AND UPPER(STREETNAME) LIKE '%CHURCH%' AND UPPER(MUNICIPALITY)='CALEDON') OR (STREETNUM='225' AND UPPER(STREETNAME) LIKE '%DOUGALL%' AND UPPER(MUNICIPALITY)='CALEDON')",
+    "outFields": [
+      "OBJECTID",
+      "STREETNUM",
+      "UNIT_IDENTIFIER",
+      "STREETNAME",
+      "STREETDIRECTION",
+      "STREETTYPE",
+      "MUNICIPALITY"
+    ],
+    "expectedFeatures": 8,
+    "file": "peel-civic-candidates.geojson"
+  }
+]

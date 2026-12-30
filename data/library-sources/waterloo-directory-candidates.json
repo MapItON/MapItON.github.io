@@ -1,0 +1,31 @@
+{
+  "key": "waterloo",
+  "source": "https://www.wpl.ca/your-library/locations-hours/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Main Library",
+      "address": "35 Albert Street",
+      "website": "https://www.wpl.ca/your-library/locations-hours/main-library",
+      "id": "main-library"
+    },
+    {
+      "name": "McCormick Branch (Temporarily Closed): Pop-Up Library Now Open",
+      "address": "500 Parkside Drive",
+      "website": "https://www.wpl.ca/your-library/locations-hours/mccormick-branch",
+      "id": "mccormick-branch-temporarily-closed-pop-up-library-now-open"
+    },
+    {
+      "name": "John M. Harper Branch",
+      "address": "500 Fischer-Hallman Road North",
+      "website": "https://www.wpl.ca/your-library/locations-hours/john-m-harper-branch",
+      "id": "john-m-harper-branch"
+    },
+    {
+      "name": "Eastside Branch",
+      "address": "2001 University Avenue East",
+      "website": "https://www.wpl.ca/your-library/locations-hours/eastside-branch",
+      "id": "eastside-branch"
+    }
+  ]
+}

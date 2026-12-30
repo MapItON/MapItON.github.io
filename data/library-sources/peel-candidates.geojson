@@ -1,0 +1,704 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 606,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6505983186121,
+          43.5117625543678
+        ]
+      },
+      "properties": {
+        "OBJECTID": 606,
+        "LM_ID": "SS-LIB-001",
+        "LM_NAME": "Clarkson Library",
+        "STR_ADDR": "2475 Truscott Dr",
+        "MUN": "Mississauga",
+        "POSTAL": "L5J 2B3",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/clarkson-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 607,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6277556120603,
+          43.5310036213339
+        ]
+      },
+      "properties": {
+        "OBJECTID": 607,
+        "LM_ID": "SS-LIB-002",
+        "LM_NAME": "Lorne Park Library",
+        "STR_ADDR": "1474 Truscott Dr",
+        "MUN": "Mississauga",
+        "POSTAL": "L5J 1Z2",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/lorne-park-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 608,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6532881799376,
+          43.5303689524654
+        ]
+      },
+      "properties": {
+        "OBJECTID": 608,
+        "LM_ID": "SS-LIB-003",
+        "LM_NAME": "Sheridan Library",
+        "STR_ADDR": "2225 Erin Mills Pky",
+        "MUN": "Mississauga",
+        "POSTAL": "L5K 1T9",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/sheridan-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 609,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6847441286886,
+          43.5422443614879
+        ]
+      },
+      "properties": {
+        "OBJECTID": 609,
+        "LM_ID": "SS-LIB-004",
+        "LM_NAME": "South Common Library",
+        "STR_ADDR": "2233 South Millway",
+        "MUN": "Mississauga",
+        "POSTAL": "L5L 3H7",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/south-common-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 610,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7463353692106,
+          43.5528570663512
+        ]
+      },
+      "properties": {
+        "OBJECTID": 610,
+        "LM_ID": "SS-LIB-005",
+        "LM_NAME": "Churchill Meadows Library",
+        "STR_ADDR": "3801 Thomas St",
+        "MUN": "Mississauga",
+        "POSTAL": "L5M 7G2",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/churchill-meadows-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 611,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5863837882665,
+          43.5516399516203
+        ]
+      },
+      "properties": {
+        "OBJECTID": 611,
+        "LM_ID": "SS-LIB-006",
+        "LM_NAME": "Port Credit Library",
+        "STR_ADDR": "20 Lakeshore Rd E",
+        "MUN": "Mississauga",
+        "POSTAL": "L5G 1C8",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/port-credit-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 612,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7176448522939,
+          43.5563416473562
+        ]
+      },
+      "properties": {
+        "OBJECTID": 612,
+        "LM_ID": "SS-LIB-007",
+        "LM_NAME": "Erin Meadows Library",
+        "STR_ADDR": "2800 Erin Centre Blvd",
+        "MUN": "Mississauga",
+        "POSTAL": "L5M 6R5",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/erin-meadows-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 613,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.64956187799,
+          43.5627121236959
+        ]
+      },
+      "properties": {
+        "OBJECTID": 613,
+        "LM_ID": "SS-LIB-008",
+        "LM_NAME": "Woodlands Library",
+        "STR_ADDR": "3255 Erindale Station Rd",
+        "MUN": "Mississauga",
+        "POSTAL": "L5C 1Y5",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/woodlands-library",
+        "UPDATED": "2019-10-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 614,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6171848175278,
+          43.5804666474833
+        ]
+      },
+      "properties": {
+        "OBJECTID": 614,
+        "LM_ID": "SS-LIB-009",
+        "LM_NAME": "Cooksville Library",
+        "STR_ADDR": "3024 Hurontario St",
+        "MUN": "Mississauga",
+        "POSTAL": "L5B 4M4",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/cooksville-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 615,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7562337026361,
+          43.5853000930487
+        ]
+      },
+      "properties": {
+        "OBJECTID": 615,
+        "LM_ID": "SS-LIB-010",
+        "LM_NAME": "Meadowvale Library ",
+        "STR_ADDR": "6655 Glen Erin Dr",
+        "MUN": "Mississauga",
+        "POSTAL": "L5N 2R5",
+        "WEBSITE": "https://www.mississauga.ca/portal/residents/meadowvalelibrary",
+        "UPDATED": "2019-10-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 616,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7169371234943,
+          43.5837434721529
+        ]
+      },
+      "properties": {
+        "OBJECTID": 616,
+        "LM_ID": "SS-LIB-011",
+        "LM_NAME": "Streetsville Library",
+        "STR_ADDR": "112 Queen St S",
+        "MUN": "Mississauga",
+        "POSTAL": "L5M 1K8",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/streetsville-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 617,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5632018228161,
+          43.5833840253751
+        ]
+      },
+      "properties": {
+        "OBJECTID": 617,
+        "LM_ID": "SS-LIB-012",
+        "LM_NAME": "Lakeview Library",
+        "STR_ADDR": "1110 Atwater Ave",
+        "MUN": "Mississauga",
+        "POSTAL": "L5E 1M9",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/lakeview-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 618,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6437260028953,
+          43.5876045914182
+        ]
+      },
+      "properties": {
+        "OBJECTID": 618,
+        "LM_ID": "SS-LIB-013",
+        "LM_NAME": "Mississauga Central Library",
+        "STR_ADDR": "301 Burnhamthorpe Rd W",
+        "MUN": "Mississauga",
+        "POSTAL": "L5B 3Y3",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/central-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 619,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6239782166066,
+          43.5965604219516
+        ]
+      },
+      "properties": {
+        "OBJECTID": 619,
+        "LM_ID": "SS-LIB-014",
+        "LM_NAME": "Mississauga Valley Library",
+        "STR_ADDR": "1275 Mississauga Valley Blvd",
+        "MUN": "Mississauga",
+        "POSTAL": "L5A 3R8",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/mississauga-valley-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 620,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6535314448679,
+          43.6166415111354
+        ]
+      },
+      "properties": {
+        "OBJECTID": 620,
+        "LM_ID": "SS-LIB-015",
+        "LM_NAME": "Frank McKechnie Library",
+        "STR_ADDR": "310 Bristol Rd E",
+        "MUN": "Mississauga",
+        "POSTAL": "L4Z 3V5",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/frank-mckechnie-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 621,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.710073010744,
+          43.6237443469072
+        ]
+      },
+      "properties": {
+        "OBJECTID": 621,
+        "LM_ID": "SS-LIB-017",
+        "LM_NAME": "Courtney Park Library",
+        "STR_ADDR": "730 Courtneypark Dr W",
+        "MUN": "Mississauga",
+        "POSTAL": "L5W 1L9",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/courtneypark-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 622,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7362086571282,
+          43.6529653883363
+        ]
+      },
+      "properties": {
+        "OBJECTID": 622,
+        "LM_ID": "SS-LIB-018",
+        "LM_NAME": "South Fletcher's Branch Library",
+        "STR_ADDR": "500 Ray Lawson Blvd",
+        "MUN": "Brampton",
+        "POSTAL": "L6Y 5B3",
+        "WEBSITE": "https://www.bramptonlibrary.ca/index.php/south-fletcher-s-branch",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 623,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8237483479839,
+          43.6765424919669
+        ]
+      },
+      "properties": {
+        "OBJECTID": 623,
+        "LM_ID": "SS-LIB-019",
+        "LM_NAME": "Mount Pleasant Village Branch Library",
+        "STR_ADDR": "100 Commuter Dr",
+        "MUN": "Brampton",
+        "POSTAL": "L7A 0G2",
+        "WEBSITE": "https://www.bramptonlibrary.ca/index.php/mount-pleasant-village-branch",
+        "UPDATED": "2019-09-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 624,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7577540487622,
+          43.6873398890985
+        ]
+      },
+      "properties": {
+        "OBJECTID": 624,
+        "LM_ID": "SS-LIB-020",
+        "LM_NAME": "Four Corners Branch & Administrative Office",
+        "STR_ADDR": "65 Queen St E",
+        "MUN": "Brampton",
+        "POSTAL": "L6W 3L6",
+        "WEBSITE": "https://www.bramptonlibrary.ca/index.php/four-corners-branch",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 625,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7236160233875,
+          43.7275133563464
+        ]
+      },
+      "properties": {
+        "OBJECTID": 625,
+        "LM_ID": "SS-LIB-021",
+        "LM_NAME": "Chinguacousy Branch Libary",
+        "STR_ADDR": "9050 Bramalea Rd",
+        "MUN": "Brampton",
+        "POSTAL": "L6S6G7",
+        "WEBSITE": "https://www.bramptonlibrary.ca/index.php/chinguacousy-branch",
+        "UPDATED": "2023-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 626,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6387035129559,
+          43.7233010832501
+        ]
+      },
+      "properties": {
+        "OBJECTID": 626,
+        "LM_ID": "SS-LIB-022",
+        "LM_NAME": "Malton Library",
+        "STR_ADDR": "3540 Morning Star Dr",
+        "MUN": "Mississauga",
+        "POSTAL": "L4T 1Y2",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/malton-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 627,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7999742535945,
+          43.7256513225074
+        ]
+      },
+      "properties": {
+        "OBJECTID": 627,
+        "LM_ID": "SS-LIB-023",
+        "LM_NAME": "Cyril Clark Branch Library",
+        "STR_ADDR": "20 Loafer's Lake Lane",
+        "MUN": "Brampton",
+        "POSTAL": "L6Z 1X9",
+        "WEBSITE": "https://www.bramptonlibrary.ca/index.php/cyril-clark-branch",
+        "UPDATED": "2019-10-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 628,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8334569217068,
+          43.7436847444675
+        ]
+      },
+      "properties": {
+        "OBJECTID": 628,
+        "LM_ID": "SS-LIB-024",
+        "LM_NAME": "Margaret Dunn Valleywood Branch",
+        "STR_ADDR": "20 Snelcrest Dr",
+        "MUN": "Caledon",
+        "POSTAL": "L7C 1B5",
+        "WEBSITE": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 629,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0126121969792,
+          43.792730394562
+        ]
+      },
+      "properties": {
+        "OBJECTID": 629,
+        "LM_ID": "SS-LIB-026",
+        "LM_NAME": "Belfountain Branch Holds Lockers",
+        "STR_ADDR": "17204 Mississauga Rd",
+        "MUN": "Caledon",
+        "POSTAL": "L7K 0E9",
+        "WEBSITE": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+        "UPDATED": "2019-09-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 630,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9363342804641,
+          43.8005893997725
+        ]
+      },
+      "properties": {
+        "OBJECTID": 630,
+        "LM_ID": "SS-LIB-027",
+        "LM_NAME": "Inglewood Branch Library",
+        "STR_ADDR": "15825 McLaughlin Rd",
+        "MUN": "Caledon",
+        "POSTAL": "L7C 1H4",
+        "WEBSITE": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 631,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0641505896805,
+          43.8588105072871
+        ]
+      },
+      "properties": {
+        "OBJECTID": 631,
+        "LM_ID": "SS-LIB-028",
+        "LM_NAME": "Alton Branch Library",
+        "STR_ADDR": "35 Station St",
+        "MUN": "Caledon",
+        "POSTAL": "L7K 0E2",
+        "WEBSITE": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 632,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9929818331738,
+          43.8590176261588
+        ]
+      },
+      "properties": {
+        "OBJECTID": 632,
+        "LM_ID": "SS-LIB-029",
+        "LM_NAME": "Caledon Village Branch Library",
+        "STR_ADDR": "18313 Hurontario St",
+        "MUN": "Caledon",
+        "POSTAL": "L7K 0X7",
+        "WEBSITE": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 633,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7346436821668,
+          43.8763277405294
+        ]
+      },
+      "properties": {
+        "OBJECTID": 633,
+        "LM_ID": "SS-LIB-030",
+        "LM_NAME": "Albion-Bolton Branch Library",
+        "STR_ADDR": "150 Queen St S",
+        "MUN": "Caledon",
+        "POSTAL": "L7E 1E3",
+        "WEBSITE": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 634,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8554596614482,
+          43.8802114035403
+        ]
+      },
+      "properties": {
+        "OBJECTID": 634,
+        "LM_ID": "SS-LIB-031",
+        "LM_NAME": "Caledon East Branch Library",
+        "STR_ADDR": "6500 Old Church Rd",
+        "MUN": "Caledon",
+        "POSTAL": "L7C 0H3",
+        "WEBSITE": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 635,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6029621280719,
+          43.6209921633619
+        ]
+      },
+      "properties": {
+        "OBJECTID": 635,
+        "LM_ID": "SS-LIB-032",
+        "LM_NAME": "Burnhamthorpe Library",
+        "STR_ADDR": "3650 Dixie Rd",
+        "MUN": "Mississauga",
+        "POSTAL": "L4Y 3V9",
+        "WEBSITE": "https://web.mississauga.ca/library/locations/burnhamthorpe-library",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 636,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6942361004118,
+          43.7940062397649
+        ]
+      },
+      "properties": {
+        "OBJECTID": 636,
+        "LM_ID": "SS-LIB-033",
+        "LM_NAME": "Gore Meadows Branch Library",
+        "STR_ADDR": "10150 The Gore Rd",
+        "MUN": "Brampton",
+        "POSTAL": "L6P 0A6",
+        "WEBSITE": "https://www.bramptonlibrary.ca/index.php/gore-meadows-branch",
+        "UPDATED": "2019-09-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 909,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.760894178364,
+          43.7580240090762
+        ]
+      },
+      "properties": {
+        "OBJECTID": 909,
+        "LM_ID": "SS-LIB-025",
+        "LM_NAME": "Springdale Branch Library",
+        "STR_ADDR": "10705 Bramalea Rd",
+        "MUN": "Brampton",
+        "POSTAL": "L6R 0C1",
+        "WEBSITE": "https://www.bramptonlibrary.ca/index.php/four-corners-branch?layout=edit&id=89",
+        "UPDATED": "2019-10-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1225,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7902080189606,
+          43.6354887673596
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1225,
+        "LM_ID": "SS-LIB-034",
+        "LM_NAME": "Brampton Southwest Library",
+        "STR_ADDR": "8405 Financial Dr",
+        "MUN": "Brampton",
+        "POSTAL": "L6Y 1M1",
+        "WEBSITE": "https://www.bramptonlibrary.ca/index.php/south-west-branch",
+        "UPDATED": "2021-02-01"
+      }
+    }
+  ]
+}

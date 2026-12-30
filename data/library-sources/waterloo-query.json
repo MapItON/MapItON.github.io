@@ -1,0 +1,15 @@
+{
+  "key": "waterloo",
+  "url": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0",
+  "where": "1=1",
+  "outFields": [
+    "OBJECTID",
+    "Name",
+    "Municipality",
+    "Address",
+    "Organization",
+    "Website",
+    "IN_RMW"
+  ],
+  "expectedFeatures": 70
+}

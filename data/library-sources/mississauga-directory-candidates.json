@@ -1,0 +1,121 @@
+{
+  "key": "mississauga",
+  "source": "https://www.mississauga.ca/library/locations/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Burnhamthorpe Library",
+      "address": "3650 Dixie Rd #101",
+      "website": "https://www.mississauga.ca/library/locations/burnhamthorpe-library/",
+      "id": "burnhamthorpe-library"
+    },
+    {
+      "name": "Churchill Meadows Library",
+      "address": "3801 Thomas Street",
+      "website": "https://www.mississauga.ca/library/locations/churchill-meadows-library/",
+      "id": "churchill-meadows-library"
+    },
+    {
+      "name": "Clarkson Library",
+      "address": "2475 Truscott Drive",
+      "website": "https://www.mississauga.ca/library/locations/clarkson-library/",
+      "id": "clarkson-library"
+    },
+    {
+      "name": "Cooksville Library",
+      "address": "3024 Hurontario Street",
+      "website": "https://www.mississauga.ca/library/locations/cooksville-library/",
+      "id": "cooksville-library"
+    },
+    {
+      "name": "Courtneypark Library",
+      "address": "730 Courtneypark Drive West",
+      "website": "https://www.mississauga.ca/library/locations/courtneypark-library/",
+      "id": "courtneypark-library"
+    },
+    {
+      "name": "Erin Meadows Library",
+      "address": "2800 Erin Centre Boulevard",
+      "website": "https://www.mississauga.ca/library/locations/erin-meadows-library/",
+      "id": "erin-meadows-library"
+    },
+    {
+      "name": "Frank McKechnie Library",
+      "address": "310 Bristol Road East",
+      "website": "https://www.mississauga.ca/library/locations/frank-mckechnie-library/",
+      "id": "frank-mckechnie-library"
+    },
+    {
+      "name": "Hazel McCallion Central Library",
+      "address": "301 Burnhamthorpe Road West",
+      "website": "https://www.mississauga.ca/library/locations/hazel-mccallion-central-library/",
+      "id": "hazel-mccallion-central-library"
+    },
+    {
+      "name": "Lakeview Library",
+      "address": "1110 Atwater Avenue",
+      "website": "https://www.mississauga.ca/library/locations/lakeview-library/",
+      "id": "lakeview-library"
+    },
+    {
+      "name": "Lorne Park Library",
+      "address": "1474 Truscott Drive",
+      "website": "https://www.mississauga.ca/library/locations/lorne-park-library/",
+      "id": "lorne-park-library"
+    },
+    {
+      "name": "Malton Library",
+      "address": "3540 Morning Star Drive",
+      "website": "https://www.mississauga.ca/library/locations/malton-library/",
+      "id": "malton-library"
+    },
+    {
+      "name": "Meadowvale Library",
+      "address": "6655 Glen Erin Drive",
+      "website": "https://www.mississauga.ca/library/locations/meadowvale-library/",
+      "id": "meadowvale-library"
+    },
+    {
+      "name": "Mississauga Valley Library",
+      "address": "1275 Mississauga Valley Boulevard",
+      "website": "https://www.mississauga.ca/library/locations/mississauga-valley-library/",
+      "id": "mississauga-valley-library"
+    },
+    {
+      "name": "Port Credit Library",
+      "address": "20 Lakeshore Road East",
+      "website": "https://www.mississauga.ca/library/locations/port-credit-library/",
+      "id": "port-credit-library"
+    },
+    {
+      "name": "Sheridan Library",
+      "address": "2225 Erin Mills Parkway",
+      "website": "https://www.mississauga.ca/library/locations/sheridan-library/",
+      "id": "sheridan-library"
+    },
+    {
+      "name": "South Common Library",
+      "address": "2233 South Millway",
+      "website": "https://www.mississauga.ca/library/locations/south-common-library/",
+      "id": "south-common-library"
+    },
+    {
+      "name": "South Common Pop Up Library",
+      "address": "2150 Burnhamthorpe Road West",
+      "website": "https://www.mississauga.ca/library/locations/south-common-pop-up-library/",
+      "id": "south-common-pop-up-library"
+    },
+    {
+      "name": "Streetsville Library",
+      "address": "112 Queen Street South",
+      "website": "https://www.mississauga.ca/library/locations/streetsville-library/",
+      "id": "streetsville-library"
+    },
+    {
+      "name": "Woodlands Library",
+      "address": "3255 Erindale Station Road",
+      "website": "https://www.mississauga.ca/library/locations/woodlands-library/",
+      "id": "woodlands-library"
+    }
+  ]
+}

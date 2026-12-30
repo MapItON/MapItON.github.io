@@ -1,0 +1,79 @@
+{
+  "key": "waterloo-region",
+  "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Ayr Branch",
+      "address": "137 Stanley St.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/ayr-branch/",
+      "id": "ayr-branch"
+    },
+    {
+      "name": "Baden Branch",
+      "address": "115 Snyder's Rd. E.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/baden-branch/",
+      "id": "baden-branch"
+    },
+    {
+      "name": "Bloomingdale Branch",
+      "address": "860A Sawmill Rd.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/bloomingdale-branch/",
+      "id": "bloomingdale-branch"
+    },
+    {
+      "name": "Breslau Branch",
+      "address": "100 Andover Dr",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/breslau-branch/",
+      "id": "breslau-branch"
+    },
+    {
+      "name": "Clyde Satellite Branch",
+      "address": "1459 Sheffield Rd.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/clyde-satellite-branch/",
+      "id": "clyde-satellite-branch"
+    },
+    {
+      "name": "Elmira Branch",
+      "address": "65 Arthur St. S.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/elmira-branch/",
+      "id": "elmira-branch"
+    },
+    {
+      "name": "Linwood Branch",
+      "address": "5279 Ament Line",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/linwood-branch/",
+      "id": "linwood-branch"
+    },
+    {
+      "name": "New Dundee Branch",
+      "address": "1176 Queen St.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/new-dundee-branch/",
+      "id": "new-dundee-branch"
+    },
+    {
+      "name": "New Hamburg Branch",
+      "address": "145 Huron St.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/new-hamburg-branch/",
+      "id": "new-hamburg-branch"
+    },
+    {
+      "name": "St Clements Branch",
+      "address": "3605 Lobsinger Line",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/st-clements-branch/",
+      "id": "st-clements-branch"
+    },
+    {
+      "name": "St Jacobs Branch",
+      "address": "29 Queensway Dr.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/st-jacobs-branch/",
+      "id": "st-jacobs-branch"
+    },
+    {
+      "name": "Wellesley Branch",
+      "address": "1137 Henry St.",
+      "website": "https://www.rwlibrary.ca/about-the-library/locations-hours/wellesley-branch/",
+      "id": "wellesley-branch"
+    }
+  ]
+}

@@ -1,0 +1,1405 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.44878007726912,
+          43.2855047778296
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "Name": "Ayr Branch Library",
+        "Municipality": "North Dumfries",
+        "Address": "137 Stanley Street",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.664283070075,
+          43.404200981893844
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "Name": "Baden Branch Library",
+        "Municipality": "Wilmot",
+        "Address": "115 Snyder'S Road East",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.46260742671859,
+          43.510429797573636
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "Name": "Bloomingdale Branch Library",
+        "Municipality": "Woolwich",
+        "Address": "860 Sawmill Road East",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.55871373489008,
+          43.59810980777201
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "Name": "Elmira Branch Library",
+        "Municipality": "Woolwich",
+        "Address": "65 Arthur Street South",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.72920644635853,
+          43.58380900244775
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "Name": "Linwood Branch Library",
+        "Municipality": "Wellesley",
+        "Address": "5279 Ament Line",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.53637516791194,
+          43.352012973953045
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "Name": "New Dundee Branch Library",
+        "Municipality": "Wilmot",
+        "Address": "136 Main Street",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.71233672308763,
+          43.37807486442383
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "Name": "New Hamburg Branch Library",
+        "Municipality": "Wilmot",
+        "Address": "145 Huron Street",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.65229254450267,
+          43.523333581877885
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "Name": "St. Clements Branch Library",
+        "Municipality": "Wellesley",
+        "Address": "3605 Lobsinger Line",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5546513571428,
+          43.539098703298315
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "Name": "St. Jacobs Branch Library",
+        "Municipality": "Woolwich",
+        "Address": "29 Queensway Drive",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.76390398662603,
+          43.478835287744666
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "Name": "Wellesley Branch Library",
+        "Municipality": "Wellesley",
+        "Address": "1137 Henry Street",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.52330254539461,
+          43.42627042834337
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11,
+        "Name": "Forest Heights Community Library",
+        "Municipality": "Kitchener",
+        "Address": "251 Fischer-Hallman Road",
+        "Organization": "Kitchener Public Library",
+        "Website": "https://www.kpl.org/your-library/locations-and-hours/forest-heights-library",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.48631691875747,
+          43.45271963288621
+        ]
+      },
+      "properties": {
+        "OBJECTID": 12,
+        "Name": "Kitchener Central Library",
+        "Municipality": "Kitchener",
+        "Address": "85 Queen Street North",
+        "Organization": "Kitchener Public Library",
+        "Website": "https://www.kpl.org/your-library/locations-and-hours/central-library",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.52450109966213,
+          43.46598633119401
+        ]
+      },
+      "properties": {
+        "OBJECTID": 13,
+        "Name": "Waterloo Main Library",
+        "Municipality": "Waterloo",
+        "Address": "35 Albert Street",
+        "Organization": "Waterloo Public Library",
+        "Website": "http://www.wpl.ca/location/main-library/",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5446631961184,
+          43.489102704609195
+        ]
+      },
+      "properties": {
+        "OBJECTID": 14,
+        "Name": "Mccormick Branch Library ",
+        "Municipality": "Waterloo",
+        "Address": "500 Parkside Drive",
+        "Organization": "Waterloo Public Library",
+        "Website": "http://www.wpl.ca/location/mccormick-branch/",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.43738785558358,
+          43.394090798700475
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15,
+        "Name": "Pioneer Park Community Library",
+        "Municipality": "Kitchener",
+        "Address": "150 Pioneer Drive",
+        "Organization": "Kitchener Public Library",
+        "Website": "https://www.kpl.org/your-library/locations-and-hours/pioneer-park-library",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4370553909735,
+          43.45751221427706
+        ]
+      },
+      "properties": {
+        "OBJECTID": 16,
+        "Name": "Grand River Stanley Park Community Library",
+        "Municipality": "Kitchener",
+        "Address": "175 Indian Road",
+        "Organization": "Kitchener Public Library",
+        "Website": "https://www.kpl.org/your-library/locations-and-hours/grand-river-stanley-park-library",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.30954876617801,
+          43.431217246909405
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17,
+        "Name": "Hespeler Library",
+        "Municipality": "Cambridge",
+        "Address": "5 Tannery Street East",
+        "Organization": "Cambridge Libraries",
+        "Website": "https://ideaexchange.org/hours-locations",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.3180177040762,
+          43.35947252706235
+        ]
+      },
+      "properties": {
+        "OBJECTID": 18,
+        "Name": "Queen'S Square Library",
+        "Municipality": "Cambridge",
+        "Address": "1 North Square",
+        "Organization": "Cambridge Libraries",
+        "Website": "https://ideaexchange.org/hours-locations",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.36151209295762,
+          43.39784650915978
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19,
+        "Name": "Preston Library",
+        "Municipality": "Cambridge",
+        "Address": "435 King Street East",
+        "Organization": "Cambridge Libraries",
+        "Website": "https://ideaexchange.org/hours-locations",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.30034740523314,
+          43.39273437429497
+        ]
+      },
+      "properties": {
+        "OBJECTID": 20,
+        "Name": "Clemens Mill Library",
+        "Municipality": "Cambridge",
+        "Address": "50 Saginaw Parkway",
+        "Organization": "Cambridge Libraries",
+        "Website": "https://ideaexchange.org/hours-locations",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.42596013921919,
+          43.10097135345598
+        ]
+      },
+      "properties": {
+        "OBJECTID": 21,
+        "Name": "Burford Branch Library",
+        "Municipality": "Brant",
+        "Address": "24 Park Ave",
+        "Organization": "County Of Brant Public Library",
+        "Website": "http://olco.canlib.ca/client/brant",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.37487371838307,
+          43.273360645522445
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22,
+        "Name": "Glen Morris Branch Library",
+        "Municipality": "Brant",
+        "Address": "474 East River Road",
+        "Organization": "County Of Brant Public Library",
+        "Website": "http://olco.canlib.ca/client/brant",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.3860222962785,
+          43.193578231815145
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23,
+        "Name": "Paris Branch Library",
+        "Municipality": "Brant",
+        "Address": "12 William Street",
+        "Organization": "County Of Brant Public Library",
+        "Website": "http://olco.canlib.ca/client/brant",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.3738978284317,
+          43.02548114299617
+        ]
+      },
+      "properties": {
+        "OBJECTID": 24,
+        "Name": "Scotland-Oakland Branch Library",
+        "Municipality": "Brant",
+        "Address": "281 Oakland Road",
+        "Organization": "County Of Brant Public Library",
+        "Website": "http://olco.canlib.ca/client/brant",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.25529164291872,
+          43.2506591714841
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25,
+        "Name": "St. George Branch Library",
+        "Municipality": "Brant",
+        "Address": "78 Main Street North",
+        "Organization": "County Of Brant Public Library",
+        "Website": "http://olco.canlib.ca/client/brant",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.14670857772565,
+          43.23661265928211
+        ]
+      },
+      "properties": {
+        "OBJECTID": 27,
+        "Name": "Lynden Branch Library",
+        "Municipality": "Hamilton",
+        "Address": "110 Lynden Road",
+        "Organization": "Hamilton Public Library",
+        "Website": "http://www.hpl.ca/branches/lynden-branch",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95756644086124,
+          43.33451032809777
+        ]
+      },
+      "properties": {
+        "OBJECTID": 28,
+        "Name": "Millgrove Branch Library",
+        "Municipality": "Hamilton",
+        "Address": "857 Millgrove Side Road",
+        "Organization": "Hamilton Public Library",
+        "Website": "http://www.hpl.ca/branches/millgrove-branch",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.03763178168673,
+          43.3953034547932
+        ]
+      },
+      "properties": {
+        "OBJECTID": 29,
+        "Name": "Freelton Branch Library",
+        "Municipality": "Hamilton",
+        "Address": "1803 Brock Road",
+        "Organization": "Hamilton Public Library",
+        "Website": "http://www.hpl.ca/branches/freelton-branch",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.00537189029265,
+          43.37721613454787
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30,
+        "Name": "Carlisle Branch Library",
+        "Municipality": "Hamilton",
+        "Address": "1496 Centre Road ",
+        "Organization": "Hamilton Public Library",
+        "Website": "http://www.hpl.ca/branches/carlisle-branch",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8920611253288,
+          43.33465972326408
+        ]
+      },
+      "properties": {
+        "OBJECTID": 31,
+        "Name": "Waterdown Branch Library",
+        "Municipality": "Hamilton",
+        "Address": "25 Mill Street North",
+        "Organization": "Hamilton Public Library",
+        "Website": "http://www.hpl.ca/branches/waterdown-branch",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.97695467084141,
+          43.225641302740776
+        ]
+      },
+      "properties": {
+        "OBJECTID": 32,
+        "Name": "Ancaster Branch Library",
+        "Municipality": "Hamilton",
+        "Address": "300 Wilson Street East",
+        "Organization": "Hamilton Public Library",
+        "Website": "http://www.hpl.ca/branches/ancaster-branch",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.95533201826419,
+          43.73249720698668
+        ]
+      },
+      "properties": {
+        "OBJECTID": 33,
+        "Name": "Listowel Branch Library",
+        "Municipality": "Perth",
+        "Address": "260 Main Street West",
+        "Organization": "North Perth Public Library",
+        "Website": "http://www.northperth.library.on.ca/locations.php",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.01987232066452,
+          43.6667298969725
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34,
+        "Name": "Atwood Branch Library",
+        "Municipality": "Perth",
+        "Address": "218A Main Street",
+        "Organization": "North Perth Public Library",
+        "Website": "http://www.northperth.library.on.ca/locations.php",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.08196275420859,
+          43.58722521762668
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35,
+        "Name": "Monkton Branch Library",
+        "Municipality": "Perth",
+        "Address": "216 Winstanley Street",
+        "Organization": "North Perth Public Library",
+        "Website": "http://www.northperth.library.on.ca/locations.php",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.84140411110977,
+          42.86249467365329
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36,
+        "Name": "Brownsville Public Library",
+        "Municipality": "Oxford",
+        "Address": "292240 Culloden Road",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/Brancheshours/brownsville.aspx",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.65325829999917,
+          43.02354321060508
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37,
+        "Name": "Burgessville Public Library",
+        "Municipality": "Oxford",
+        "Address": "604 Main Street South",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/burgessville/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.99003364872496,
+          43.240770172856145
+        ]
+      },
+      "properties": {
+        "OBJECTID": 38,
+        "Name": "Harrington Public Library",
+        "Municipality": "Oxford",
+        "Address": "539 Victoria Street",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/harrington/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.90111284648084,
+          43.15579314047854
+        ]
+      },
+      "properties": {
+        "OBJECTID": 39,
+        "Name": "Embro Public Library",
+        "Municipality": "Oxford",
+        "Address": "135 Huron Street",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/embro/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.88326860842295,
+          43.037315492614546
+        ]
+      },
+      "properties": {
+        "OBJECTID": 40,
+        "Name": "Ingersoll Public Library",
+        "Municipality": "Oxford",
+        "Address": "130 Oxford Street",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/ingersoll/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.70626669860658,
+          43.20364218698185
+        ]
+      },
+      "properties": {
+        "OBJECTID": 41,
+        "Name": "Innerkip Public Library",
+        "Municipality": "Oxford",
+        "Address": "695566 17Th Line",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/innerkip/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.79249317092946,
+          42.95858603162271
+        ]
+      },
+      "properties": {
+        "OBJECTID": 42,
+        "Name": "Mount Elgin Public Library",
+        "Municipality": "Oxford",
+        "Address": "333204 Plank Line",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/mount_elgin/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.59762259857509,
+          42.98650366787292
+        ]
+      },
+      "properties": {
+        "OBJECTID": 43,
+        "Name": "Norwich Public Library",
+        "Municipality": "Oxford",
+        "Address": "10 Tidey Street",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/norwich/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.6049509523232,
+          42.92627624637552
+        ]
+      },
+      "properties": {
+        "OBJECTID": 44,
+        "Name": "Otterville Public Library",
+        "Municipality": "Oxford",
+        "Address": "207 Main Street West",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/otterville/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.61627511060178,
+          43.30522380111909
+        ]
+      },
+      "properties": {
+        "OBJECTID": 45,
+        "Name": "Plattsville Public Library",
+        "Municipality": "Oxford",
+        "Address": "112 Mill Street East",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/plattsville/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 46,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.52682819235794,
+          43.17012199813476
+        ]
+      },
+      "properties": {
+        "OBJECTID": 46,
+        "Name": "Princeton Public Library",
+        "Municipality": "Oxford",
+        "Address": "25 Main Street",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/princeton/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 47,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.83566314204965,
+          43.32017214828723
+        ]
+      },
+      "properties": {
+        "OBJECTID": 47,
+        "Name": "Tavistock Public Library",
+        "Municipality": "Oxford",
+        "Address": "40 Woodstock Street South",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/tavistock/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.99973236908714,
+          43.057843812211175
+        ]
+      },
+      "properties": {
+        "OBJECTID": 48,
+        "Name": "Thamesford Public Library",
+        "Municipality": "Oxford",
+        "Address": "165 Dundas Street",
+        "Organization": "Oxford County Library",
+        "Website": "http://www.ocl.net/locations/thamesford/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.92294974561462,
+          43.5647894531792
+        ]
+      },
+      "properties": {
+        "OBJECTID": 49,
+        "Name": "Perth East Public Library",
+        "Municipality": "Perth",
+        "Address": "19  Mill Street East",
+        "Organization": "Perth East Public Library",
+        "Website": "http://www.pertheast.library.on.ca/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.14088434685205,
+          43.26003380255282
+        ]
+      },
+      "properties": {
+        "OBJECTID": 50,
+        "Name": "St. Mary'S Public Library",
+        "Municipality": "Perth",
+        "Address": "15 Church Street North",
+        "Organization": "St. Mary'S Public Library",
+        "Website": "http://www.stmarys.library.on.ca/",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 51,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.98556089468339,
+          43.371038635024824
+        ]
+      },
+      "properties": {
+        "OBJECTID": 51,
+        "Name": "Stratford Public Library",
+        "Municipality": "Perth",
+        "Address": "19 St. Andrew Street",
+        "Organization": "Stratford Public Library",
+        "Website": "http://www.stratford.library.on.ca/index.htm",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1919546232676,
+          43.47210357888069
+        ]
+      },
+      "properties": {
+        "OBJECTID": 52,
+        "Name": "West Perth Public Library",
+        "Municipality": "Perth",
+        "Address": "105 St. Andrew Street",
+        "Organization": "West Perth Public Library",
+        "Website": "http://www.westperth.library.on.ca/default.htm",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 53,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.97768714433505,
+          43.97147424348125
+        ]
+      },
+      "properties": {
+        "OBJECTID": 53,
+        "Name": "Clifford Branch Library",
+        "Municipality": "Wellington",
+        "Address": "7 Brown Street North",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/cliffordbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 54,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.86860015244298,
+          43.91168474623988
+        ]
+      },
+      "properties": {
+        "OBJECTID": 54,
+        "Name": "Harriston Branch Library",
+        "Municipality": "Wellington",
+        "Address": "88 Mill Street",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/harristonbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8497815606065,
+          43.83386737336793
+        ]
+      },
+      "properties": {
+        "OBJECTID": 55,
+        "Name": "Palmerston Branch Library",
+        "Municipality": "Wellington",
+        "Address": "265 Bell Street",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/palmerstonbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7369215883803,
+          43.982754289767996
+        ]
+      },
+      "properties": {
+        "OBJECTID": 56,
+        "Name": "Mount Forest Branch Library",
+        "Municipality": "Wellington",
+        "Address": "118 Main Street North",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/mountforestbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 57,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.53532723179521,
+          43.830820412909965
+        ]
+      },
+      "properties": {
+        "OBJECTID": 57,
+        "Name": "Arthur Branch Library",
+        "Municipality": "Wellington",
+        "Address": "110 Charles Street East",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/arthurbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 58,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.67597658457265,
+          43.74909093256916
+        ]
+      },
+      "properties": {
+        "OBJECTID": 58,
+        "Name": "Drayton Branch Library",
+        "Municipality": "Wellington",
+        "Address": "106 Wellington Street South",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/draytonbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 59,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.43074702742024,
+          43.68371570076732
+        ]
+      },
+      "properties": {
+        "OBJECTID": 59,
+        "Name": "Elora Branch Library",
+        "Municipality": "Wellington",
+        "Address": "144 Geddes Street",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/elorabranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 60,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.37839596615494,
+          43.70498879609709
+        ]
+      },
+      "properties": {
+        "OBJECTID": 60,
+        "Name": "Fergus Branch Library",
+        "Municipality": "Wellington",
+        "Address": "190 St Andrew Street West",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/fergusbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 61,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.39472921346001,
+          43.69142727911239
+        ]
+      },
+      "properties": {
+        "OBJECTID": 61,
+        "Name": "Aboyne Branch Library",
+        "Municipality": "Wellington",
+        "Address": "552 Wellington Road 18",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/aboynebranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 62,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.30532260972315,
+          43.58164777072402
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62,
+        "Name": "Marden Branch Library",
+        "Municipality": "Wellington",
+        "Address": "7368 Wellington Road 30",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/mardenbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1497236091918,
+          43.62172174827966
+        ]
+      },
+      "properties": {
+        "OBJECTID": 63,
+        "Name": "Rockwood Branch Library",
+        "Municipality": "Wellington",
+        "Address": "85 Christie Street",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/rockwoodbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.06851680978939,
+          43.778543617588895
+        ]
+      },
+      "properties": {
+        "OBJECTID": 64,
+        "Name": "Erin Branch Library",
+        "Municipality": "Wellington",
+        "Address": "14 Boland Drive",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/erinbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.14634171400527,
+          43.79277981926017
+        ]
+      },
+      "properties": {
+        "OBJECTID": 65,
+        "Name": "Hillsburgh Branch Library",
+        "Municipality": "Wellington",
+        "Address": "98B Trafalgar Road",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/hillsburghbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 66,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.15203955927366,
+          43.47271812149246
+        ]
+      },
+      "properties": {
+        "OBJECTID": 66,
+        "Name": "Puslinch Branch Library",
+        "Municipality": "Wellington",
+        "Address": "29 Wellington Road 46 South",
+        "Organization": "Wellington County Library",
+        "Website": "http://www.wellington.ca/en/discover/puslinchbranch.asp",
+        "IN_RMW": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 67,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.46690049676366,
+          43.42021997725111
+        ]
+      },
+      "properties": {
+        "OBJECTID": 67,
+        "Name": "Country Hills Community Library",
+        "Municipality": "Kitchener",
+        "Address": "1500 Block Line Road",
+        "Organization": "Kitchener Public Library",
+        "Website": "https://www.kpl.org/your-library/locations-and-hours/country-hills-library",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 68,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.57079185987514,
+          43.474203378043796
+        ]
+      },
+      "properties": {
+        "OBJECTID": 68,
+        "Name": "John M. Harper Branch Library",
+        "Municipality": "Waterloo",
+        "Address": "500 Fischer-Hallman Rd N",
+        "Organization": "Waterloo Public Library",
+        "Website": "http://www.wpl.ca/location/harper-branch/",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 69,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.49848222654427,
+          43.395896407225464
+        ]
+      },
+      "properties": {
+        "OBJECTID": 69,
+        "Name": "Southwest Library",
+        "Municipality": "Kitchener",
+        "Address": "100 Rosenberg Way",
+        "Organization": "Kitchener Public Library",
+        "Website": "https://www.kpl.org/your-library/locations-and-hours/southwest-library",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 70,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5010384533083,
+          43.51992238804235
+        ]
+      },
+      "properties": {
+        "OBJECTID": 70,
+        "Name": "Eastside Branch Library",
+        "Municipality": "Waterloo",
+        "Address": "2001 University Ave E",
+        "Organization": "Waterloo Public Library",
+        "Website": "https://www.wpl.ca/eastside",
+        "IN_RMW": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 71,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4165344725065,
+          43.471966598566326
+        ]
+      },
+      "properties": {
+        "OBJECTID": 71,
+        "Name": "Breslau Branch Library",
+        "Municipality": "Woolwich",
+        "Address": "100 Andover Dr",
+        "Organization": "Region Of Waterloo Library",
+        "Website": "https://www.rwlibrary.ca/en/your-library/browse-borrow-and-go-locations-and-hours.aspx",
+        "IN_RMW": 1
+      }
+    }
+  ]
+}

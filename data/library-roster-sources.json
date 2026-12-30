@@ -1,0 +1,15 @@
+[
+  {"key":"hamilton","system":"Hamilton Public Library","area":"Hamilton","url":"https://hpl.bibliocommons.com/v2/locations","expectedLocations":24},
+  {"key":"mississauga","system":"Mississauga Library","area":"Peel","url":"https://www.mississauga.ca/library/locations/","expectedLocations":18},
+  {"key":"brampton","system":"Brampton Library","area":"Peel","url":"https://www.bramptonlibrary.ca/your-library/branches","expectedLocations":9},
+  {"key":"caledon","system":"Caledon Public Library","area":"Peel","url":"https://caledon.library.on.ca/about-your-library/hours-locations/","expectedLocations":7},
+  {"key":"burlington","system":"Burlington Public Library","area":"Halton","url":"https://www.bpl.on.ca/about/locations-hours","expectedLocations":7},
+  {"key":"oakville","system":"Oakville Public Library","area":"Halton","url":"https://opl.ca/locations","expectedLocations":7},
+  {"key":"milton","system":"Milton Public Library","area":"Halton","url":"https://beinspired.ca/hours-and-locations/","expectedLocations":3},
+  {"key":"halton-hills","system":"Halton Hills Public Library","area":"Halton","url":"https://www.hhpl.ca/hours-and-locations","expectedLocations":2},
+  {"key":"ottawa","system":"Ottawa Public Library","area":"Ottawa","url":"https://about.biblioottawalibrary.ca/en/library","expectedLocations":33},
+  {"key":"kitchener","system":"Kitchener Public Library","area":"Waterloo","url":"https://www.kpl.org/your-library/locations-and-hours","expectedLocations":6},
+  {"key":"waterloo","system":"Waterloo Public Library","area":"Waterloo","url":"https://www.wpl.ca/your-library/locations-hours/","expectedLocations":4},
+  {"key":"cambridge","system":"Cambridge Public Library","area":"Waterloo","url":"https://cambridgepl.ca/hours-locations","expectedLocations":5},
+  {"key":"waterloo-region","system":"Region of Waterloo Library","area":"Waterloo","url":"https://www.rwlibrary.ca/about-the-library/locations-hours/","expectedLocations":12}
+]

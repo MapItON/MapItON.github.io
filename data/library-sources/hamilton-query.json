@@ -1,0 +1,12 @@
+{
+  "key": "hamilton",
+  "url": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer/1",
+  "where": "1=1",
+  "outFields": [
+    "OBJECTID",
+    "NAME",
+    "ADDRESS",
+    "COMMUNITY"
+  ],
+  "expectedFeatures": 23
+}

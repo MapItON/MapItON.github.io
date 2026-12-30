@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+const base='https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0';
+const pairs=[['8405','FINANCIAL','BRAMPTON'],['8750','GORE','BRAMPTON'],['10705','BRAMALEA','BRAMPTON'],['9050','BRAMALEA','BRAMPTON'],['6215','CHURCH','CALEDON'],['225','DOUGALL','CALEDON']];
+const where=pairs.map(([number,street,city])=>`(STREETNUM='${number}' AND UPPER(STREETNAME) LIKE '%${street}%' AND UPPER(MUNICIPALITY)='${city}')`).join(' OR ');
+const fields=['OBJECTID','STREETNUM','UNIT_IDENTIFIER','STREETNAME','STREETDIRECTION','STREETTYPE','MUNICIPALITY'];
+const url=new URL(base+'/query');url.search=new URLSearchParams({where,outFields:fields.join(','),outSR:'4326',returnGeometry:'true',f:'geojson'});
+const response=await fetch(url,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw new Error(response.status);
+const data=await response.json();if(data.type!=='FeatureCollection'||data.exceededTransferLimit||data.properties?.exceededTransferLimit)throw new Error(`Invalid civic query: ${JSON.stringify(data.error)}`);
+await fs.writeFile('data/library-sources/peel-civic-candidates.geojson',JSON.stringify(data,null,2)+'\n');
+await fs.writeFile('data/library-sources/peel-civic-query.json',JSON.stringify({key:'peel-library-civic',url:base,where,outFields:fields,expectedFeatures:data.features.length},null,2)+'\n');
+console.log(JSON.stringify(data.features.map(({id,properties,geometry})=>({id,...properties,coordinates:geometry?.coordinates}))));

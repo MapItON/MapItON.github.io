@@ -1,0 +1,171 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 33904,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8263305153139,
+          43.7567710790272
+        ]
+      },
+      "properties": {
+        "OBJECTID": 33904,
+        "STREETNUM": "225",
+        "UNIT_IDENTIFIER": null,
+        "STREETNAME": "DOUGALL",
+        "STREETDIRECTION": null,
+        "STREETTYPE": "AVE",
+        "MUNICIPALITY": "Caledon"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 268842,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7901643666209,
+          43.635338211076
+        ]
+      },
+      "properties": {
+        "OBJECTID": 268842,
+        "STREETNUM": "8405",
+        "UNIT_IDENTIFIER": null,
+        "STREETNAME": "FINANCIAL",
+        "STREETDIRECTION": null,
+        "STREETTYPE": "DR",
+        "MUNICIPALITY": "Brampton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 360043,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7221374655051,
+          43.7258167694149
+        ]
+      },
+      "properties": {
+        "OBJECTID": 360043,
+        "STREETNUM": "9050",
+        "UNIT_IDENTIFIER": null,
+        "STREETNAME": "BRAMALEA",
+        "STREETDIRECTION": null,
+        "STREETTYPE": "RD",
+        "MUNICIPALITY": "Brampton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 368904,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6568244593864,
+          43.7664727044009
+        ]
+      },
+      "properties": {
+        "OBJECTID": 368904,
+        "STREETNUM": "8750",
+        "UNIT_IDENTIFIER": null,
+        "STREETNAME": "THE GORE",
+        "STREETDIRECTION": null,
+        "STREETTYPE": "RD",
+        "MUNICIPALITY": "Brampton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 382189,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7611201013008,
+          43.7583604239096
+        ]
+      },
+      "properties": {
+        "OBJECTID": 382189,
+        "STREETNUM": "10705",
+        "UNIT_IDENTIFIER": "4",
+        "STREETNAME": "BRAMALEA",
+        "STREETDIRECTION": null,
+        "STREETTYPE": "RD",
+        "MUNICIPALITY": "Brampton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 385485,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.761025571335,
+          43.7582452621311
+        ]
+      },
+      "properties": {
+        "OBJECTID": 385485,
+        "STREETNUM": "10705",
+        "UNIT_IDENTIFIER": null,
+        "STREETNAME": "BRAMALEA",
+        "STREETDIRECTION": null,
+        "STREETTYPE": "RD",
+        "MUNICIPALITY": "Brampton"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 394013,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8608057680628,
+          43.8737790172149
+        ]
+      },
+      "properties": {
+        "OBJECTID": 394013,
+        "STREETNUM": "6215",
+        "UNIT_IDENTIFIER": null,
+        "STREETNAME": "OLD CHURCH",
+        "STREETDIRECTION": null,
+        "STREETTYPE": "RD",
+        "MUNICIPALITY": "Caledon"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 503029,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.790075904942,
+          43.635267787115
+        ]
+      },
+      "properties": {
+        "OBJECTID": 503029,
+        "STREETNUM": "8405",
+        "UNIT_IDENTIFIER": "7",
+        "STREETNAME": "FINANCIAL",
+        "STREETDIRECTION": null,
+        "STREETTYPE": "DR",
+        "MUNICIPALITY": "Brampton"
+      }
+    }
+  ]
+}

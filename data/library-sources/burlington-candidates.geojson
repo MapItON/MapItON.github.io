@@ -1,0 +1,131 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7900496930702,
+          43.33584999724735
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "NAME": null,
+        "FULLADDR": null,
+        "ADDRESS": null,
+        "AGENCYURL": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.76206077419917,
+          43.37137165873671
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "NAME": null,
+        "FULLADDR": null,
+        "ADDRESS": null,
+        "AGENCYURL": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.83458304487088,
+          43.32011903342176
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "NAME": null,
+        "FULLADDR": null,
+        "ADDRESS": null,
+        "AGENCYURL": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.93653759101568,
+          43.42751695599867
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "NAME": null,
+        "FULLADDR": null,
+        "ADDRESS": null,
+        "AGENCYURL": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.80116075004999,
+          43.38224085646859
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "NAME": null,
+        "FULLADDR": null,
+        "ADDRESS": null,
+        "AGENCYURL": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.84616357100651,
+          43.36130664377233
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "NAME": null,
+        "FULLADDR": null,
+        "ADDRESS": null,
+        "AGENCYURL": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.81879053081427,
+          43.398238725473384
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "NAME": null,
+        "FULLADDR": null,
+        "ADDRESS": null,
+        "AGENCYURL": null
+      }
+    }
+  ]
+}

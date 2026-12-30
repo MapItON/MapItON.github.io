@@ -1,0 +1,61 @@
+{
+  "key": "brampton",
+  "source": "https://www.bramptonlibrary.ca/your-library/branches",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Chinguacousy Branch Library",
+      "address": "9050 Bramalea Road",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/chinguacousy-library-branch",
+      "id": "chinguacousy-branch-library"
+    },
+    {
+      "name": "Claireville Branch Library",
+      "address": "8750 The Gore Road, 2nd floor",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/claireville-branch-library",
+      "id": "claireville-branch-library"
+    },
+    {
+      "name": "Cyril Clark Branch Library",
+      "address": "20 Loafer’s Lake Lane",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/cyril-clark-branch-library-branch",
+      "id": "cyril-clark-branch-library"
+    },
+    {
+      "name": "Four Corners Branch Library",
+      "address": "65 Queen Street East",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/four-corners-library-branch",
+      "id": "four-corners-branch-library"
+    },
+    {
+      "name": "Gore Meadows Branch Library",
+      "address": "10150 The Gore Road",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/gore-meadows-library-branch",
+      "id": "gore-meadows-branch-library"
+    },
+    {
+      "name": "Mount Pleasant Village Branch Library",
+      "address": "100 Commuter Drive",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/mount-pleasant-village-library-branch",
+      "id": "mount-pleasant-village-branch-library"
+    },
+    {
+      "name": "South Fletcher's Branch Library",
+      "address": "500 Ray Lawson Boulevard",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/south-fletcher-s-at-shopper-s-world",
+      "id": "south-fletcher-s-branch-library"
+    },
+    {
+      "name": "South West Branch Library",
+      "address": "8405 Financial Drive",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/south-west-library-branch",
+      "id": "south-west-branch-library"
+    },
+    {
+      "name": "Springdale Branch Library",
+      "address": "10705 Bramalea Road",
+      "website": "https://www.bramptonlibrary.ca/your-library/branches/springdale-library-branch",
+      "id": "springdale-branch-library"
+    }
+  ]
+}

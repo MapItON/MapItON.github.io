@@ -50,6 +50,8 @@ export interface Library {
   source: string;
   reviewedOn: string;
   coordinatePrecision: 'mapped' | 'address' | 'approximate';
+  coordinateSource?: string;
+  locationNote?: string;
 }
 
 export interface DriveTestCentre {

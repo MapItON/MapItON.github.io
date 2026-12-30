@@ -1,0 +1,55 @@
+{
+  "key": "caledon",
+  "source": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Albion Bolton Branch (AB)",
+      "address": "150 Queen Street South",
+      "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+      "id": "albion-bolton-branch-ab"
+    },
+    {
+      "name": "Alton Branch (ALT)",
+      "address": "35 Station Street",
+      "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+      "id": "alton-branch-alt"
+    },
+    {
+      "name": "Belfountain Holds Lockers",
+      "address": "17204 Mississauga Road",
+      "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+      "id": "belfountain-holds-lockers"
+    },
+    {
+      "name": "Caledon East Branch (CE)",
+      "address": "6215 Old Church Road",
+      "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+      "id": "caledon-east-branch-ce"
+    },
+    {
+      "name": "Caledon Village Branch (CV)",
+      "address": "18313 Hurontario Street",
+      "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+      "id": "caledon-village-branch-cv"
+    },
+    {
+      "name": "Inglewood Branch (ING)",
+      "address": "15825 McLaughlin Road",
+      "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+      "id": "inglewood-branch-ing"
+    },
+    {
+      "name": "Margaret Dunn Valleywood Collaboration Studio (MDV)",
+      "address": "20 Snelcrest Drive",
+      "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+      "id": "margaret-dunn-valleywood-collaboration-studio-mdv"
+    },
+    {
+      "name": "Southfields village branch (SFV)",
+      "address": "225 Dougall Ave.",
+      "website": "https://caledon.library.on.ca/about-your-library/hours-locations/",
+      "id": "southfields-village-branch-sfv"
+    }
+  ]
+}

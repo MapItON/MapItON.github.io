@@ -1,0 +1,793 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.661077,
+          45.378183
+        ]
+      },
+      "properties": {
+        "ObjectId2": 1,
+        "Name": "Alta Vista",
+        "Acronym": "AL",
+        "Street_Address": "2516 Alta Vista",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1V 7T1",
+        "F_LATITUDE": 45.378183,
+        "F_LONGITUDE": -75.661077,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.89578,
+          45.319816
+        ]
+      },
+      "properties": {
+        "ObjectId2": 2,
+        "Name": "Beaverbrook",
+        "Acronym": "BE",
+        "Street_Address": "2500 Campeau",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K2K 2W3",
+        "F_LATITUDE": 45.319816,
+        "F_LONGITUDE": -75.89578,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.564075,
+          45.430877
+        ]
+      },
+      "properties": {
+        "ObjectId2": 3,
+        "Name": "Blackburn Hamlet",
+        "Acronym": "BH",
+        "Street_Address": "199 Glen Park",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1B 5B8",
+        "F_LATITUDE": 45.430877,
+        "F_LONGITUDE": -75.564075,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.772231,
+          45.372926
+        ]
+      },
+      "properties": {
+        "ObjectId2": 4,
+        "Name": "Carlingwood",
+        "Acronym": "CA",
+        "Street_Address": "281 Woodroffe",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K2A 3W4",
+        "F_LATITUDE": 45.372926,
+        "F_LONGITUDE": -75.772231,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.04244,
+          45.34882
+        ]
+      },
+      "properties": {
+        "ObjectId2": 5,
+        "Name": "Carp",
+        "Acronym": "CP",
+        "Street_Address": "3911 Carp",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 1L0",
+        "F_LATITUDE": 45.34882,
+        "F_LONGITUDE": -76.04244,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.826147,
+          45.321094
+        ]
+      },
+      "properties": {
+        "ObjectId2": 6,
+        "Name": "Centennial",
+        "Acronym": "CE",
+        "Street_Address": "3870 Richmond Rd",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K2H 5C4",
+        "F_LATITUDE": 45.321094,
+        "F_LONGITUDE": -75.826147,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.092682,
+          45.499152
+        ]
+      },
+      "properties": {
+        "ObjectId2": 7,
+        "Name": "Constance Bay",
+        "Acronym": "CB",
+        "Street_Address": "262 Len Purcell",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 3M0",
+        "F_LATITUDE": 45.499152,
+        "F_LONGITUDE": -76.092682,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.493387,
+          45.47051
+        ]
+      },
+      "properties": {
+        "ObjectId2": 8,
+        "Name": "Cumberland",
+        "Acronym": "CU",
+        "Street_Address": "1599 Tenth Line",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1E 3E8",
+        "F_LATITUDE": 45.47051,
+        "F_LONGITUDE": -75.493387,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.623072,
+          45.398954
+        ]
+      },
+      "properties": {
+        "ObjectId2": 9,
+        "Name": "Elmvale Acres",
+        "Acronym": "EA",
+        "Street_Address": "1910 St-Laurent",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1G 1A4",
+        "F_LATITUDE": 45.398954,
+        "F_LONGITUDE": -75.623072,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.735671,
+          45.354771
+        ]
+      },
+      "properties": {
+        "ObjectId2": 10,
+        "Name": "Emerald Plaza",
+        "Acronym": "EP",
+        "Street_Address": "1547 Merivale",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K2G 4V3",
+        "F_LATITUDE": 45.354771,
+        "F_LONGITUDE": -75.735671,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.21571,
+          45.47236
+        ]
+      },
+      "properties": {
+        "ObjectId2": 11,
+        "Name": "Fitzroy Harbour",
+        "Acronym": "FH",
+        "Street_Address": "100 Clifford Campbell",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 1X0",
+        "F_LATITUDE": 45.47236,
+        "F_LONGITUDE": -76.21571,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.556703,
+          45.262251
+        ]
+      },
+      "properties": {
+        "ObjectId2": 12,
+        "Name": "Greely",
+        "Acronym": "GR",
+        "Street_Address": "1448 Meadow Drive",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K4P 1B1",
+        "F_LATITUDE": 45.262251,
+        "F_LONGITUDE": -75.556703,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.634675,
+          45.363053
+        ]
+      },
+      "properties": {
+        "ObjectId2": 13,
+        "Name": "Greenboro",
+        "Acronym": "GB",
+        "Street_Address": "363 Lorry Greenberg",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1T 3P8",
+        "F_LATITUDE": 45.363053,
+        "F_LONGITUDE": -75.634675,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.886505,
+          45.294924
+        ]
+      },
+      "properties": {
+        "ObjectId2": 14,
+        "Name": "Hazeldean",
+        "Acronym": "HA",
+        "Street_Address": "50 Castlefrank",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K2L 2N5",
+        "F_LATITUDE": 45.294924,
+        "F_LONGITUDE": -75.886505,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.695282,
+          45.420364
+        ]
+      },
+      "properties": {
+        "ObjectId2": 15,
+        "Name": "Main",
+        "Acronym": "MA",
+        "Street_Address": "120 Metcalfe",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1P 5M2",
+        "F_LATITUDE": 45.420364,
+        "F_LONGITUDE": -75.695282,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.68112,
+          45.22818
+        ]
+      },
+      "properties": {
+        "ObjectId2": 16,
+        "Name": "Manotick",
+        "Acronym": "MK",
+        "Street_Address": "5499 South River",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K4M 1J3",
+        "F_LATITUDE": 45.22818,
+        "F_LONGITUDE": -75.68112,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.469389,
+          45.229341
+        ]
+      },
+      "properties": {
+        "ObjectId2": 17,
+        "Name": "Metcalfe Village",
+        "Acronym": "ME",
+        "Street_Address": "2782 8th Line",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 2P0",
+        "F_LATITUDE": 45.229341,
+        "F_LONGITUDE": -75.469389,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.938841,
+          45.165161
+        ]
+      },
+      "properties": {
+        "ObjectId2": 18,
+        "Name": "Munster",
+        "Acronym": "MU",
+        "Street_Address": "7749 Bleeks",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 3P0",
+        "F_LATITUDE": 45.165161,
+        "F_LONGITUDE": -75.938841,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.763518,
+          45.343315
+        ]
+      },
+      "properties": {
+        "ObjectId2": 19,
+        "Name": "Nepean Centrepointe",
+        "Acronym": "NC",
+        "Street_Address": "101 Centrepointe",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K2G 5K7",
+        "F_LATITUDE": 45.343315,
+        "F_LONGITUDE": -75.763518,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.601253,
+          45.438355
+        ]
+      },
+      "properties": {
+        "ObjectId2": 20,
+        "Name": "North Gloucester",
+        "Acronym": "NG",
+        "Street_Address": "2036 Ogilvie",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1J 7N8",
+        "F_LATITUDE": 45.438355,
+        "F_LONGITUDE": -75.601253,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.71671,
+          45.13169
+        ]
+      },
+      "properties": {
+        "ObjectId2": 21,
+        "Name": "North Gower",
+        "Acronym": "GO",
+        "Street_Address": "6579 Fourth Line",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 2T0",
+        "F_LATITUDE": 45.13169,
+        "F_LONGITUDE": -75.71671,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.525845,
+          45.45533
+        ]
+      },
+      "properties": {
+        "ObjectId2": 22,
+        "Name": "Orleans",
+        "Acronym": "OR",
+        "Street_Address": "1705 Orléans",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1C 4W2",
+        "F_LATITUDE": 45.45533,
+        "F_LONGITUDE": -75.525845,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59368,
+          45.15352
+        ]
+      },
+      "properties": {
+        "ObjectId2": 23,
+        "Name": "Osgoode",
+        "Acronym": "OS",
+        "Street_Address": "5630 Osgoode Main",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 2W0",
+        "F_LATITUDE": 45.15352,
+        "F_LONGITUDE": -75.59368,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.83365,
+          45.19916
+        ]
+      },
+      "properties": {
+        "ObjectId2": 24,
+        "Name": "Richmond",
+        "Acronym": "RM",
+        "Street_Address": "6240 Perth",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 2Z0",
+        "F_LATITUDE": 45.19916,
+        "F_LONGITUDE": -75.83365,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.683066,
+          45.429883
+        ]
+      },
+      "properties": {
+        "ObjectId2": 25,
+        "Name": "Rideau",
+        "Acronym": "RI",
+        "Street_Address": "377 Rideau",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1N 5Y6",
+        "F_LATITUDE": 45.429883,
+        "F_LONGITUDE": -75.683066,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.679071,
+          45.450763
+        ]
+      },
+      "properties": {
+        "ObjectId2": 26,
+        "Name": "Rockcliffe Park",
+        "Acronym": "RP",
+        "Street_Address": "380 Springfield",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1M 0L7",
+        "F_LATITUDE": 45.450763,
+        "F_LONGITUDE": -75.679071,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.72607,
+          45.401629
+        ]
+      },
+      "properties": {
+        "ObjectId2": 27,
+        "Name": "Rosemount",
+        "Acronym": "RO",
+        "Street_Address": "18 Rosemount",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1Y 1P4",
+        "F_LATITUDE": 45.401629,
+        "F_LONGITUDE": -75.72607,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.760826,
+          45.281535
+        ]
+      },
+      "properties": {
+        "ObjectId2": 28,
+        "Name": "Ruth E. Dickinson",
+        "Acronym": "RD",
+        "Street_Address": "100 Malvern",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K2J 2G5",
+        "F_LATITUDE": 45.281535,
+        "F_LONGITUDE": -75.760826,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.915466,
+          45.254049
+        ]
+      },
+      "properties": {
+        "ObjectId2": 29,
+        "Name": "Stittsville",
+        "Acronym": "ST",
+        "Street_Address": "1637 Stittsville Main",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K2S 1A9",
+        "F_LATITUDE": 45.254049,
+        "F_LONGITUDE": -75.915466,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.64759,
+          45.43566
+        ]
+      },
+      "properties": {
+        "ObjectId2": 30,
+        "Name": "Saint Laurent",
+        "Acronym": "SL",
+        "Street_Address": "515 Côté",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1K 0Z8",
+        "F_LATITUDE": 45.43566,
+        "F_LONGITUDE": -75.64759,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.68399,
+          45.395341
+        ]
+      },
+      "properties": {
+        "ObjectId2": 31,
+        "Name": "Sunnyside",
+        "Acronym": "SU",
+        "Street_Address": "1049 Bank",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1S 3W9",
+        "F_LATITUDE": 45.395341,
+        "F_LONGITUDE": -75.68399,
+        "F_Precision": "Street"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.66206,
+          45.44228
+        ]
+      },
+      "properties": {
+        "ObjectId2": 32,
+        "Name": "Vanier",
+        "Acronym": "VA",
+        "Street_Address": "310 Pères Blancs",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1L 7L5",
+        "F_LATITUDE": 45.44228,
+        "F_LONGITUDE": -75.66206,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.46409,
+          45.16375
+        ]
+      },
+      "properties": {
+        "ObjectId2": 33,
+        "Name": "Vernon",
+        "Acronym": "VE",
+        "Street_Address": "8682 Bank",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K0A 3J0",
+        "F_LATITUDE": 45.16375,
+        "F_LONGITUDE": -75.46409,
+        "F_Precision": "Unique ePCCF"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.673019,
+          45.35074
+        ]
+      },
+      "properties": {
+        "ObjectId2": 34,
+        "Name": "Kiosk / Lockers",
+        "Acronym": "KIOSK",
+        "Street_Address": "3320 Paul Anka Dr.",
+        "City": "Ottawa",
+        "Province": "ON",
+        "Postal_Code": "K1V 0J9",
+        "F_LATITUDE": 45.35074,
+        "F_LONGITUDE": -75.673019,
+        "F_Precision": "Street"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "key": "milton",
+  "source": "https://beinspired.ca/hours-and-locations/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Main Library",
+      "address": "1010 Main Street East",
+      "website": "https://beinspired.ca/main-library/",
+      "id": "main-library"
+    },
+    {
+      "name": "Sherwood Branch",
+      "address": "6355 Main Street West",
+      "website": "https://beinspired.ca/sherwood-branch/",
+      "id": "sherwood-branch"
+    },
+    {
+      "name": "Beaty Branch",
+      "address": "945 Fourth Line",
+      "website": "https://beinspired.ca/beaty-branch/",
+      "id": "beaty-branch"
+    }
+  ]
+}

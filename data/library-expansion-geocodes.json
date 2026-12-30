@@ -1,0 +1,534 @@
+{
+  "lib-mississauga-south-common-pop-up-library": {
+    "address": "2150 Burnhamthorpe Road West",
+    "accepted": true,
+    "query": "2150 Burnhamthorpe Road West, Mississauga, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "South Common Centre, 2150, Burnhamthorpe Road West",
+      "province": "Ontario",
+      "category": "Shop",
+      "lat": 43.5439733,
+      "lng": -79.6833621,
+      "bbox": [
+        -79.6848929,
+        43.5429034,
+        -79.6815938,
+        43.5451578
+      ],
+      "tag": [
+        "shop"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address. The mapped shopping-centre address represents the temporary library site, not a claimed room-level position."
+  },
+  "lib-burlington-central-branch": {
+    "address": "2331 New Street",
+    "accepted": true,
+    "query": "2331 New Street, Burlington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Burlington Public Library - Central Branch, 2331, New Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.3358039,
+      "lng": -79.7900661,
+      "bbox": [
+        -79.7905101,
+        43.3354383,
+        -79.7895002,
+        43.336144
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-burlington-aldershot-branch": {
+    "address": "550 Plains Road East",
+    "accepted": true,
+    "query": "550 Plains Road East, Burlington, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "550 Plains Road East, City Of Burlington, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.32046415000001,
+      "lng": -79.83444891999999,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-burlington-alton-branch": {
+    "address": "3040 Tim Dobbie Drive",
+    "accepted": true,
+    "query": "3040 Tim Dobbie Drive, Burlington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Burlington Public Library - Alton Branch, 3040, Tim Dobbie Drive",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.3986633,
+      "lng": -79.8198259,
+      "bbox": [
+        -79.8198759,
+        43.3986133,
+        -79.8197759,
+        43.3987133
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-burlington-brant-hills-branch": {
+    "address": "2255 Brant Street",
+    "accepted": true,
+    "query": "2255 Brant Street, Burlington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "2255, Brant Street, Burlington",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.3615234,
+      "lng": -79.8497683,
+      "bbox": [
+        -79.8498183,
+        43.3614734,
+        -79.8497183,
+        43.3615734
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-burlington-kilbride-branch": {
+    "address": "6611 Panton Street",
+    "accepted": true,
+    "query": "6611 Panton Street, Burlington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Burlington Public Library - Kilbride Branch, 6611, Panton Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.4274296,
+      "lng": -79.9370277,
+      "bbox": [
+        -79.9370777,
+        43.4273796,
+        -79.9369777,
+        43.4274796
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-burlington-new-appleby-branch": {
+    "address": "5151 New Street",
+    "accepted": true,
+    "query": "5151 New Street, Burlington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Burlington Public Library - New Appleby Branch, 5151, New Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.3720242,
+      "lng": -79.7504104,
+      "bbox": [
+        -79.7504604,
+        43.3719742,
+        -79.7503604,
+        43.3720742
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-burlington-tansley-woods-branch": {
+    "address": "1996 Itabashi Way",
+    "accepted": true,
+    "query": "1996 Itabashi Way, Burlington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Burlington Public Library - Tansley Woods Branch, 1996, Itabashi Way",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.3822616,
+      "lng": -79.8012734,
+      "bbox": [
+        -79.8013234,
+        43.3822116,
+        -79.8012234,
+        43.3823116
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-oakville-45": {
+    "address": "120 Navy Street",
+    "accepted": true,
+    "query": "120 Navy Street, Oakville, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Oakville Public Library, 120, Navy Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.4439675,
+      "lng": -79.6709155,
+      "bbox": [
+        -79.6712698,
+        43.4436888,
+        -79.6706024,
+        43.4442624
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-oakville-46": {
+    "address": "2860 Kingsway Dr.",
+    "accepted": true,
+    "query": "2860 Kingsway Dr., Oakville, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Oakville Public Library - Clearview Branch, 2860, Kingsway Drive",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.5014798,
+      "lng": -79.6610681,
+      "bbox": [
+        -79.6611181,
+        43.5014298,
+        -79.6610181,
+        43.5015298
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-oakville-47": {
+    "address": "1415 Third Line",
+    "accepted": true,
+    "query": "1415 Third Line, Oakville, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1415 3rd Line, Town Of Oakville, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.43603504418643,
+      "lng": -79.7408563523582,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-oakville-48": {
+    "address": "1051 Glenashton Dr.",
+    "accepted": true,
+    "query": "1051 Glenashton Dr., Oakville, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Oakville Public Library, 1051, Glenashton Drive",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.4882696,
+      "lng": -79.7008804,
+      "bbox": [
+        -79.7009304,
+        43.4882196,
+        -79.7008304,
+        43.4883196
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-oakville-53": {
+    "address": "3070 Neyagawa Blvd",
+    "accepted": true,
+    "query": "Sixteen Mile Branch Library, Oakville, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Oakville Public Library - Sixteen Mile Branch, Neyagawa Boulevard, Oakville",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.466263,
+      "lng": -79.7493374,
+      "bbox": [
+        -79.7493874,
+        43.466213,
+        -79.7492874,
+        43.466313
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-oakville-58": {
+    "address": "1070 McCraney Street East",
+    "accepted": true,
+    "query": "1070 McCraney Street East, Oakville, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "1070, McCraney Street East, Oakville",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.4644488,
+      "lng": -79.7024422,
+      "bbox": [
+        -79.7024922,
+        43.4643988,
+        -79.7023922,
+        43.4644988
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-oakville-59": {
+    "address": "1274 Rebecca St.",
+    "accepted": true,
+    "query": "1274 Rebecca St., Oakville, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Oakville Public Library - Woodside Branch, 1274, Rebecca Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.4172546,
+      "lng": -79.6983344,
+      "bbox": [
+        -79.6985785,
+        43.4170961,
+        -79.6980907,
+        43.4174393
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-milton-main-library": {
+    "address": "1010 Main Street East",
+    "accepted": true,
+    "query": "1010 Main Street East, Milton, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1010 Main Street East, Town Of Milton, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.52834304792498,
+      "lng": -79.86669269757539,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-milton-sherwood-branch": {
+    "address": "6355 Main Street West",
+    "accepted": true,
+    "query": "Sherwood Branch Library, Milton, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Milton Public Library - Sherwood Branch, Main Street West, Milton",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.4999664,
+      "lng": -79.8947722,
+      "bbox": [
+        -79.8948222,
+        43.4999164,
+        -79.8947222,
+        43.5000164
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-milton-beaty-branch": {
+    "address": "945 Fourth Line",
+    "accepted": true,
+    "query": "945 Fourth Line, Milton, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Milton Public Library - Beaty Branch, 945, Fourth Line",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.519162,
+      "lng": -79.8305119,
+      "bbox": [
+        -79.8308716,
+        43.519028,
+        -79.830094,
+        43.5192858
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-halton-hills-georgetown-branch": {
+    "address": "9 Church Street",
+    "accepted": true,
+    "query": "9 Church Street, Halton Hills, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Halton Hills Public Library - Georgetown Branch, 9, Church Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.6482213,
+      "lng": -79.925772,
+      "bbox": [
+        -79.925822,
+        43.6481713,
+        -79.925722,
+        43.6482713
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-halton-hills-acton-branch": {
+    "address": "17 River Street",
+    "accepted": true,
+    "query": "17 River Street, Halton Hills, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "17, River Street, Acton",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.6321469,
+      "lng": -80.0431543,
+      "bbox": [
+        -80.0432043,
+        43.6320969,
+        -80.0431043,
+        43.6321969
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-cambridge-old-post-office": {
+    "address": "12 Water St. South",
+    "accepted": true,
+    "query": "12 Water St. South, Cambridge, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Cambridge Public Library - Old Post Office, 12, Water Street South",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.3583556,
+      "lng": -80.3155057,
+      "bbox": [
+        -80.3156539,
+        43.3581809,
+        -80.315423,
+        43.3584604
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-waterloo-region-clyde-satellite-branch": {
+    "address": "1459 Sheffield Rd.",
+    "accepted": true,
+    "query": "1459 Sheffield Rd., North Dumfries, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1459 Sheffield Road, Township Of North Dumfries, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.35897523747892,
+      "lng": -80.22006722892392,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-waterloo-region-new-dundee-branch": {
+    "address": "1176 Queen St.",
+    "accepted": true,
+    "query": "1176 Queen St., Wilmot, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "1176, Queen Street, New Dundee",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.3503606,
+      "lng": -80.5378673,
+      "bbox": [
+        -80.5379174,
+        43.3503106,
+        -80.5378173,
+        43.3504107
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  }
+}

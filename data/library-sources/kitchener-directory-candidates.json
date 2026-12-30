@@ -1,0 +1,43 @@
+{
+  "key": "kitchener",
+  "source": "https://www.kpl.org/your-library/locations-and-hours",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Central Library",
+      "address": "85 Queen Street North",
+      "website": "https://www.kpl.org/your-library/locations-and-hours/central-library",
+      "id": "central-library"
+    },
+    {
+      "name": "Country Hills Library",
+      "address": "1500 Block Line Road",
+      "website": "https://www.kpl.org/your-library/locations-and-hours/country-hills-library",
+      "id": "country-hills-library"
+    },
+    {
+      "name": "Forest Heights Library",
+      "address": "251 Fischer-Hallman Road",
+      "website": "https://www.kpl.org/your-library/locations-and-hours/forest-heights-library",
+      "id": "forest-heights-library"
+    },
+    {
+      "name": "Grand River Stanley Park Library",
+      "address": "175 Indian Road",
+      "website": "https://www.kpl.org/your-library/locations-and-hours/grand-river-stanley-park-library",
+      "id": "grand-river-stanley-park-library"
+    },
+    {
+      "name": "Pioneer Park Library",
+      "address": "150 Pioneer Drive",
+      "website": "https://www.kpl.org/your-library/locations-and-hours/pioneer-park-library",
+      "id": "pioneer-park-library"
+    },
+    {
+      "name": "Southwest Library",
+      "address": "100 Rosenberg Way",
+      "website": "https://www.kpl.org/your-library/locations-and-hours/southwest-library",
+      "id": "southwest-library"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "key": "brampton",
+  "url": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/Libraries/FeatureServer/0",
+  "where": "1=1",
+  "outFields": [
+    "OBJECTID",
+    "ID",
+    "FACILITY_NAME",
+    "ADDRESS",
+    "TYPE",
+    "STATUS",
+    "AGENCY"
+  ],
+  "expectedFeatures": 7
+}

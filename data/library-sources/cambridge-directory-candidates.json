@@ -1,0 +1,37 @@
+{
+  "key": "cambridge",
+  "source": "https://cambridgepl.ca/hours-locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Queen's Square",
+      "address": "1 North Square",
+      "website": "https://cambridgepl.ca/location/queens-square",
+      "id": "queen-s-square"
+    },
+    {
+      "name": "Preston",
+      "address": "435 King St. East",
+      "website": "https://cambridgepl.ca/location/preston",
+      "id": "preston"
+    },
+    {
+      "name": "Old Post Office",
+      "address": "12 Water St. South",
+      "website": "https://cambridgepl.ca/location/old-post-office",
+      "id": "old-post-office"
+    },
+    {
+      "name": "Hespeler",
+      "address": "5 Tannery St. East",
+      "website": "https://cambridgepl.ca/location/hespeler",
+      "id": "hespeler"
+    },
+    {
+      "name": "Clemens Mill",
+      "address": "50 Saginaw Parkway",
+      "website": "https://cambridgepl.ca/location/clemens-mill",
+      "id": "clemens-mill"
+    }
+  ]
+}

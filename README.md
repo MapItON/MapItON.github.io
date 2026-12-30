@@ -1,6 +1,6 @@
 # MapItON
 
-An independent portfolio app for exploring Ontario public places. It uses React, TypeScript, Vite, Tailwind utility classes, Mapbox GL JS, and the official Ontario Design System React package. The current build bundles 760 municipal fire stations, 100 Toronto Public Library branches, 92 DriveTest locations and 280 ServiceOntario locations; there is no backend. Coverage is expanding.
+An independent portfolio app for exploring Ontario public places. It uses React, TypeScript, Vite, Tailwind utility classes, Mapbox GL JS, and the official Ontario Design System React package. The current build bundles 760 municipal fire stations, 237 public library locations across 14 reviewed systems, 92 DriveTest locations and 280 ServiceOntario locations: 1,369 places in total. There is no backend. Coverage is expanding.
 
 The interface follows the Ontario Design System's fonts, colours, controls, focus states, and spacing guidance. The project has its own identity and does not use Ontario government symbols or claim government affiliation.
 
@@ -70,9 +70,34 @@ To refresh the GIS data and municipality roster, run `npm run data:fetch`. Revie
 
 ## Public library data
 
-The library layer begins with all 100 physical Toronto Public Library branches. The [City of Toronto's Library Branch General Information dataset](https://open.toronto.ca/dataset/library-branch-general-information/) contains 112 records; `PhysicalBranch === 1` identifies 100 branch locations. The other 12 records describe services such as bookmobiles, Answerline and the virtual library, and are excluded. [TPL reports 100 branches](https://tpl.ca/about-the-library/), which matches the filtered count. Each branch includes its published name, address, mapped point and official branch link. Hours and temporary closure status are not shown because the location dataset is refreshed periodically, not live.
+The library layer contains **237 physical public library locations across 14 reviewed systems**. It includes the original 100 Toronto Public Library branches and 137 additions reviewed on 30 December 2026. The [library import report](docs/library-import-2026-12-30-major-regions.md) records official sources, address corrections, exclusions, pin providers and limitations.
 
-Run `npm run data:fetch:libraries` to download the source snapshot to `data/tpl-branches-source.geojson`, then review changes and run `npm run data:build` and `npm run data:check`. A changed physical-branch count stops the fetch/build for review. The current branch snapshot was reviewed on 10 December 2026. Other Ontario library systems have not yet been reviewed; the app does not present them as covered.
+| Area | Library system | Locations | Official directory |
+| --- | --- | ---: | --- |
+| Toronto | Toronto Public Library | 100 | [Branch information dataset](https://open.toronto.ca/dataset/library-branch-general-information/) |
+| Hamilton | Hamilton Public Library | 24 | [Locations](https://hpl.bibliocommons.com/v2/locations) |
+| Peel | Mississauga Library | 18 | [Locations](https://www.mississauga.ca/library/locations/) |
+| Peel | Brampton Library | 9 | [Branches](https://www.bramptonlibrary.ca/your-library/branches) |
+| Peel | Caledon Public Library | 7 | [Hours and locations](https://caledon.library.on.ca/about-your-library/hours-locations/) |
+| Halton | Burlington Public Library | 7 | [Hours and locations](https://www.bpl.on.ca/about/locations-hours) |
+| Halton | Oakville Public Library | 7 | [Locations](https://opl.ca/locations) |
+| Halton | Milton Public Library | 3 | [Hours and locations](https://beinspired.ca/hours-and-locations/) |
+| Halton | Halton Hills Public Library | 2 | [Hours and locations](https://www.hhpl.ca/hours-and-locations) |
+| Ottawa | Ottawa Public Library | 33 | [Branch directory](https://about.biblioottawalibrary.ca/en/library) |
+| Waterloo | Kitchener Public Library | 6 | [Locations and hours](https://www.kpl.org/your-library/locations-and-hours) |
+| Waterloo | Waterloo Public Library | 4 | [Locations and hours](https://www.wpl.ca/your-library/locations-hours/) |
+| Waterloo | Cambridge Public Library | 5 | [Hours and locations](https://cambridgepl.ca/hours-locations) |
+| Waterloo | Region of Waterloo Library | 12 | [Locations and hours](https://www.rwlibrary.ca/about-the-library/locations-hours/) |
+
+The layer includes temporary replacement locations at South Common and McCormick, Caledon's public collaboration studio and the scheduled Clyde satellite branch. These carry notices in the list details and map card. Lockers, bookmobile stops, StoryWalks, library administration, construction sites and school/academic libraries outside the public branch systems are excluded. Public branches sharing a school or community-centre building remain included. Opening hours are not a live feed; check the official library details before visiting. The [library coverage plan](docs/ontario-library-coverage-plan.md) tracks the next areas separately from fire-station coverage.
+
+TPL's source contains 112 records; `PhysicalBranch === 1` selects its 100 physical branches. Its 10 December 2026 snapshot and IDs are unchanged. Run `npm run data:fetch:libraries` to refresh that source, with a count-change guard before replacement.
+
+The new accepted lists and pin decisions are in `data/library-expansion-reviewed.json`, `data/library-expansion-geocodes.json` and `data/library-coverage-reviewed.json`. Builds validate expected system counts, directory names/addresses/links, source point fields and coordinates. **107 new pins** use published branch-map points; **30** are labelled address-based, including civic points, a parent-property address and explicitly reviewed NRCan/OpenStreetMap matches. Directions for address-based pins use the published civic address.
+
+`npm run data:fetch:libraries:reviewed` refreshes six registered municipal GIS/civic snapshots; changed counts or truncated responses stop replacement. `node scripts/fetch-library-rosters.mjs` downloads the 13 current directories into the ignored research cache. `python scripts/extract-library-rosters.py` extracts factual records for review (BeautifulSoup is needed only for research). Regional detail pages can be refreshed with `node scripts/fetch-library-rosters.mjs --regional-details`. No source refresh automatically approves a changed branch roster. After manual review, run `npm run data:build`, `npm run data:check` and `npm run build`; these remain offline and do not require Python or a backend.
+
+Library location facts are attributed to the official directories above. Contains public sector Data made available under the [City of Hamilton Open Data Licence](https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions). Brampton's library and Peel POI snapshots carry CC BY in their retained ArcGIS metadata; see the [Brampton dataset](https://www.arcgis.com/home/item.html?id=503bf988a9e24ca6868c4e107a57ec31) and [Peel POI dataset](https://www.arcgis.com/home/item.html?id=2c53a937c0494c2786f01b75d4339f0c). Mississauga's [City Landmarks terms](https://www.arcgis.com/home/item.html?id=0ef6b00cb09546caa8e9325787916a9a), [Peel's public civic-address service](https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0) and the [Region of Waterloo Open Data Licence](https://www.regionofwaterloo.ca/en/regional-government/open-data.aspx#Open-Data-Licence) accompany their selected points. Existing Toronto, NRCan and OpenStreetMap attribution applies. Full provenance and limitations are in the import report.
 
 ## DriveTest and ServiceOntario data
 

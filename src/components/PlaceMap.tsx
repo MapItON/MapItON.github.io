@@ -204,6 +204,7 @@ export default function PlaceMap({ places, selectedPlace, onSelect }: PlaceMapPr
               </div>
               <p>{selectedPlace.address}<br />{selectedPlace.locality}, Ontario</p>
               {selectedPlace.coordinatePrecision !== 'mapped' && <p className="station-map-card__note">{selectedPlace.coordinatePrecision === 'approximate' ? 'Map pin is approximate.' : 'Map pin is based on an address match.'} Directions use the published address.</p>}
+              {selectedPlace.kind === 'library' && selectedPlace.locationNote && <p className="station-map-card__note">{selectedPlace.locationNote}</p>}
               {selectedPlace.kind === 'drive_test' && selectedPlace.siteType === 'travel_point' && <p className="station-map-card__note">Travel points open only on scheduled dates. Confirm availability with DriveTest before visiting.</p>}
               {selectedPlace.kind === 'service_ontario' && selectedPlace.siteType === 'mobile' && <p className="station-map-card__note">Mobile service stops run on scheduled dates. Check the official location page before visiting.</p>}
               <OntarioButton type="secondary" href={directionsUrl(selectedPlace)} target="_blank" rel="noopener noreferrer">

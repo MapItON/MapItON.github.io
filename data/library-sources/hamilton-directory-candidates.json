@@ -1,0 +1,295 @@
+{
+  "key": "hamilton",
+  "source": "https://hpl.bibliocommons.com/v2/locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "3",
+      "name": "Ancaster Branch",
+      "address": "300 Wilson St. E.",
+      "locality": "Ancaster",
+      "website": "https://hpl.ca/locations/3",
+      "coordinates": [
+        -79.97666319999999,
+        43.2252553
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "4",
+      "name": "Barton Branch",
+      "address": "571 Barton Street East",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/4",
+      "coordinates": [
+        -79.8413465,
+        43.2579921
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "5",
+      "name": "Binbrook Branch",
+      "address": "2641 Regional Road 56",
+      "locality": "Binbrook",
+      "website": "https://hpl.ca/locations/5",
+      "coordinates": [
+        -79.8035106,
+        43.1217242
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "7",
+      "name": "Carlisle Branch",
+      "address": "277 Carlisle Road",
+      "locality": "Carlisle",
+      "website": "https://hpl.ca/locations/7",
+      "coordinates": [
+        -79.9811889386404,
+        43.396735117212636
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "8",
+      "name": "Central Library",
+      "address": "55 York Boulevard",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/8",
+      "coordinates": [
+        -79.87039708310917,
+        43.259162421445126
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "9",
+      "name": "Concession Branch",
+      "address": "565 Concession Street",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/9",
+      "coordinates": [
+        -79.85137646382371,
+        43.240980540379006
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "10",
+      "name": "Dundas Branch",
+      "address": "18 Ogilvie Street",
+      "locality": "Dundas",
+      "website": "https://hpl.ca/locations/10",
+      "coordinates": [
+        -79.9549462,
+        43.2654846
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "12",
+      "name": "Freelton Branch",
+      "address": "1803 Brock Road",
+      "locality": "Freelton",
+      "website": "https://hpl.ca/locations/12",
+      "coordinates": [
+        -80.03871852084941,
+        43.39795271225046
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "13",
+      "name": "Greensville Branch",
+      "address": "625 Harvest Road",
+      "locality": "Greensville",
+      "website": "https://hpl.ca/locations/13",
+      "coordinates": [
+        -79.996098,
+        43.275354
+      ],
+      "sourceGeocoded": true
+    },
+    {
+      "id": "15",
+      "name": "Kenilworth Branch",
+      "address": "103 Kenilworth Avenue North",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/15",
+      "coordinates": [
+        -79.80894067208146,
+        43.243482611766645
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "17",
+      "name": "Locke Branch",
+      "address": "285 Locke Street South",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/17",
+      "coordinates": [
+        -79.88697849969415,
+        43.251846428673666
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "18",
+      "name": "Lynden Branch",
+      "address": "110 Lynden Road",
+      "locality": "Lynden",
+      "website": "https://hpl.ca/locations/18",
+      "coordinates": [
+        -80.1467737543126,
+        43.23660344251234
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "19",
+      "name": "Mount Hope Branch",
+      "address": "3027 Homestead Drive",
+      "locality": "Mount Hope",
+      "website": "https://hpl.ca/locations/19",
+      "coordinates": [
+        -79.91210459999999,
+        43.1605915
+      ],
+      "sourceGeocoded": true
+    },
+    {
+      "id": "20",
+      "name": "Red Hill Branch",
+      "address": "695 Queenston Road",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/20",
+      "coordinates": [
+        -79.77197847177561,
+        43.230252031414814
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "21",
+      "name": "Saltfleet Branch",
+      "address": "131 Gray Road",
+      "locality": "Stoney Creek",
+      "website": "https://hpl.ca/locations/21",
+      "coordinates": [
+        -79.745038,
+        43.222308
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "22",
+      "name": "Sherwood Branch",
+      "address": "467 Upper Ottawa Street",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/22",
+      "coordinates": [
+        -79.8286601239252,
+        43.226548757006
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "23",
+      "name": "Stoney Creek Branch",
+      "address": "777 Highway 8",
+      "locality": "Stoney Creek",
+      "website": "https://hpl.ca/locations/23",
+      "coordinates": [
+        -79.69137403425445,
+        43.21284867749066
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "24",
+      "name": "Terryberry Branch",
+      "address": "100 Mohawk Road West",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/24",
+      "coordinates": [
+        -79.88676962975362,
+        43.2302526465281
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "25",
+      "name": "Turner Park Branch",
+      "address": "352 Rymal Road East",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/25",
+      "coordinates": [
+        -79.8787016607479,
+        43.198055164527126
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "26",
+      "name": "Valley Park Branch",
+      "address": "970 Paramount Drive",
+      "locality": "Stoney Creek",
+      "website": "https://hpl.ca/locations/26",
+      "coordinates": [
+        -79.79378747913321,
+        43.19930885679614
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "28",
+      "name": "Waterdown Branch",
+      "address": "163 Dundas Street East",
+      "locality": "Waterdown",
+      "website": "https://hpl.ca/locations/28",
+      "coordinates": [
+        -79.904952259813,
+        43.32378507396447
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "29",
+      "name": "Westdale Branch",
+      "address": "955 King Street West",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/29",
+      "coordinates": [
+        -79.9036014819205,
+        43.262642854205275
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "69",
+      "name": "Parkdale Branch",
+      "address": "256 Parkdale Ave N",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/69",
+      "coordinates": [
+        -79.7885151,
+        43.2438691
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "70",
+      "name": "West Harbour",
+      "address": "77 Harbourside Way",
+      "locality": "Hamilton",
+      "website": "https://hpl.ca/locations/70",
+      "coordinates": [
+        -79.8609363,
+        43.2776255
+      ],
+      "sourceGeocoded": false
+    }
+  ]
+}

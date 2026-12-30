@@ -8,6 +8,7 @@ import type { Area, AreaFilter, City, CityFilter, CoverageEntry, DriveTestCentre
 
 export const stations = stationData as Station[];
 export const libraries = libraryData as Library[];
+export const librarySystemCount = new Set(libraries.map(({ system }) => system)).size;
 export const driveTestCentres = driveTestData as DriveTestCentre[];
 export const serviceOntarioLocations = serviceOntarioData as ServiceOntarioLocation[];
 export const places: Place[] = [...stations, ...libraries, ...driveTestCentres, ...serviceOntarioLocations];
@@ -40,7 +41,7 @@ export function filterPlaces(category: PlaceCategory, area: AreaFilter, city: Ci
     if (area !== 'all' && place.area !== area) return false;
     if (city !== 'all' && place.city !== city) return false;
     const searchable = [place.name, place.address, place.locality, place.city, place.area,
-      place.kind === 'library' ? place.system : place.kind === 'fire_station' ? `${place.stationNumber} ${place.type}` : place.siteType.replace('_', ' ')]
+      place.kind === 'library' ? `${place.system} ${place.locationNote ?? ''}` : place.kind === 'fire_station' ? `${place.stationNumber} ${place.type}` : place.siteType.replace('_', ' ')]
       .join(' ').toLocaleLowerCase('en-CA');
     return terms.every((term) => searchable.includes(term));
   }).sort((a, b) => areas.indexOf(a.area) - areas.indexOf(b.area)

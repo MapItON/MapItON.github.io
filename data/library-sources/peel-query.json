@@ -1,0 +1,16 @@
+{
+  "key": "peel",
+  "url": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Points_of_Interest/FeatureServer/0",
+  "where": "LM_TYPE='Library'",
+  "outFields": [
+    "OBJECTID",
+    "LM_ID",
+    "LM_NAME",
+    "STR_ADDR",
+    "MUN",
+    "POSTAL",
+    "WEBSITE",
+    "UPDATED"
+  ],
+  "expectedFeatures": 33
+}

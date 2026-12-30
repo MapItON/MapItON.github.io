@@ -1,0 +1,236 @@
+[
+  {
+    "key": "hamilton",
+    "item": "6a731296567441b28d85d8c9c2713421",
+    "url": "https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Libraries/FeatureServer",
+    "title": "Libraries",
+    "owner": "OpenHamilton",
+    "licenseInfo": "<a href='https://www.hamilton.ca/city-initiatives/strategies-actions/open-data-licence-terms-and-conditions' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data Licence Terms and Conditions</a>",
+    "layers": [
+      {
+        "id": 1,
+        "name": "Libraries",
+        "parentLayerId": -1,
+        "defaultVisibility": false,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      }
+    ]
+  },
+  {
+    "key": "brampton",
+    "item": "503bf988a9e24ca6868c4e107a57ec31",
+    "url": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/Libraries/FeatureServer",
+    "title": "Libraries",
+    "owner": "BramptonMaps",
+    "licenseInfo": "CC BY",
+    "layers": [
+      {
+        "id": 0,
+        "name": "Libraries",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      }
+    ]
+  },
+  {
+    "key": "mississauga",
+    "item": "0ef6b00cb09546caa8e9325787916a9a",
+    "url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer",
+    "title": "City Landmarks",
+    "owner": "MississaugaData",
+    "licenseInfo": "<a href='https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data' rel='nofollow ugc' target='_blank'>Terms of Use</a>",
+    "layers": [
+      {
+        "id": 0,
+        "name": "CITY_POI",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      }
+    ]
+  },
+  {
+    "key": "peel",
+    "item": "2c53a937c0494c2786f01b75d4339f0c",
+    "url": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Points_of_Interest/FeatureServer",
+    "title": "Region of Peel Landmarks",
+    "owner": "BramptonMaps",
+    "licenseInfo": "CC BY",
+    "layers": [
+      {
+        "id": 0,
+        "name": "PointsOfInterest",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 1155582,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      }
+    ]
+  },
+  {
+    "key": "burlington",
+    "item": "e0b601aeb7e148fba9c9cd48c444d25a",
+    "url": "https://mapping.burlington.ca/arcgisweb/rest/services/COB/Municipal_Services/MapServer/1",
+    "title": "Libraries",
+    "owner": "GISCOB",
+    "licenseInfo": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>The use of the data is subject only to the </span><a href='https://opendata.burlington.ca/opendata-terms-of-use/City%20of%20Burlington%20-%20Open%20Data%20Terms%20of%20Use.pdf' style='color:rgb(0, 121, 193); text-decoration-line:none; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data Terms of Use</a>",
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID"
+      },
+      {
+        "name": "NAME",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "HTML",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "FULLADDR",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "AGENCYURL",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "SHAPE",
+        "type": "esriFieldTypeGeometry"
+      },
+      {
+        "name": "ADDRESS",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "CREATED_USER",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "CREATED_DATE",
+        "type": "esriFieldTypeDate"
+      },
+      {
+        "name": "LAST_EDITED_USER",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "LAST_EDITED_DATE",
+        "type": "esriFieldTypeDate"
+      }
+    ]
+  },
+  {
+    "key": "milton",
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "key": "ottawa",
+    "item": "a5649df290ce476db96fef45f7df77ab",
+    "url": "https://services.arcgis.com/G6F8XLCl5KtAlZ2G/arcgis/rest/services/Ottawa_Public_Library_Locations_2024/FeatureServer",
+    "title": "Ottawa Public Library Locations 2024",
+    "owner": "open.ouvert@ottawa.ca",
+    "licenseInfo": "<a href='https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0' target='_blank' rel='nofollow ugc noopener noreferrer'>https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0</a>",
+    "layers": [
+      {
+        "id": 0,
+        "name": "Ottawa_Public_Library_Locations_2024",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      }
+    ]
+  },
+  {
+    "key": "waterloo",
+    "item": "e20e47591d41407e95f85d73e9b90322",
+    "url": "https://utility.arcgis.com/usrsvcs/servers/e20e47591d41407e95f85d73e9b90322/rest/services/OpenData/OpenData/MapServer/0",
+    "title": "Libraries",
+    "owner": "RegionOfWaterloo",
+    "licenseInfo": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,97,155); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:14px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>https://www.regionofwaterloo.ca/en/regional-government/open-data.aspx#Open-Data-Licence</span></span></p>",
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID"
+      },
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "Municipality",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "Address",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "Organization",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "Phone",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "Website",
+        "type": "esriFieldTypeString"
+      },
+      {
+        "name": "IN_RMW",
+        "type": "esriFieldTypeSmallInteger"
+      },
+      {
+        "name": "Shape",
+        "type": "esriFieldTypeGeometry"
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID"
+      }
+    ]
+  },
+  {
+    "key": "vaughan",
+    "item": "765e66b639d5498898289c823479a806",
+    "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer",
+    "title": "Library",
+    "owner": "shreyes.shiv_vaughan",
+    "licenseInfo": "",
+    "layers": [
+      {
+        "id": 0,
+        "name": "Library",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint"
+      }
+    ]
+  }
+]

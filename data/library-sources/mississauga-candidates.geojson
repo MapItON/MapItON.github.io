@@ -1,0 +1,436 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 778,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6030471811188,
+          43.62101527796
+        ]
+      },
+      "properties": {
+        "OBJECTID": 778,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Burnhamthorpe Library",
+        "LANDMARKWEBSITE": "http://www.mississauga.ca/portal/residents/branchlibraries",
+        "STNO": "3650",
+        "STNAME": "Dixie",
+        "SUFFIX": "Rd",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 779,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7465348210177,
+          43.552716313326
+        ]
+      },
+      "properties": {
+        "OBJECTID": 779,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Churchill Meadows Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "3801",
+        "STNAME": "Thomas",
+        "SUFFIX": "St",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 780,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6504776875865,
+          43.5115063498828
+        ]
+      },
+      "properties": {
+        "OBJECTID": 780,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Clarkson Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "2475",
+        "STNAME": "Truscott",
+        "SUFFIX": "Dr",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 781,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6176842295259,
+          43.5805361665083
+        ]
+      },
+      "properties": {
+        "OBJECTID": 781,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Cooksville Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "3024",
+        "STNAME": "Hurontario",
+        "SUFFIX": "St",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 782,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7106116275971,
+          43.6239578256907
+        ]
+      },
+      "properties": {
+        "OBJECTID": 782,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Courtneypark Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "730",
+        "STNAME": "Courtneypark",
+        "SUFFIX": "Dr",
+        "POSTDIR": "W",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 783,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7173708049787,
+          43.5568441644411
+        ]
+      },
+      "properties": {
+        "OBJECTID": 783,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Erin Meadows Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "2800",
+        "STNAME": "Erin Centre",
+        "SUFFIX": "Blvd",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 784,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6534586067284,
+          43.6165807531013
+        ]
+      },
+      "properties": {
+        "OBJECTID": 784,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Frank Mckechnie Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "310",
+        "STNAME": "Bristol",
+        "SUFFIX": "Rd",
+        "POSTDIR": "E",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 785,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6436267626892,
+          43.5875760271776
+        ]
+      },
+      "properties": {
+        "OBJECTID": 785,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Hazel Mccallion Central Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "301",
+        "STNAME": "Burnhamthorpe",
+        "SUFFIX": "Rd",
+        "POSTDIR": "W",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 786,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5632658594623,
+          43.5834064939797
+        ]
+      },
+      "properties": {
+        "OBJECTID": 786,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Lakeview Library",
+        "LANDMARKWEBSITE": "http://www.mississauga.ca/portal/residents/branchlibraries",
+        "STNO": "1110",
+        "STNAME": "Atwater",
+        "SUFFIX": "Ave",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 787,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6276731889352,
+          43.5310146073662
+        ]
+      },
+      "properties": {
+        "OBJECTID": 787,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Lorne Park Library",
+        "LANDMARKWEBSITE": "http://www.mississauga.ca/portal/residents/branchlibraries",
+        "STNO": "1474",
+        "STNAME": "Truscott",
+        "SUFFIX": "Dr",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 788,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.638408481588,
+          43.7233998088259
+        ]
+      },
+      "properties": {
+        "OBJECTID": 788,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Malton Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "3540",
+        "STNAME": "Morning Star",
+        "SUFFIX": "Dr",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 789,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7561263498529,
+          43.5859489936226
+        ]
+      },
+      "properties": {
+        "OBJECTID": 789,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Meadowvale Community Centre Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "6655",
+        "STNAME": "Glen Erin",
+        "SUFFIX": "Dr",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "IU"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 790,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6243451730369,
+          43.5970347414793
+        ]
+      },
+      "properties": {
+        "OBJECTID": 790,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Mississauga Valley Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "1275",
+        "STNAME": "Mississauga Valley",
+        "SUFFIX": "Blvd",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 791,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5864490060514,
+          43.5516653320394
+        ]
+      },
+      "properties": {
+        "OBJECTID": 791,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Port Credit Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "20",
+        "STNAME": "Lakeshore",
+        "SUFFIX": "Rd",
+        "POSTDIR": "E",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 792,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6531293701546,
+          43.5305617406984
+        ]
+      },
+      "properties": {
+        "OBJECTID": 792,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Sheridan Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "2225",
+        "STNAME": "Erin Mills",
+        "SUFFIX": "Pky",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 793,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.716937123494,
+          43.5837434721481
+        ]
+      },
+      "properties": {
+        "OBJECTID": 793,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Streetsville Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "112",
+        "STNAME": "Queen",
+        "SUFFIX": "St",
+        "POSTDIR": "S",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 794,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6495266823611,
+          43.5627295044423
+        ]
+      },
+      "properties": {
+        "OBJECTID": 794,
+        "LANDMARKTYPE": "LIBRY",
+        "TYPEDESC": "Libraries",
+        "LANDMARKNAME": "Woodlands Library",
+        "LANDMARKWEBSITE": null,
+        "STNO": "3255",
+        "STNAME": "Erindale Station",
+        "SUFFIX": "Rd",
+        "POSTDIR": " ",
+        "STSUB": " ",
+        "CITY": "Mississauga",
+        "SERVSTAT": "OCC"
+      }
+    }
+  ]
+}
