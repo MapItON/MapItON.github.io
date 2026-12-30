@@ -1,0 +1,28 @@
+{
+  "key": "whitby",
+  "source": "https://whitbylibrary.ca/hours",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Central Library",
+      "address": "405 Dundas Street West",
+      "locality": "Whitby",
+      "website": "https://whitbylibrary.ca/hours",
+      "id": "central-library"
+    },
+    {
+      "name": "Brooklin Branch",
+      "address": "8 Vipond Road",
+      "locality": "Brooklin",
+      "website": "https://whitbylibrary.ca/hours",
+      "id": "brooklin-branch"
+    },
+    {
+      "name": "Rossland Branch",
+      "address": "701 Rossland Road East",
+      "locality": "Whitby",
+      "website": "https://whitbylibrary.ca/hours",
+      "id": "rossland-branch"
+    }
+  ]
+}

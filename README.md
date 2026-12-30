@@ -1,6 +1,6 @@
 # MapItON
 
-An independent portfolio app for exploring Ontario public places. It uses React, TypeScript, Vite, Tailwind utility classes, Mapbox GL JS, and the official Ontario Design System React package. The current build bundles 760 municipal fire stations, 237 public library locations across 14 reviewed systems, 92 DriveTest locations and 280 ServiceOntario locations: 1,369 places in total. There is no backend. Coverage is expanding.
+An independent portfolio app for exploring Ontario public places. It uses React, TypeScript, Vite, Tailwind utility classes, Mapbox GL JS, and the official Ontario Design System React package. The current build bundles 760 municipal fire stations, 300 public library locations across 31 reviewed systems, 92 DriveTest locations and 280 ServiceOntario locations: 1,432 places in total. There is no backend. Coverage is expanding.
 
 The interface follows the Ontario Design System's fonts, colours, controls, focus states, and spacing guidance. The project has its own identity and does not use Ontario government symbols or claim government affiliation.
 
@@ -70,7 +70,7 @@ To refresh the GIS data and municipality roster, run `npm run data:fetch`. Revie
 
 ## Public library data
 
-The library layer contains **237 physical public library locations across 14 reviewed systems**. It includes the original 100 Toronto Public Library branches and 137 additions reviewed on 30 December 2026. The [library import report](docs/library-import-2026-12-30-major-regions.md) records official sources, address corrections, exclusions, pin providers and limitations.
+The library layer contains **300 physical public library locations across 31 reviewed systems**. It includes the original 100 Toronto Public Library branches, the [137-location major-regions import](docs/library-import-2026-12-30-major-regions.md), and [63 locations in York and Durham](docs/library-import-2026-12-30-york-durham.md), reviewed on 30 December 2026. The reports record official sources, address corrections, exclusions, pin providers and limitations.
 
 | Area | Library system | Locations | Official directory |
 | --- | --- | ---: | --- |
@@ -88,16 +88,33 @@ The library layer contains **237 physical public library locations across 14 rev
 | Waterloo | Waterloo Public Library | 4 | [Locations and hours](https://www.wpl.ca/your-library/locations-hours/) |
 | Waterloo | Cambridge Public Library | 5 | [Hours and locations](https://cambridgepl.ca/hours-locations) |
 | Waterloo | Region of Waterloo Library | 12 | [Locations and hours](https://www.rwlibrary.ca/about-the-library/locations-hours/) |
+| York | Vaughan Public Libraries | 13 | [Locations and hours](https://www.vaughanpl.info/libraries) |
+| York | Markham Public Library | 8 | [Locations](https://markham.bibliocommons.com/v2/locations) |
+| York | Richmond Hill Public Library | 4 | [Hours and locations](https://www.rhpl.ca/hours-and-locations) |
+| York | Aurora Public Library | 1 | [Locations](https://aurora.bibliocommons.com/v2/locations) |
+| York | Newmarket Public Library | 1 | [Library](https://www.newmarketpl.ca/) |
+| York | King Township Public Library | 3 | [Branch locations](https://www.kinglibrary.ca/using-library/branch-locations) |
+| York | Georgina Public Library | 4 | [Hours and locations](https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/) |
+| York | East Gwillimbury Public Library | 3 | [Hours and locations](https://www.egpl.ca/about-your-library/hours-location) |
+| York | Stouffville Library | 1 | [Hours and information](https://wsplibrary.ca/hours-and-information/) |
+| Durham | Ajax Public Library | 4 | [Locations and hours](https://ajaxlibrary.ca/locations-hours) |
+| Durham | Pickering Public Library | 4 | [Locations](https://pickering.bibliocommons.com/v2/locations) |
+| Durham | Whitby Public Library | 3 | [Hours and locations](https://whitbylibrary.ca/hours) |
+| Durham | Oshawa Public Libraries | 4 | [Locations](https://oshlib.bibliocommons.com/v2/locations) |
+| Durham | Clarington Library, Museums & Archives | 4 | [Locations and hours](https://www.cplma.ca/about-us/locations-hours/) |
+| Durham | Scugog Public Library | 1 | [Hours and location](https://www.scugoglibrary.ca/about/hours-location/) |
+| Durham | Uxbridge Public Library | 2 | [Hours and locations](https://uxlib.com/about-us/hours-and-locations/) |
+| Durham | Brock Township Public Library | 3 | [Hours and locations](https://brocklibraries.ca/hours-and-locations/) |
 
 The layer includes temporary replacement locations at South Common and McCormick, Caledon's public collaboration studio and the scheduled Clyde satellite branch. These carry notices in the list details and map card. Lockers, bookmobile stops, StoryWalks, library administration, construction sites and school/academic libraries outside the public branch systems are excluded. Public branches sharing a school or community-centre building remain included. Opening hours are not a live feed; check the official library details before visiting. The [library coverage plan](docs/ontario-library-coverage-plan.md) tracks the next areas separately from fire-station coverage.
 
 TPL's source contains 112 records; `PhysicalBranch === 1` selects its 100 physical branches. Its 10 December 2026 snapshot and IDs are unchanged. Run `npm run data:fetch:libraries` to refresh that source, with a count-change guard before replacement.
 
-The new accepted lists and pin decisions are in `data/library-expansion-reviewed.json`, `data/library-expansion-geocodes.json` and `data/library-coverage-reviewed.json`. Builds validate expected system counts, directory names/addresses/links, source point fields and coordinates. **107 new pins** use published branch-map points; **30** are labelled address-based, including civic points, a parent-property address and explicitly reviewed NRCan/OpenStreetMap matches. Directions for address-based pins use the published civic address.
+The accepted lists and pin decisions are in `data/library-expansion-reviewed.json`, `data/library-expansion-geocodes.json` and `data/library-coverage-reviewed.json`. Builds validate expected system counts, directory names/addresses/links, source point fields and coordinates. Of the 200 locations added after TPL, **140 pins** use published branch-map points and **60** are labelled address-based, including civic points, parent-property addresses and explicitly reviewed NRCan/OpenStreetMap matches. Directions for address-based pins use the published civic address.
 
-`npm run data:fetch:libraries:reviewed` refreshes six registered municipal GIS/civic snapshots; changed counts or truncated responses stop replacement. `node scripts/fetch-library-rosters.mjs` downloads the 13 current directories into the ignored research cache. `python scripts/extract-library-rosters.py` extracts factual records for review (BeautifulSoup is needed only for research). Regional detail pages can be refreshed with `node scripts/fetch-library-rosters.mjs --regional-details`. No source refresh automatically approves a changed branch roster. After manual review, run `npm run data:build`, `npm run data:check` and `npm run build`; these remain offline and do not require Python or a backend.
+`npm run data:fetch:libraries:reviewed` refreshes seven registered municipal GIS/civic snapshots; changed counts or truncated responses stop replacement. `node scripts/fetch-library-rosters.mjs` downloads the first 13 expansion directories into the ignored research cache; add `--york-durham` for the next 17. Use `python scripts/extract-library-rosters.py` or `python scripts/extract-library-york-durham.py` to extract factual records for review (BeautifulSoup is needed only for research). Regional detail pages can be refreshed with `node scripts/fetch-library-rosters.mjs --regional-details`. No source refresh automatically approves a changed branch roster. The two preparation scripts upsert their reviewed batches, preserving other systems. After manual review, run `npm run data:build`, `npm run data:check` and `npm run build`; these remain offline and do not require Python or a backend.
 
-Library location facts are attributed to the official directories above. Contains public sector Data made available under the [City of Hamilton Open Data Licence](https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions). Brampton's library and Peel POI snapshots carry CC BY in their retained ArcGIS metadata; see the [Brampton dataset](https://www.arcgis.com/home/item.html?id=503bf988a9e24ca6868c4e107a57ec31) and [Peel POI dataset](https://www.arcgis.com/home/item.html?id=2c53a937c0494c2786f01b75d4339f0c). Mississauga's [City Landmarks terms](https://www.arcgis.com/home/item.html?id=0ef6b00cb09546caa8e9325787916a9a), [Peel's public civic-address service](https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0) and the [Region of Waterloo Open Data Licence](https://www.regionofwaterloo.ca/en/regional-government/open-data.aspx#Open-Data-Licence) accompany their selected points. Existing Toronto, NRCan and OpenStreetMap attribution applies. Full provenance and limitations are in the import report.
+Library location facts are attributed to the official directories above. Contains public sector Data made available under the [City of Hamilton Open Data Licence](https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions). Brampton's library and Peel POI snapshots carry CC BY in their retained ArcGIS metadata; see the [Brampton dataset](https://www.arcgis.com/home/item.html?id=503bf988a9e24ca6868c4e107a57ec31) and [Peel POI dataset](https://www.arcgis.com/home/item.html?id=2c53a937c0494c2786f01b75d4339f0c). Mississauga's [City Landmarks terms](https://www.arcgis.com/home/item.html?id=0ef6b00cb09546caa8e9325787916a9a), [Peel's public civic-address service](https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0) and the [Region of Waterloo Open Data Licence](https://www.regionofwaterloo.ca/en/regional-government/open-data.aspx#Open-Data-Licence) accompany their selected points. Vaughan map points are attributed to the [City of Vaughan library dataset](https://www.arcgis.com/home/item.html?id=765e66b639d5498898289c823479a806); its retained metadata does not specify a licence version. Queensville's building-address point follows the [directions link published by EGPL](https://maps.app.goo.gl/EogCN1mofwpNkqGS7) (Google Maps). Existing Toronto, NRCan and OpenStreetMap attribution applies. Full provenance and limitations are in the import reports.
 
 ## DriveTest and ServiceOntario data
 

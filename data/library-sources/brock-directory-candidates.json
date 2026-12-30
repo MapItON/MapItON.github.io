@@ -1,0 +1,28 @@
+{
+  "key": "brock",
+  "source": "https://brocklibraries.ca/hours-and-locations/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Beaverton Branch",
+      "address": "401 Simcoe Street",
+      "locality": "Beaverton",
+      "website": "https://brocklibraries.ca/hours-and-locations/",
+      "id": "beaverton-branch"
+    },
+    {
+      "name": "Timothy Findley Memorial Branch (Cannington)",
+      "address": "38 Laidlaw Street South",
+      "locality": "Cannington",
+      "website": "https://brocklibraries.ca/hours-and-locations/",
+      "id": "timothy-findley-memorial-branch-cannington"
+    },
+    {
+      "name": "Sunderland Branch",
+      "address": "41 Albert Street South",
+      "locality": "Sunderland",
+      "website": "https://brocklibraries.ca/hours-and-locations/",
+      "id": "sunderland-branch"
+    }
+  ]
+}

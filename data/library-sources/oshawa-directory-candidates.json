@@ -1,0 +1,67 @@
+{
+  "key": "oshawa",
+  "source": "https://oshlib.bibliocommons.com/v2/locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "DELPARK",
+      "name": "Delpark Homes Centre Branch",
+      "address": "1661 Harmony Road N.",
+      "locality": "Oshawa",
+      "website": "https://oshawalibrary.ca/locations/DELPARK",
+      "coordinates": [
+        -78.8511813,
+        43.9485111
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "JESS_HANN",
+      "name": "Jess Hann Branch",
+      "address": "199 Wentworth Street W.",
+      "locality": "Oshawa",
+      "website": "https://oshawalibrary.ca/locations/JESS_HANN",
+      "coordinates": [
+        -78.84994280000001,
+        43.8698517
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "NORTHVIEW",
+      "name": "John Aker Northview Branch",
+      "address": "250 Beatrice Street E.",
+      "locality": "Oshawa",
+      "website": "https://oshawalibrary.ca/locations/NORTHVIEW",
+      "coordinates": [
+        -78.86776739999999,
+        43.930447
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "KIOSK_1",
+      "name": "Kiosk at Civic Community Centre",
+      "address": "99 Thornton Rd. S.",
+      "locality": "Oshawa",
+      "website": "https://oshawalibrary.ca/locations/KIOSK_1",
+      "coordinates": [
+        -78.89086676931151,
+        43.888132347500445
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "MCLAUGHLIN",
+      "name": "McLaughlin Branch",
+      "address": "65 Debwewin Miikan (formerly Bagot Street)",
+      "locality": "Oshawa",
+      "website": "https://oshawalibrary.ca/locations/MCLAUGHLIN",
+      "coordinates": [
+        -78.8649812,
+        43.8947735
+      ],
+      "sourceGeocoded": false
+    }
+  ]
+}

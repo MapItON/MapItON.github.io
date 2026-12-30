@@ -1,0 +1,20 @@
+{
+  "aurora": {
+    "SARC": "Self-serve book-vending kiosk, not a library branch."
+  },
+  "king": {
+    "ansnorveldt": "Current directory describes self-service pickup and returns only."
+  },
+  "east-gwillimbury": {
+    "east-gwillimbury-sports-complex-library-locker": "Pickup locker only."
+  },
+  "ajax": {
+    "novelbranch-book-vending": "Book-vending kiosk only."
+  },
+  "pickering": {
+    "7": "Ovee is the mobile library; no fixed public branch address."
+  },
+  "oshawa": {
+    "KIOSK_1": "Book-vending kiosk only."
+  }
+}

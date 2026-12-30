@@ -530,5 +530,691 @@
     },
     "reviewedOn": "2026-12-30",
     "reviewNote": "Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address."
+  },
+  "lib-vaughan-18": {
+    "address": "655 Thomas Cook Ave",
+    "accepted": true,
+    "query": "655 Thomas Cook Ave, Vaughan, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Carrville Library, 655, Thomas Cook Avenue",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.861909,
+      "lng": -79.4718793,
+      "bbox": [
+        -79.4719293,
+        43.861859,
+        -79.4718293,
+        43.861959
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-richmond-hill-l39861": {
+    "address": "1 Atkinson Street",
+    "accepted": true,
+    "query": "Richmond Hill Public Library Central Branch, Richmond Hill, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Richmond Hill Public Library - Central Branch, Major MacKenzie Drive West, Richmond Hill",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.8703971,
+      "lng": -79.4388081,
+      "bbox": [
+        -79.4392642,
+        43.8701298,
+        -79.4383758,
+        43.8706595
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address. The uniquely named venue agrees with the map centre published by RHPL; its mapped street label differs from the civic entrance address."
+  },
+  "lib-richmond-hill-l41987": {
+    "address": "34 Regatta Avenue",
+    "accepted": true,
+    "query": "Oak Ridges Library, Richmond Hill, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Richmond Hill Public Library - Oak Ridges Branch, Regatta Avenue, Oak Ridges",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.9517201,
+      "lng": -79.4569811,
+      "bbox": [
+        -79.4572339,
+        43.9514981,
+        -79.4567349,
+        43.9518591
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address. The uniquely named venue agrees with the map centre published by RHPL; its mapped street label differs from the civic entrance address."
+  },
+  "lib-richmond-hill-l41989": {
+    "address": "1 William F. Bell Parkway",
+    "accepted": true,
+    "query": "1 William F. Bell Parkway, Richmond Hill, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Richmond Hill Public Library - Richmond Green Branch, 1, William F. Bell Parkway",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.9028535,
+      "lng": -79.3975362,
+      "bbox": [
+        -79.3975862,
+        43.9028035,
+        -79.3974862,
+        43.9029035
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-richmond-hill-l41357": {
+    "address": "40 Pearson Avenue",
+    "accepted": true,
+    "query": "40 Pearson Avenue, Richmond Hill, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Richmond Hill Public Library - Richvale Branch, 40, Pearson Avenue",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.8448715,
+      "lng": -79.4386055,
+      "bbox": [
+        -79.438941,
+        43.8446877,
+        -79.438408,
+        43.845049
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-newmarket-newmarket-public-library": {
+    "address": "438 Park Ave.",
+    "accepted": true,
+    "query": "438 Park Ave., Newmarket, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Newmarket Public Library, 438, Park Avenue",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 44.0532966,
+      "lng": -79.4589919,
+      "bbox": [
+        -79.4592905,
+        44.0531296,
+        -79.458684,
+        44.0534771
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-king-king-city": {
+    "address": "1970 King Rd.",
+    "accepted": true,
+    "query": "1970 King Rd., King, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "1970, King Road, King City",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.9314961,
+      "lng": -79.5174904,
+      "bbox": [
+        -79.5179673,
+        43.9310914,
+        -79.5169991,
+        43.9321108
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-king-nobleton": {
+    "address": "8 Sheardown Dr.",
+    "accepted": true,
+    "query": "8 Sheardown Dr., King, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "King Township Public Library - Nobleton Branch, 8, Sheardown Drive",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.9082643,
+      "lng": -79.6550634,
+      "bbox": [
+        -79.6552267,
+        43.9081503,
+        -79.6549,
+        43.9083887
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-king-schomberg": {
+    "address": "77 Main St.",
+    "accepted": true,
+    "query": "77 Main St., King, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "77, Main Street, Schomberg",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.9990908,
+      "lng": -79.6796213,
+      "bbox": [
+        -79.6796713,
+        43.9990408,
+        -79.6795713,
+        43.9991408
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-east-gwillimbury-holland-landing-branch": {
+    "address": "19513 Yonge Street",
+    "accepted": true,
+    "query": "19513 Yonge Street, East Gwillimbury, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "19513, Yonge Street, Holland Landing",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.1054778,
+      "lng": -79.4923853,
+      "bbox": [
+        -79.4924353,
+        44.1054278,
+        -79.4923353,
+        44.1055278
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-east-gwillimbury-mount-albert-branch": {
+    "address": "19300 Centre Street",
+    "accepted": true,
+    "query": "19300 Centre Street, East Gwillimbury, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "19300, Centre Street, Mount Albert",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.1504036,
+      "lng": -79.3122138,
+      "bbox": [
+        -79.3122638,
+        44.1503536,
+        -79.3121638,
+        44.1504536
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-whitchurch-stouffville-stouffville-library": {
+    "address": "2 Park Drive",
+    "accepted": true,
+    "query": "2 Park Drive, Whitchurch-Stouffville, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "2, Park Drive, Whitchurch-Stouffville",
+      "province": "Ontario",
+      "category": "Building",
+      "lat": 43.9669861,
+      "lng": -79.2445741,
+      "bbox": [
+        -79.2455158,
+        43.9664281,
+        -79.2439502,
+        43.9675408
+      ],
+      "tag": [
+        "building"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-ajax-main-branch": {
+    "address": "55 Harwood Ave. S.",
+    "accepted": true,
+    "query": "55 Harwood Ave. S., Ajax, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "55, Harwood Avenue South, Downtown",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.850732,
+      "lng": -79.0208307,
+      "bbox": [
+        -79.0208807,
+        43.850682,
+        -79.0207807,
+        43.850782
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-ajax-audley-branch": {
+    "address": "1955 Audley Rd. N.",
+    "accepted": true,
+    "query": "1955 Audley Rd. N., Ajax, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "1955, Audley Road North, Audley North",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.9018719,
+      "lng": -79.0106677,
+      "bbox": [
+        -79.0107177,
+        43.9018219,
+        -79.0106177,
+        43.9019219
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-ajax-mclean-branch-makerspace": {
+    "address": "95 Magill Dr.",
+    "accepted": true,
+    "query": "95 Magill Dr., Ajax, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "McLean Community Centre, 95, Magill Drive",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.8658431,
+      "lng": -79.0366414,
+      "bbox": [
+        -79.0372516,
+        43.8653695,
+        -79.0359944,
+        43.8661781
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-ajax-grandview-kids-express-branch": {
+    "address": "1461 Harwood Ave. N.",
+    "accepted": true,
+    "query": "1461 Harwood Ave. N., Ajax, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1461 Harwood Avenue North, Town Of Ajax, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.88540230940984,
+      "lng": -79.03499796556906,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-whitby-central-library": {
+    "address": "405 Dundas Street West",
+    "accepted": true,
+    "query": "405 Dundas Street West, Whitby, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "405 Dundas Street West, Town Of Whitby, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.87897485000002,
+      "lng": -78.94596804591838,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-whitby-brooklin-branch": {
+    "address": "8 Vipond Road",
+    "accepted": true,
+    "query": "8 Vipond Road, Whitby, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "8, Vipond Road, Brooklin",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.9573688,
+      "lng": -78.9639866,
+      "bbox": [
+        -78.9640366,
+        43.9573188,
+        -78.9639366,
+        43.9574188
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-whitby-rossland-branch": {
+    "address": "701 Rossland Road East",
+    "accepted": true,
+    "query": "701 Rossland Road East, Whitby, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "701, Rossland Road East, Whitby",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.8997283,
+      "lng": -78.9396565,
+      "bbox": [
+        -78.9397065,
+        43.8996783,
+        -78.9396065,
+        43.8997783
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-clarington-bowmanville-library": {
+    "address": "163 Church Street",
+    "accepted": true,
+    "query": "163 Church Street, Clarington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Clarington Public Library - Bowmanville Branch, 163, Church Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.9132782,
+      "lng": -78.689529,
+      "bbox": [
+        -78.689579,
+        43.9132282,
+        -78.689479,
+        43.9133282
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-clarington-courtice-library": {
+    "address": "2950 Courtice Road",
+    "accepted": true,
+    "query": "2950 Courtice Road, Clarington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "2950, Courtice Road, Clarington",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.9142495,
+      "lng": -78.7791333,
+      "bbox": [
+        -78.7791833,
+        43.9141995,
+        -78.7790833,
+        43.9142995
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-clarington-newcastle-library": {
+    "address": "150 King Ave E.",
+    "accepted": true,
+    "query": "150 King Ave E., Clarington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Clarington Public Library - Newcastle Branch, 150, King Avenue East",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.9186125,
+      "lng": -78.5859607,
+      "bbox": [
+        -78.5862246,
+        43.9184484,
+        -78.5856967,
+        43.9187942
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-clarington-orono-library": {
+    "address": "127 Church Street",
+    "accepted": true,
+    "query": "127 Church Street, Orono, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "127, Church Street North, Orono",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.9773408,
+      "lng": -78.6163907,
+      "bbox": [
+        -78.6164407,
+        43.9772908,
+        -78.6163407,
+        43.9773908
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address. Queried Orono explicitly to reject same-named Church Streets in Bowmanville and Newcastle."
+  },
+  "lib-scugog-scugog-public-library": {
+    "address": "231 Water Street",
+    "accepted": true,
+    "query": "231 Water Street, Scugog, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "231, Water Street, Downtown Port Perry",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.107505,
+      "lng": -78.9426172,
+      "bbox": [
+        -78.9426672,
+        44.107455,
+        -78.9425672,
+        44.107555
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-uxbridge-uxbridge-public-library": {
+    "address": "9 Toronto Street South",
+    "accepted": true,
+    "query": "9 Toronto Street South, Uxbridge, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Uxbridge Public Library - Main Branch, 9, Toronto Street South",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 44.1084458,
+      "lng": -79.1225209,
+      "bbox": [
+        -79.122593,
+        44.1081991,
+        -79.1223832,
+        44.1086577
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-uxbridge-zephyr-public-library": {
+    "address": "13000 Durham Road 39",
+    "accepted": true,
+    "query": "Zephyr Public Library, Zephyr, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Uxbridge Public Library - Zephyr Branch, Zephyr Road, Zephyr",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 44.2006685,
+      "lng": -79.265363,
+      "bbox": [
+        -79.265436,
+        44.200607,
+        -79.26529,
+        44.20073
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address. The uniquely named Zephyr library venue is mapped on Zephyr Road; the library publishes its address as 13000 Durham Road 39."
+  },
+  "lib-brock-beaverton-branch": {
+    "address": "401 Simcoe Street",
+    "accepted": true,
+    "query": "401 Simcoe Street, Brock, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "401, Simcoe Street, Beaverton",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.4290844,
+      "lng": -79.1525961,
+      "bbox": [
+        -79.1526461,
+        44.4290344,
+        -79.1525461,
+        44.4291344
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-brock-timothy-findley-memorial-branch-cannington": {
+    "address": "38 Laidlaw Street South",
+    "accepted": true,
+    "query": "38 Laidlaw Street South, Brock, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "38, Laidlaw Street South, Cannington",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.3491663,
+      "lng": -79.0380298,
+      "bbox": [
+        -79.0380798,
+        44.3491163,
+        -79.0379798,
+        44.3492163
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
+  },
+  "lib-brock-sunderland-branch": {
+    "address": "41 Albert Street South",
+    "accepted": true,
+    "query": "41 Albert Street South, Brock, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Brock Libraries - Sunderland Branch, 41, Albert Street South",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 44.2600179,
+      "lng": -79.0658516,
+      "bbox": [
+        -79.0659016,
+        44.2599679,
+        -79.0658016,
+        44.2600679
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-30",
+    "reviewNote": "Individually reviewed the civic number, street, direction, locality and physical municipality, or a uniquely identified library/host venue, against the current official directory. Pin represents an address or venue, not an entrance survey. Directions use the library-published civic address."
   }
 }

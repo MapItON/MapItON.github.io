@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
-const groups=JSON.parse(await fs.readFile('data/library-expansion-draft.json','utf8'));
-const file='data/library-sources/address-candidates.json';
+const yorkDurham=process.argv.includes('--york-durham');
+const groups=JSON.parse(await fs.readFile(yorkDurham?'data/library-york-durham-draft.json':'data/library-expansion-draft.json','utf8'));
+const file=yorkDurham?'data/library-sources/york-durham-address-candidates.json':'data/library-sources/address-candidates.json';
 const saved=await fs.readFile(file,'utf8').then(JSON.parse).catch(()=>({}));
 const key=process.argv.includes('--osm')?'nominatim':'locate';
 const requested=process.argv.slice(2).filter(x=>!x.startsWith('--'));

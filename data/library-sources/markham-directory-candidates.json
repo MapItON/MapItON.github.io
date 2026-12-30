@@ -1,0 +1,103 @@
+{
+  "key": "markham",
+  "source": "https://markham.bibliocommons.com/v2/locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "AL",
+      "name": "Aaniin Branch",
+      "address": "5665 14th Avenue",
+      "locality": "Markham",
+      "website": "https://markhampubliclibrary.ca/locations/AL",
+      "coordinates": [
+        -79.26676309999999,
+        43.8519849
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "AG",
+      "name": "Angus Glen Branch",
+      "address": "3990 Major Mackenzie Drive East",
+      "locality": "Markham",
+      "website": "https://markhampubliclibrary.ca/locations/AG",
+      "coordinates": [
+        -79.33652219999999,
+        43.8947178
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "CL",
+      "name": "Cornell Branch",
+      "address": "3201 Bur Oak Avenue",
+      "locality": "Markham",
+      "website": "https://markhampubliclibrary.ca/locations/CL",
+      "coordinates": [
+        -79.22996080000001,
+        43.8849972
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "MV",
+      "name": "Markham Village Branch",
+      "address": "6031 Highway 7",
+      "locality": "Markham",
+      "website": "https://markhampubliclibrary.ca/locations/MV",
+      "coordinates": [
+        -79.25847479999999,
+        43.8732112
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "MM",
+      "name": "Milliken Mills Branch",
+      "address": "7600 Kennedy Road, Unit 1",
+      "locality": "Markham",
+      "website": "https://markhampubliclibrary.ca/locations/MM",
+      "coordinates": [
+        -79.30500649999999,
+        43.8402283
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "TC",
+      "name": "Thornhill Comm. Ctr. Branch",
+      "address": "7755 Bayview Avenue",
+      "locality": "Thornhill",
+      "website": "https://markhampubliclibrary.ca/locations/TC",
+      "coordinates": [
+        -79.39987339999999,
+        43.8200327
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "TV",
+      "name": "Thornhill Village Branch",
+      "address": "10 Colborne Street",
+      "locality": "Thornhill",
+      "website": "https://markhampubliclibrary.ca/locations/TV",
+      "coordinates": [
+        -79.42345410000001,
+        43.815629
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "UL",
+      "name": "Unionville Branch",
+      "address": "15 Library Lane",
+      "locality": "Unionville",
+      "website": "https://markhampubliclibrary.ca/locations/UL",
+      "coordinates": [
+        -79.31056890000002,
+        43.8696741
+      ],
+      "sourceGeocoded": false
+    }
+  ]
+}

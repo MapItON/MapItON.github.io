@@ -1,0 +1,62 @@
+{
+  "key": "pickering",
+  "source": "https://pickering.bibliocommons.com/v2/locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "3",
+      "name": "Central Library",
+      "address": "1 The Esplanade",
+      "locality": "Pickering",
+      "website": "https://pickeringlibrary.ca/locations/3",
+      "coordinates": [
+        -79.08312599199601,
+        43.83753781232074
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "4",
+      "name": "George Ashe Library",
+      "address": "470 Kingston Road",
+      "locality": "Pickering",
+      "website": "https://pickeringlibrary.ca/locations/4",
+      "coordinates": [
+        -79.12495351530951,
+        43.81239152244958
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "5",
+      "name": "Claremont Library",
+      "address": "4941 Old Brock Road",
+      "locality": "Claremont",
+      "website": "https://pickeringlibrary.ca/locations/5",
+      "coordinates": [
+        -79.12902366508177,
+        43.970204180659685
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "7",
+      "name": "Ovee",
+      "address": "",
+      "locality": "",
+      "website": "https://cal.pickeringlibrary.ca/events/month?program_types%5B194%5D=194&program_types%5B197%5D=197&program_types%5B198%5D=198&program_types%5B199%5D=199&program_types%5B200%5D=200"
+    },
+    {
+      "id": "8",
+      "name": "Greenwood Heritage Library",
+      "address": "2365 Concession Road 6",
+      "locality": "Pickering",
+      "website": "https://pickeringlibrary.ca/locations/8",
+      "coordinates": [
+        -79.0748449,
+        43.9257841
+      ],
+      "sourceGeocoded": false
+    }
+  ]
+}

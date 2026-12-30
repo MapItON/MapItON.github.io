@@ -1,0 +1,35 @@
+{
+  "key": "king",
+  "source": "https://www.kinglibrary.ca/using-library/branch-locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "King City",
+      "address": "1970 King Rd.",
+      "locality": "King City",
+      "website": "https://www.kinglibrary.ca/using-library/branch-locations",
+      "id": "king-city"
+    },
+    {
+      "name": "Ansnorveldt",
+      "address": "18997 Dufferin St.",
+      "locality": "Ansnorveldt",
+      "website": "https://www.kinglibrary.ca/using-library/branch-locations",
+      "id": "ansnorveldt"
+    },
+    {
+      "name": "Nobleton",
+      "address": "8 Sheardown Dr.",
+      "locality": "Nobleton",
+      "website": "https://www.kinglibrary.ca/using-library/branch-locations",
+      "id": "nobleton"
+    },
+    {
+      "name": "Schomberg",
+      "address": "77 Main St.",
+      "locality": "Schomberg",
+      "website": "https://www.kinglibrary.ca/using-library/branch-locations",
+      "id": "schomberg"
+    }
+  ]
+}

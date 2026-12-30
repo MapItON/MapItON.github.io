@@ -1,0 +1,10 @@
+{
+  "source": "https://maps.durham.ca/arcgis/rest/services/Locators/DurhamRegion_2024_Address_Locator/GeocodeServer/findAddressCandidates",
+  "query": "13000 Durham Road 39, Uxbridge",
+  "fetchedOn": "2026-12-30",
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "candidates": []
+}

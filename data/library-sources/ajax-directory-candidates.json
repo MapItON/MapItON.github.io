@@ -1,0 +1,42 @@
+{
+  "key": "ajax",
+  "source": "https://ajaxlibrary.ca/locations-hours",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Main Branch",
+      "address": "55 Harwood Ave. S.",
+      "locality": "Ajax",
+      "website": "https://ajaxlibrary.ca/locations-hours",
+      "id": "main-branch"
+    },
+    {
+      "name": "Audley Branch",
+      "address": "1955 Audley Rd. N.",
+      "locality": "Ajax",
+      "website": "https://ajaxlibrary.ca/locations-hours",
+      "id": "audley-branch"
+    },
+    {
+      "name": "McLean Branch & Makerspace",
+      "address": "95 Magill Dr.",
+      "locality": "Ajax",
+      "website": "https://ajaxlibrary.ca/locations-hours",
+      "id": "mclean-branch-makerspace"
+    },
+    {
+      "name": "Grandview Kids Express Branch",
+      "address": "1461 Harwood Ave. N.",
+      "locality": "Ajax",
+      "website": "https://ajaxlibrary.ca/locations-hours",
+      "id": "grandview-kids-express-branch"
+    },
+    {
+      "name": "NovelBranch Book Vending",
+      "address": "75 Centennial Rd.",
+      "locality": "Ajax",
+      "website": "https://ajaxlibrary.ca/locations-hours",
+      "id": "novelbranch-book-vending"
+    }
+  ]
+}

@@ -89,5 +89,124 @@
     "area": "Waterloo",
     "source": "https://www.rwlibrary.ca/about-the-library/locations-hours/",
     "locations": 12
+  },
+  {
+    "key": "vaughan",
+    "system": "Vaughan Public Libraries",
+    "area": "York",
+    "source": "https://www.vaughanpl.info/libraries",
+    "locations": 13
+  },
+  {
+    "key": "markham",
+    "system": "Markham Public Library",
+    "area": "York",
+    "source": "https://markham.bibliocommons.com/v2/locations",
+    "locations": 8
+  },
+  {
+    "key": "richmond-hill",
+    "system": "Richmond Hill Public Library",
+    "area": "York",
+    "source": "https://www.rhpl.ca/hours-and-locations",
+    "locations": 4
+  },
+  {
+    "key": "aurora",
+    "system": "Aurora Public Library",
+    "area": "York",
+    "source": "https://aurora.bibliocommons.com/v2/locations",
+    "locations": 1
+  },
+  {
+    "key": "newmarket",
+    "system": "Newmarket Public Library",
+    "area": "York",
+    "source": "https://www.newmarketpl.ca/",
+    "locations": 1
+  },
+  {
+    "key": "king",
+    "system": "King Township Public Library",
+    "area": "York",
+    "source": "https://www.kinglibrary.ca/using-library/branch-locations",
+    "locations": 3
+  },
+  {
+    "key": "georgina",
+    "system": "Georgina Public Library",
+    "area": "York",
+    "source": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/",
+    "locations": 4
+  },
+  {
+    "key": "east-gwillimbury",
+    "system": "East Gwillimbury Public Library",
+    "area": "York",
+    "source": "https://www.egpl.ca/about-your-library/hours-location",
+    "locations": 3
+  },
+  {
+    "key": "whitchurch-stouffville",
+    "system": "Stouffville Library",
+    "area": "York",
+    "source": "https://wsplibrary.ca/hours-and-information/",
+    "locations": 1
+  },
+  {
+    "key": "ajax",
+    "system": "Ajax Public Library",
+    "area": "Durham",
+    "source": "https://ajaxlibrary.ca/locations-hours",
+    "locations": 4
+  },
+  {
+    "key": "pickering",
+    "system": "Pickering Public Library",
+    "area": "Durham",
+    "source": "https://pickering.bibliocommons.com/v2/locations",
+    "locations": 4
+  },
+  {
+    "key": "whitby",
+    "system": "Whitby Public Library",
+    "area": "Durham",
+    "source": "https://whitbylibrary.ca/hours",
+    "locations": 3
+  },
+  {
+    "key": "oshawa",
+    "system": "Oshawa Public Libraries",
+    "area": "Durham",
+    "source": "https://oshlib.bibliocommons.com/v2/locations",
+    "locations": 4
+  },
+  {
+    "key": "clarington",
+    "system": "Clarington Library, Museums & Archives",
+    "area": "Durham",
+    "source": "https://www.cplma.ca/about-us/locations-hours/",
+    "locations": 4
+  },
+  {
+    "key": "scugog",
+    "system": "Scugog Public Library",
+    "area": "Durham",
+    "source": "https://www.scugoglibrary.ca/about/hours-location/",
+    "locations": 1
+  },
+  {
+    "key": "uxbridge",
+    "system": "Uxbridge Public Library",
+    "area": "Durham",
+    "source": "https://uxlib.com/about-us/hours-and-locations/",
+    "locations": 2
+  },
+  {
+    "key": "brock",
+    "system": "Brock Township Public Library",
+    "area": "Durham",
+    "source": "https://brocklibraries.ca/hours-and-locations/",
+    "locations": 3
   }
 ]

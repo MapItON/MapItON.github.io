@@ -1,0 +1,31 @@
+{
+  "key": "aurora",
+  "source": "https://aurora.bibliocommons.com/v2/locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "SARC",
+      "name": "ARC Browse & Borrow",
+      "address": "1400 Wellington St E",
+      "locality": "Aurora",
+      "website": "https://aurorapl.ca/locations/SARC",
+      "coordinates": [
+        -79.4231059,
+        44.01131360000001
+      ],
+      "sourceGeocoded": false
+    },
+    {
+      "id": "AURORA",
+      "name": "Aurora Public Library",
+      "address": "15145 Yonge Street",
+      "locality": "Aurora",
+      "website": "https://aurorapl.ca/locations/AURORA",
+      "coordinates": [
+        -79.4666091,
+        43.9971682
+      ],
+      "sourceGeocoded": false
+    }
+  ]
+}

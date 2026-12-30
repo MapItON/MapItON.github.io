@@ -1,0 +1,14 @@
+{
+  "key": "newmarket",
+  "source": "https://www.newmarketpl.ca/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Newmarket Public Library",
+      "address": "438 Park Ave.",
+      "locality": "Newmarket",
+      "website": "https://www.newmarketpl.ca/",
+      "id": "newmarket-public-library"
+    }
+  ]
+}

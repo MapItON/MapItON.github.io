@@ -1,0 +1,35 @@
+{
+  "key": "clarington",
+  "source": "https://www.cplma.ca/about-us/locations-hours/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Bowmanville Library",
+      "address": "163 Church Street",
+      "locality": "Bowmanville",
+      "website": "https://www.cplma.ca/about-us/locations-hours/",
+      "id": "bowmanville-library"
+    },
+    {
+      "name": "Courtice Library",
+      "address": "2950 Courtice Road",
+      "locality": "Courtice",
+      "website": "https://www.cplma.ca/about-us/locations-hours/",
+      "id": "courtice-library"
+    },
+    {
+      "name": "Newcastle Library",
+      "address": "150 King Ave E.",
+      "locality": "Newcastle",
+      "website": "https://www.cplma.ca/about-us/locations-hours/",
+      "id": "newcastle-library"
+    },
+    {
+      "name": "Orono Library",
+      "address": "127 Church Street",
+      "locality": "Orono",
+      "website": "https://www.cplma.ca/about-us/locations-hours/",
+      "id": "orono-library"
+    }
+  ]
+}

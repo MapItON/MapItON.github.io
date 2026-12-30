@@ -1,19 +1,17 @@
 # Ontario public library coverage plan
 
-The current reviewed snapshot contains **237 library locations across 14 public library systems**, in **17 physical municipalities and six areas**. Coverage includes Toronto's original 100 branches plus 137 additions in Hamilton, Peel, Halton, Ottawa and Waterloo Region. The source of truth is `data/library-coverage-reviewed.json` and the accepted branch manifests, not the fire-station municipality register.
+The current reviewed snapshot contains **300 library locations across 31 public library systems**, in **34 physical municipalities and eight areas**. Coverage includes Toronto's original 100 branches, 137 additions in Hamilton, Peel, Halton, Ottawa and Waterloo Region, and 63 additions across all nine York and eight Durham municipal library systems. The source of truth is `data/library-coverage-reviewed.json` and the accepted branch manifests, not the fire-station municipality register.
 
 ## Next major areas
 
 | Order | Area or systems | Work required |
 | --- | --- | --- |
-| 1 | York Region | Review Vaughan, Markham, Richmond Hill, Aurora, Newmarket, King, Georgina, East Gwillimbury and Whitchurch-Stouffville separately. Reconcile current branch directories and reusable municipal points. |
-| 2 | Durham Region | Review Ajax, Pickering, Whitby, Oshawa, Clarington, Scugog, Uxbridge and Brock. Treat new or replaced branches explicitly. |
-| 3 | London/Middlesex, Niagara and Windsor/Essex | Start with larger city systems, then county and township branches. Avoid duplicating county branches under each municipality served. |
-| 4 | Kingston/Frontenac, Belleville, Quinte West, Peterborough, Guelph/Wellington and neighbouring systems | Record the system separately from the physical municipality; verify shared buildings and municipal boundary cases. |
-| 5 | Northern city systems and remaining county/community libraries | Begin with Greater Sudbury, Thunder Bay, North Bay, Sault Ste. Marie and Timmins; continue through the remaining public systems and community libraries. |
-| 6 | Provincial reconciliation and refresh | Compare all public systems with a current provincial directory, recheck replacements, temporary service sites and closures, and audit remaining gaps before claiming Ontario-wide coverage. |
+| 1 | London/Middlesex, Niagara and Windsor/Essex | Start with larger city systems, then county and township branches. Avoid duplicating county branches under each municipality served. |
+| 2 | Kingston/Frontenac, Belleville, Quinte West, Peterborough, Guelph/Wellington and neighbouring systems | Record the system separately from the physical municipality; verify shared buildings and municipal boundary cases. |
+| 3 | Northern city systems and remaining county/community libraries | Begin with Greater Sudbury, Thunder Bay, North Bay, Sault Ste. Marie and Timmins; continue through the remaining public systems and community libraries. |
+| 4 | Provincial reconciliation and refresh | Compare all public systems with a current provincial directory, recheck replacements, temporary service sites and closures, and audit remaining gaps before claiming Ontario-wide coverage. |
 
-The initial GIS discovery includes unreviewed York and Durham candidates. They are research records, not accepted libraries or proof of complete coverage.
+York and Durham's current fixed branches were reviewed on 30 December 2026. Their six excluded directory entries are pickup-only, vending or mobile services. This scope does not claim to map every library service access point, or complete Ontario-wide coverage.
 
 ## Review rules
 
@@ -27,4 +25,4 @@ The initial GIS discovery includes unreviewed York and Durham candidates. They a
 
 ## Current batch
 
-The [30 December import report](library-import-2026-12-30-major-regions.md) records all 13 new systems, selected sources and corrections. The app remains static: research snapshots and scripts stay in the repository, while the client downloads only normalized library records. A backend is not required for this dataset.
+The [major-regions report](library-import-2026-12-30-major-regions.md) records the first 13 added systems. The [York and Durham report](library-import-2026-12-30-york-durham.md) records the next 17 systems, all 63 additions and the map-pin limitations. The app remains static: research snapshots and scripts stay in the repository, while the client downloads only normalized library records. A backend is not required for this dataset.

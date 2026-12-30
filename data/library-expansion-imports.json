@@ -97,5 +97,23 @@
     ],
     "expectedFeatures": 8,
     "file": "peel-civic-candidates.geojson"
+  },
+  {
+    "key": "vaughan",
+    "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+    "where": "1=1",
+    "outFields": [
+      "OBJECTID",
+      "FACILITYNAME",
+      "STREETNUMBER",
+      "STREETNAME",
+      "STREETSUFFIX",
+      "POSTALCODE",
+      "RETIRED",
+      "FACILITYID",
+      "MORE_INFO"
+    ],
+    "expectedFeatures": 12,
+    "file": "vaughan-candidates.geojson"
   }
 ]

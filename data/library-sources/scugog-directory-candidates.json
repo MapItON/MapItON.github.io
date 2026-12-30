@@ -1,0 +1,14 @@
+{
+  "key": "scugog",
+  "source": "https://www.scugoglibrary.ca/about/hours-location/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Scugog Public Library",
+      "address": "231 Water Street",
+      "locality": "Port Perry",
+      "website": "https://www.scugoglibrary.ca/about/hours-location/",
+      "id": "scugog-public-library"
+    }
+  ]
+}

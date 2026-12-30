@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
-let sources=JSON.parse(await fs.readFile('data/library-roster-sources.json','utf8'));
+const manifest=process.argv.includes('--york-durham')?'data/library-york-durham-sources.json':'data/library-roster-sources.json';
+let sources=JSON.parse(await fs.readFile(manifest,'utf8'));
 if(process.argv.includes('--regional-details'))sources=JSON.parse(await fs.readFile('data/library-sources/waterloo-region-directory-candidates.json','utf8')).records.map(x=>({key:`waterloo-region-${x.id}`,url:x.website}));
 await fs.mkdir('.openai/library-html',{recursive:true});
 const requested=process.argv.slice(2).filter(x=>!x.startsWith('--'));

@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "source": "https://www.egpl.ca/about-your-library/hours-location",
+  "directionsLink": "https://maps.app.goo.gl/EogCN1mofwpNkqGS7",
+  "reviewedOn": "2026-12-30",
+  "reviewNote": "The current official Queensville directory links to this building-address map. In-app browser verification showed 160 Jim Mortson Drive and Queensville Branch in the building directory. The coordinates are the linked map's place coordinates (!3d/!4d), not its offset viewport centre. This is a building-address point, not an entrance survey.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "queensville",
+      "properties": {
+        "name": "Queensville Branch",
+        "address": "160 Jim Mortson Drive",
+        "municipality": "East Gwillimbury",
+        "facility": "Health and Active Living Plaza"
+      },
+      "geometry": {"type": "Point", "coordinates": [-79.4518022, 44.1279288]}
+    }
+  ]
+}

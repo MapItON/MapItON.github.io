@@ -1,0 +1,330 @@
+[
+  {
+    "term": "Markham Libraries",
+    "total": 1,
+    "nextStart": -1,
+    "results": []
+  },
+  {
+    "term": "Richmond Hill Libraries",
+    "total": 1,
+    "nextStart": -1,
+    "results": []
+  },
+  {
+    "term": "King Libraries",
+    "total": 25,
+    "nextStart": -1,
+    "results": [
+      {
+        "id": "352d589e35454761a75dc6d9e01e6459",
+        "title": "1858 WS Boulton Atlas of the City of Toronto and Vicinity",
+        "owner": "arcgis_content_historical",
+        "url": "https://tiles.arcgis.com/tiles/jIL9msH9OI208GCb/arcgis/rest/services/Toronto1858/MapServer",
+        "extent": [
+          [
+            -79.4366522710186,
+            43.6330166027156
+          ],
+          [
+            -79.3431527287735,
+            43.6776712245559
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Aurora Library",
+    "total": 3,
+    "nextStart": -1,
+    "results": [
+      {
+        "id": "49d2e1243f124f139ef5be5194ccdb82",
+        "title": "LibrarySquare_WebScene_WTL1",
+        "owner": "cmacneil_Aurora",
+        "url": "https://tiles.arcgis.com/tiles/1IylZvXQw11Lg0Zm/arcgis/rest/services/LibrarySquare_WebScene_WTL1/MapServer",
+        "extent": [
+          [
+            -79.5169733944962,
+            43.9447098933275
+          ],
+          [
+            -79.3770690671829,
+            44.0545307683408
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Newmarket Library",
+    "total": 4,
+    "nextStart": -1,
+    "results": [
+      {
+        "id": "7931ff25803147b6a4cf0bccc76f93a7",
+        "title": "OPENNewmarket Landmarks",
+        "owner": "TownOfNewmarket",
+        "url": "https://services3.arcgis.com/tSwsWwbYRimLwcCZ/arcgis/rest/services/OPENNewmarket_Landmarks_View/FeatureServer",
+        "extent": [
+          [
+            -79.50664699812994,
+            43.98898188426244
+          ],
+          [
+            -79.4126605201919,
+            44.0842582282966
+          ]
+        ]
+      },
+      {
+        "id": "f8036410ec8f428aa22fe890bb627281",
+        "title": "Landmarks",
+        "owner": "TownOfNewmarket",
+        "url": "https://services3.arcgis.com/tSwsWwbYRimLwcCZ/arcgis/rest/services/OpenNewmarket_Landmarks/FeatureServer",
+        "extent": [
+          [
+            -79.50664354476237,
+            43.98897324105215
+          ],
+          [
+            -79.41265708852723,
+            44.08424957272777
+          ]
+        ]
+      },
+      {
+        "id": "6b51b7edd335444bb555c0309c5f1083",
+        "title": "ASE_Data Public",
+        "owner": "TownOfNewmarket",
+        "url": "https://services3.arcgis.com/tSwsWwbYRimLwcCZ/arcgis/rest/services/ASE_Data_Public/FeatureServer",
+        "extent": [
+          [
+            -79.51100048138787,
+            44.014757515508016
+          ],
+          [
+            -79.41095813005342,
+            44.08442010312078
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Georgina Libraries",
+    "total": 1,
+    "nextStart": -1,
+    "results": []
+  },
+  {
+    "term": "East Gwillimbury Libraries",
+    "total": 1,
+    "nextStart": -1,
+    "results": []
+  },
+  {
+    "term": "Whitchurch Stouffville Library",
+    "total": 6,
+    "nextStart": -1,
+    "results": [
+      {
+        "id": "1958cf36d9b543faa0f88e1047c0a4dc",
+        "title": "TOWS Facilities Feature Service",
+        "owner": "townofws-gis",
+        "url": "https://services1.arcgis.com/VFFBuuDfBoQUIwDx/arcgis/rest/services/FacilitiesUpdated/FeatureServer",
+        "extent": [
+          [
+            -79.39399102007455,
+            43.961747195652364
+          ],
+          [
+            -79.24200974693407,
+            44.0421578935588
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Ajax Libraries",
+    "total": 3,
+    "nextStart": -1,
+    "results": []
+  },
+  {
+    "term": "Pickering Libraries",
+    "total": 5,
+    "nextStart": -1,
+    "results": [
+      {
+        "id": "3b0c4830a24640c786e31241451fb466",
+        "title": "Pickering Facilities",
+        "owner": "OpenData_CityofPickering",
+        "url": "https://services8.arcgis.com/PE9fNg6S0CDTs96v/arcgis/rest/services/OpenData/FeatureServer/2",
+        "extent": [
+          [
+            -79.1824,
+            43.8114
+          ],
+          [
+            -79.058,
+            43.9711
+          ]
+        ]
+      },
+      {
+        "id": "78d24e77ce294ab786eaa331179909c4",
+        "title": "Pickering Points of Interest",
+        "owner": "OpenData_CityofPickering",
+        "url": "https://services8.arcgis.com/PE9fNg6S0CDTs96v/arcgis/rest/services/OpenData/FeatureServer/1",
+        "extent": [
+          [
+            -79.2017,
+            43.8011
+          ],
+          [
+            -79.0526,
+            43.9758
+          ]
+        ]
+      },
+      {
+        "id": "2a4649248a71453d9188cba8855690e2",
+        "title": "City of Pickering Points of Interest public view",
+        "owner": "OpenData_CityofPickering",
+        "url": "https://services8.arcgis.com/PE9fNg6S0CDTs96v/arcgis/rest/services/City_of_Pickering_Points_of_Interest_public_view/FeatureServer",
+        "extent": [
+          [
+            -79.21547604201571,
+            43.80529349432362
+          ],
+          [
+            -79.0072420454771,
+            44.111010652400374
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Whitby Libraries",
+    "total": 3,
+    "nextStart": -1,
+    "results": [
+      {
+        "id": "07a4817634c14400b0483e51f1aacd13",
+        "title": "Town of Whitby Cooling Centres Feature Layer",
+        "owner": "WhitbyGIS",
+        "url": "https://services5.arcgis.com/ATdLnvuMRJk8AGkQ/arcgis/rest/services/CoolingCentres/FeatureServer",
+        "extent": [
+          [
+            -79.00431384541244,
+            43.85129361483659
+          ],
+          [
+            -78.91244911413408,
+            44.00138795660709
+          ]
+        ]
+      },
+      {
+        "id": "686a4bbbc7ae4d9aa8555caa07cc71b1",
+        "title": "Town Facilities",
+        "owner": "WhitbyGIS",
+        "url": "https://services5.arcgis.com/ATdLnvuMRJk8AGkQ/arcgis/rest/services/WhitbyTownFacilities/FeatureServer",
+        "extent": [
+          [
+            -79.00431384541244,
+            43.85129361483661
+          ],
+          [
+            -78.91244911413409,
+            44.0013879566071
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Oshawa Libraries",
+    "total": 2,
+    "nextStart": -1,
+    "results": [
+      {
+        "id": "61c82295d43245fa8a6589b31782202f",
+        "title": "Places of Interest",
+        "owner": "abandlish_oshawa",
+        "url": "https://services7.arcgis.com/qQGLFamV2KgdKsUa/arcgis/rest/services/Places_of_Interest/FeatureServer",
+        "extent": [
+          [
+            -78.94670958382412,
+            43.852142874245
+          ],
+          [
+            -78.79650998967459,
+            44.04323722478315
+          ]
+        ]
+      },
+      {
+        "id": "7fc730e893344217beffb81b0f83eec9",
+        "title": "Facilities_overall",
+        "owner": "City.of.Oshawa",
+        "url": "https://services7.arcgis.com/qQGLFamV2KgdKsUa/arcgis/rest/services/Facilities_overall/FeatureServer",
+        "extent": [
+          [
+            -78.96469488413832,
+            43.84836871937523
+          ],
+          [
+            -78.7896830093383,
+            44.045686327546974
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Clarington Libraries",
+    "total": 1,
+    "nextStart": -1,
+    "results": [
+      {
+        "id": "a83a34ce588240ac88f62f3f842566ed",
+        "title": "Aerial_1954_WebMercator",
+        "owner": "GIS@Clarington",
+        "url": "https://tiles.arcgis.com/tiles/rtNHzl5XDmZaetYm/arcgis/rest/services/Aerial_1954_WebMercator/MapServer",
+        "extent": [
+          [
+            -79.0181887234861,
+            43.7925347637714
+          ],
+          [
+            -78.23369623087656,
+            44.14293641936352
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Scugog Library",
+    "total": 0,
+    "nextStart": -1,
+    "results": []
+  },
+  {
+    "term": "Uxbridge Library",
+    "total": 0,
+    "nextStart": -1,
+    "results": []
+  },
+  {
+    "term": "Brock Libraries",
+    "total": 1,
+    "nextStart": -1,
+    "results": []
+  }
+]

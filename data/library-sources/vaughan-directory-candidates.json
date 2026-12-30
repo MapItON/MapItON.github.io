@@ -1,0 +1,98 @@
+{
+  "key": "vaughan",
+  "source": "https://www.vaughanpl.info/libraries",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "1",
+      "name": "Ansley Grove Library",
+      "address": "350 Ansley Grove Road",
+      "locality": "Woodbridge",
+      "website": "https://www.vaughanpl.info/libraries/view/1"
+    },
+    {
+      "id": "2",
+      "name": "Bathurst Clark Resource Library",
+      "address": "900 Clark Avenue West",
+      "locality": "Vaughan",
+      "website": "https://www.vaughanpl.info/libraries/view/2"
+    },
+    {
+      "id": "18",
+      "name": "Carrville Library",
+      "address": "655 Thomas Cook Ave",
+      "locality": "Maple",
+      "website": "https://www.vaughanpl.info/libraries/view/18"
+    },
+    {
+      "id": "11",
+      "name": "Civic Centre Resource Library",
+      "address": "2191 Major Mackenzie Drive",
+      "locality": "Vaughan",
+      "website": "https://www.vaughanpl.info/libraries/view/11"
+    },
+    {
+      "id": "3",
+      "name": "Dufferin Clark Library",
+      "address": "1441 Clark Avenue West",
+      "locality": "Vaughan",
+      "website": "https://www.vaughanpl.info/libraries/view/3"
+    },
+    {
+      "id": "5",
+      "name": "Kleinburg Library",
+      "address": "10341 Islington Avenue North",
+      "locality": "Kleinburg",
+      "website": "https://www.vaughanpl.info/libraries/view/5"
+    },
+    {
+      "id": "14",
+      "name": "Mackenzie Health Vaughan Library",
+      "address": "3200 Major Mackenzie Drive West",
+      "locality": "Vaughan",
+      "website": "https://www.vaughanpl.info/libraries/view/14"
+    },
+    {
+      "id": "6",
+      "name": "Maple Library",
+      "address": "10190 Keele Street",
+      "locality": "Maple",
+      "website": "https://www.vaughanpl.info/libraries/view/6"
+    },
+    {
+      "id": "7",
+      "name": "Pierre Berton Resource Library",
+      "address": "4921 Rutherford Road",
+      "locality": "Woodbridge",
+      "website": "https://www.vaughanpl.info/libraries/view/7"
+    },
+    {
+      "id": "10",
+      "name": "Pleasant Ridge Library",
+      "address": "300 Pleasant Ridge Avenue",
+      "locality": "Thornhill",
+      "website": "https://www.vaughanpl.info/libraries/view/10"
+    },
+    {
+      "id": "12",
+      "name": "Vellore Village Library",
+      "address": "1 Villa Royale Ave",
+      "locality": "Vaughan",
+      "website": "https://www.vaughanpl.info/libraries/view/12"
+    },
+    {
+      "id": "13",
+      "name": "VMC Library",
+      "address": "200 Apple Mill Road",
+      "locality": "Vaughan",
+      "website": "https://www.vaughanpl.info/libraries/view/13"
+    },
+    {
+      "id": "8",
+      "name": "Woodbridge Library",
+      "address": "150 Woodbridge Avenue",
+      "locality": "Woodbridge",
+      "website": "https://www.vaughanpl.info/libraries/view/8"
+    }
+  ]
+}

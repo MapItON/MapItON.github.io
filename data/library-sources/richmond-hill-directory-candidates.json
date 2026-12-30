@@ -1,0 +1,35 @@
+{
+  "key": "richmond-hill",
+  "source": "https://www.rhpl.ca/hours-and-locations",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "id": "l39861",
+      "name": "Central Branch",
+      "address": "1 Atkinson Street",
+      "locality": "Richmond Hill",
+      "website": "https://www.rhpl.ca/hours-and-locations/central-branch"
+    },
+    {
+      "id": "l41987",
+      "name": "Oak Ridges Branch",
+      "address": "34 Regatta Avenue",
+      "locality": "Richmond Hill",
+      "website": "https://www.rhpl.ca/hours-and-locations/oak-ridges-branch"
+    },
+    {
+      "id": "l41989",
+      "name": "Richmond Green Branch",
+      "address": "1 William F. Bell Parkway",
+      "locality": "Richmond Hill",
+      "website": "https://www.rhpl.ca/hours-and-locations/richmond-green-branch"
+    },
+    {
+      "id": "l41357",
+      "name": "Richvale Branch",
+      "address": "40 Pearson Avenue",
+      "locality": "Richmond Hill",
+      "website": "https://www.rhpl.ca/hours-and-locations/richvale-branch"
+    }
+  ]
+}

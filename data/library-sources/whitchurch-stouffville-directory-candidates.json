@@ -1,0 +1,14 @@
+{
+  "key": "whitchurch-stouffville",
+  "source": "https://wsplibrary.ca/hours-and-information/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Stouffville Library",
+      "address": "2 Park Drive",
+      "locality": "Stouffville",
+      "website": "https://wsplibrary.ca/hours-and-information/",
+      "id": "stouffville-library"
+    }
+  ]
+}

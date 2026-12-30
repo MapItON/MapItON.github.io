@@ -30,7 +30,7 @@ const selections={
  'lib-waterloo-region-clyde-satellite-branch':['locate','1459 Sheffield Road, Township Of North Dumfries, Ontario'],
  'lib-waterloo-region-new-dundee-branch':['nominatim','1176, Queen Street, New Dundee'],
 };
-const geocodes={};
+const geocodes={...read('library-expansion-geocodes.json')};
 for(const group of groups)for(const branch of group.branches){
  if(branch.point){branch.expectedCoordinates=read(`library-sources/${branch.point.file}`).features.find(x=>String(x.id)===String(branch.point.id)).geometry.coordinates.slice(0,2);continue;}
  if(branch.coordinatesFromDirectory){branch.expectedCoordinates=read(`library-sources/${branch.directory.file}`).records.find(x=>x.id===branch.directory.id).coordinates;continue;}
@@ -41,9 +41,10 @@ for(const group of groups)for(const branch of group.branches){
  reviewNote:'Explicitly reviewed the civic number, street, direction and physical municipality, or the uniquely named library venue, against the current official branch directory. These are address-based pins; directions use the published address.'};
  if(branch.id==='lib-mississauga-south-common-pop-up-library')geocodes[branch.id].reviewNote+=' The mapped shopping-centre address represents the temporary library site, not a claimed room-level position.';
 }
-const reviews=[{key:'toronto',system:'Toronto Public Library',area:'Toronto',expectedLocations:100,source:'https://open.toronto.ca/dataset/library-branch-general-information/',reviewedOn:'2026-12-10'},
- ...groups.map(({key,system,area,source,reviewedOn,expectedLocations})=>({key,system,area,source,reviewedOn,expectedLocations}))];
-const accepted=groups.map(group=>({...group,branches:group.branches.map(({geocodeQuery,...branch})=>branch)}));
+const upsert=(old,rows)=>[...old.map(x=>rows.find(r=>r.key===x.key)??x),...rows.filter(r=>!old.some(x=>x.key===r.key))];
+const reviews=upsert(read('library-coverage-reviewed.json'),[{key:'toronto',system:'Toronto Public Library',area:'Toronto',expectedLocations:100,source:'https://open.toronto.ca/dataset/library-branch-general-information/',reviewedOn:'2026-12-10'},
+ ...groups.map(({key,system,area,source,reviewedOn,expectedLocations})=>({key,system,area,source,reviewedOn,expectedLocations}))]);
+const accepted=upsert(read('library-expansion-reviewed.json'),groups.map(group=>({...group,branches:group.branches.map(({geocodeQuery,...branch})=>branch)})));
 const libraries=reviewedLibraries(accepted,geocodes,reviews);
 const imports=[];
 for(const key of ['hamilton','brampton','mississauga','peel','waterloo','peel-civic']){
@@ -53,6 +54,6 @@ for(const key of ['hamilton','brampton','mississauga','peel','waterloo','peel-ci
 write('library-expansion-reviewed.json',accepted);
 write('library-expansion-geocodes.json',geocodes);
 write('library-coverage-reviewed.json',reviews);
-write('library-expansion-imports.json',imports);
-write('library-expansion-summary.json',groups.map(({key,system,area,source,expectedLocations})=>({key,system,area,source,locations:expectedLocations})));
-console.log(JSON.stringify({addedLibraries:libraries.length,systems:groups.length,geocoded:Object.keys(geocodes).length,totalLibraries:100+libraries.length},null,2));
+write('library-expansion-imports.json',upsert(read('library-expansion-imports.json'),imports));
+write('library-expansion-summary.json',upsert(read('library-expansion-summary.json'),groups.map(({key,system,area,source,expectedLocations})=>({key,system,area,source,locations:expectedLocations}))));
+console.log(JSON.stringify({reviewedLibraries:libraries.length,systems:accepted.length,geocoded:Object.keys(geocodes).length,totalLibraries:100+libraries.length},null,2));

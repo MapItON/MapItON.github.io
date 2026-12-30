@@ -1,0 +1,51 @@
+{
+  "key": "georgina",
+  "source": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Discovery Branch",
+      "address": "261 Garrett Styles Drive",
+      "locality": "Keswick",
+      "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_1",
+      "coordinates": [
+        -79.4436705,
+        44.2083495
+      ],
+      "id": "discovery-branch"
+    },
+    {
+      "name": "Keswick Branch",
+      "address": "90 Wexford Drive",
+      "locality": "Keswick",
+      "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_2",
+      "coordinates": [
+        -79.4512528,
+        44.2416327
+      ],
+      "id": "keswick-branch"
+    },
+    {
+      "name": "Pefferlaw Branch",
+      "address": "76 Pete's Lane",
+      "locality": "Pefferlaw",
+      "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_3",
+      "coordinates": [
+        -79.194147,
+        44.3093992
+      ],
+      "id": "pefferlaw-branch"
+    },
+    {
+      "name": "Peter Gzowski (Sutton) Branch",
+      "address": "5279 Black River Road",
+      "locality": "Sutton",
+      "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_4",
+      "coordinates": [
+        -79.3676877,
+        44.3089759
+      ],
+      "id": "peter-gzowski-sutton-branch"
+    }
+  ]
+}

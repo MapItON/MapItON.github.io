@@ -1,0 +1,35 @@
+{
+  "key": "east-gwillimbury",
+  "source": "https://www.egpl.ca/about-your-library/hours-location",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Holland Landing Branch",
+      "address": "19513 Yonge Street",
+      "locality": "Holland Landing",
+      "website": "https://www.egpl.ca/about-your-library/hours-location",
+      "id": "holland-landing-branch"
+    },
+    {
+      "name": "Mount Albert Branch",
+      "address": "19300 Centre Street",
+      "locality": "Mount Albert",
+      "website": "https://www.egpl.ca/about-your-library/hours-location",
+      "id": "mount-albert-branch"
+    },
+    {
+      "name": "Queensville Branch",
+      "address": "160 Jim Mortson Drive",
+      "locality": "Queensville",
+      "website": "https://www.egpl.ca/about-your-library/hours-location",
+      "id": "queensville-branch"
+    },
+    {
+      "name": "East Gwillimbury Sports Complex - Library Locker",
+      "address": "1914B Mount Albert Road",
+      "locality": "Sharon",
+      "website": "https://www.egpl.ca/about-your-library/hours-location",
+      "id": "east-gwillimbury-sports-complex-library-locker"
+    }
+  ]
+}

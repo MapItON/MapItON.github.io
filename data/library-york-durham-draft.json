@@ -1,0 +1,1651 @@
+[
+  {
+    "key": "vaughan",
+    "system": "Vaughan Public Libraries",
+    "area": "York",
+    "source": "https://www.vaughanpl.info/libraries",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 13,
+    "expectedSourceRecords": 13,
+    "branches": [
+      {
+        "id": "lib-vaughan-1",
+        "name": "Ansley Grove Library",
+        "address": "350 Ansley Grove Road",
+        "city": "Vaughan",
+        "locality": "Woodbridge",
+        "website": "https://www.vaughanpl.info/libraries/view/1",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "1",
+          "expectedProperties": {
+            "name": "Ansley Grove Library",
+            "address": "350 Ansley Grove Road",
+            "website": "https://www.vaughanpl.info/libraries/view/1"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 1,
+          "expectedProperties": {
+            "FACILITYNAME": "Ansley Grove Library",
+            "STREETNUMBER": 350,
+            "STREETNAME": "Ansley Grove",
+            "STREETSUFFIX": "Road",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/1",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.5640115359347,
+          43.7962543815406
+        ]
+      },
+      {
+        "id": "lib-vaughan-2",
+        "name": "Bathurst Clark Resource Library",
+        "address": "900 Clark Avenue West",
+        "city": "Vaughan",
+        "locality": "Vaughan",
+        "website": "https://www.vaughanpl.info/libraries/view/2",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "2",
+          "expectedProperties": {
+            "name": "Bathurst Clark Resource Library",
+            "address": "900 Clark Avenue West",
+            "website": "https://www.vaughanpl.info/libraries/view/2"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 8,
+          "expectedProperties": {
+            "FACILITYNAME": "Bathurst Clark Resource Library",
+            "STREETNUMBER": 900,
+            "STREETNAME": "Clark",
+            "STREETSUFFIX": "Avenue",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/2",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.4522395862247,
+          43.80330047346
+        ]
+      },
+      {
+        "id": "lib-vaughan-18",
+        "name": "Carrville Library",
+        "address": "655 Thomas Cook Ave",
+        "city": "Vaughan",
+        "locality": "Maple",
+        "website": "https://www.vaughanpl.info/libraries/view/18",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "18",
+          "expectedProperties": {
+            "name": "Carrville Library",
+            "address": "655 Thomas Cook Ave",
+            "website": "https://www.vaughanpl.info/libraries/view/18"
+          }
+        }
+      },
+      {
+        "id": "lib-vaughan-11",
+        "name": "Civic Centre Resource Library",
+        "address": "2191 Major Mackenzie Drive",
+        "city": "Vaughan",
+        "locality": "Vaughan",
+        "website": "https://www.vaughanpl.info/libraries/view/11",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "11",
+          "expectedProperties": {
+            "name": "Civic Centre Resource Library",
+            "address": "2191 Major Mackenzie Drive",
+            "website": "https://www.vaughanpl.info/libraries/view/11"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 2,
+          "expectedProperties": {
+            "FACILITYNAME": "Civic Centre Resource Library",
+            "STREETNUMBER": 2191,
+            "STREETNAME": "Major Mackenzie",
+            "STREETSUFFIX": "Drive",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/11",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.5103781545545,
+          43.8554521702998
+        ]
+      },
+      {
+        "id": "lib-vaughan-3",
+        "name": "Dufferin Clark Library",
+        "address": "1441 Clark Avenue West",
+        "city": "Vaughan",
+        "locality": "Vaughan",
+        "website": "https://www.vaughanpl.info/libraries/view/3",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "3",
+          "expectedProperties": {
+            "name": "Dufferin Clark Library",
+            "address": "1441 Clark Avenue West",
+            "website": "https://www.vaughanpl.info/libraries/view/3"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 9,
+          "expectedProperties": {
+            "FACILITYNAME": "Dufferin Clark Library",
+            "STREETNUMBER": 1441,
+            "STREETNAME": "Clark",
+            "STREETSUFFIX": "Avenue",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/3",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.4713000331295,
+          43.7963256819628
+        ]
+      },
+      {
+        "id": "lib-vaughan-5",
+        "name": "Kleinburg Library",
+        "address": "10341 Islington Avenue North",
+        "city": "Vaughan",
+        "locality": "Kleinburg",
+        "website": "https://www.vaughanpl.info/libraries/view/5",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "5",
+          "expectedProperties": {
+            "name": "Kleinburg Library",
+            "address": "10341 Islington Avenue North",
+            "website": "https://www.vaughanpl.info/libraries/view/5"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 3,
+          "expectedProperties": {
+            "FACILITYNAME": "Kleinburg Library",
+            "STREETNUMBER": 10341,
+            "STREETNAME": "Islington",
+            "STREETSUFFIX": "Avenue",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/5",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.6243273060087,
+          43.8404174510352
+        ]
+      },
+      {
+        "id": "lib-vaughan-14",
+        "name": "Mackenzie Health Vaughan Library",
+        "address": "3200 Major Mackenzie Drive West",
+        "city": "Vaughan",
+        "locality": "Vaughan",
+        "website": "https://www.vaughanpl.info/libraries/view/14",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "14",
+          "expectedProperties": {
+            "name": "Mackenzie Health Vaughan Library",
+            "address": "3200 Major Mackenzie Drive West",
+            "website": "https://www.vaughanpl.info/libraries/view/14"
+          }
+        },
+        "locationNote": "Public library inside Cortellucci Vaughan Hospital, serving the local community as well as patients, staff and caregivers. Paid hospital parking is available.",
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 10,
+          "expectedProperties": {
+            "FACILITYNAME": "Mackenzie Health Vaughan Library",
+            "STREETNUMBER": 3200,
+            "STREETNAME": "Major Mackenzie",
+            "STREETSUFFIX": "Drive",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/14",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.5401250717664,
+          43.849977733497
+        ]
+      },
+      {
+        "id": "lib-vaughan-6",
+        "name": "Maple Library",
+        "address": "10190 Keele Street",
+        "city": "Vaughan",
+        "locality": "Maple",
+        "website": "https://www.vaughanpl.info/libraries/view/6",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "6",
+          "expectedProperties": {
+            "name": "Maple Library",
+            "address": "10190 Keele Street",
+            "website": "https://www.vaughanpl.info/libraries/view/6"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 5,
+          "expectedProperties": {
+            "FACILITYNAME": "Maple Library",
+            "STREETNUMBER": 10190,
+            "STREETNAME": "Keele",
+            "STREETSUFFIX": "Street",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/6",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.5144608960927,
+          43.858870837292
+        ]
+      },
+      {
+        "id": "lib-vaughan-7",
+        "name": "Pierre Berton Resource Library",
+        "address": "4921 Rutherford Road",
+        "city": "Vaughan",
+        "locality": "Woodbridge",
+        "website": "https://www.vaughanpl.info/libraries/view/7",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "7",
+          "expectedProperties": {
+            "name": "Pierre Berton Resource Library",
+            "address": "4921 Rutherford Road",
+            "website": "https://www.vaughanpl.info/libraries/view/7"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 11,
+          "expectedProperties": {
+            "FACILITYNAME": "Pierre Berton Resource Library",
+            "STREETNUMBER": 4921,
+            "STREETNAME": "Rutherford",
+            "STREETSUFFIX": "Road",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/7",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.5961812438946,
+          43.8175057590522
+        ]
+      },
+      {
+        "id": "lib-vaughan-10",
+        "name": "Pleasant Ridge Library",
+        "address": "300 Pleasant Ridge Avenue",
+        "city": "Vaughan",
+        "locality": "Thornhill",
+        "website": "https://www.vaughanpl.info/libraries/view/10",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "10",
+          "expectedProperties": {
+            "name": "Pleasant Ridge Library",
+            "address": "300 Pleasant Ridge Avenue",
+            "website": "https://www.vaughanpl.info/libraries/view/10"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 6,
+          "expectedProperties": {
+            "FACILITYNAME": "Pleasant Ridge Library",
+            "STREETNUMBER": 300,
+            "STREETNAME": "Pleasant Ridge",
+            "STREETSUFFIX": "Avenue",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/10",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.4761561812437,
+          43.8328873965603
+        ]
+      },
+      {
+        "id": "lib-vaughan-12",
+        "name": "Vellore Village Library",
+        "address": "1 Villa Royale Ave",
+        "city": "Vaughan",
+        "locality": "Vaughan",
+        "website": "https://www.vaughanpl.info/libraries/view/12",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "12",
+          "expectedProperties": {
+            "name": "Vellore Village Library",
+            "address": "1 Villa Royale Ave",
+            "website": "https://www.vaughanpl.info/libraries/view/12"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 12,
+          "expectedProperties": {
+            "FACILITYNAME": "Vellore Village Library",
+            "STREETNUMBER": 1,
+            "STREETNAME": "Villa Royale",
+            "STREETSUFFIX": "Avenue",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/12",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.5597893461944,
+          43.8366511779658
+        ]
+      },
+      {
+        "id": "lib-vaughan-13",
+        "name": "VMC Library",
+        "address": "200 Apple Mill Road",
+        "city": "Vaughan",
+        "locality": "Vaughan",
+        "website": "https://www.vaughanpl.info/libraries/view/13",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "13",
+          "expectedProperties": {
+            "name": "VMC Library",
+            "address": "200 Apple Mill Road",
+            "website": "https://www.vaughanpl.info/libraries/view/13"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 7,
+          "expectedProperties": {
+            "FACILITYNAME": "VMC Library",
+            "STREETNUMBER": 200,
+            "STREETNAME": "Apple Mill",
+            "STREETSUFFIX": "Road",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/13",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.5288771566031,
+          43.7956204526664
+        ]
+      },
+      {
+        "id": "lib-vaughan-8",
+        "name": "Woodbridge Library",
+        "address": "150 Woodbridge Avenue",
+        "city": "Vaughan",
+        "locality": "Woodbridge",
+        "website": "https://www.vaughanpl.info/libraries/view/8",
+        "directory": {
+          "file": "vaughan-directory-candidates.json",
+          "id": "8",
+          "expectedProperties": {
+            "name": "Woodbridge Library",
+            "address": "150 Woodbridge Avenue",
+            "website": "https://www.vaughanpl.info/libraries/view/8"
+          }
+        },
+        "point": {
+          "file": "vaughan-candidates.geojson",
+          "id": 13,
+          "expectedProperties": {
+            "FACILITYNAME": "Woodbridge Library",
+            "STREETNUMBER": 150,
+            "STREETNAME": "Woodbridge ",
+            "STREETSUFFIX": "Avenue",
+            "MORE_INFO": "https://vaughanpl.info/libraries/view/8",
+            "RETIRED": null
+          }
+        },
+        "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Library/FeatureServer/0",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.5935312095617,
+          43.7849490719903
+        ]
+      }
+    ]
+  },
+  {
+    "key": "markham",
+    "system": "Markham Public Library",
+    "area": "York",
+    "source": "https://markham.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 8,
+    "expectedSourceRecords": 8,
+    "branches": [
+      {
+        "id": "lib-markham-al",
+        "name": "Aaniin Branch",
+        "address": "5665 14th Avenue",
+        "city": "Markham",
+        "locality": "Markham",
+        "website": "https://markhampubliclibrary.ca/locations/AL",
+        "directory": {
+          "file": "markham-directory-candidates.json",
+          "id": "AL",
+          "expectedProperties": {
+            "name": "Aaniin Branch",
+            "address": "5665 14th Avenue",
+            "website": "https://markhampubliclibrary.ca/locations/AL"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://markham.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.26676309999999,
+          43.8519849
+        ]
+      },
+      {
+        "id": "lib-markham-ag",
+        "name": "Angus Glen Branch",
+        "address": "3990 Major Mackenzie Drive East",
+        "city": "Markham",
+        "locality": "Markham",
+        "website": "https://markhampubliclibrary.ca/locations/AG",
+        "directory": {
+          "file": "markham-directory-candidates.json",
+          "id": "AG",
+          "expectedProperties": {
+            "name": "Angus Glen Branch",
+            "address": "3990 Major Mackenzie Drive East",
+            "website": "https://markhampubliclibrary.ca/locations/AG"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://markham.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.33652219999999,
+          43.8947178
+        ]
+      },
+      {
+        "id": "lib-markham-cl",
+        "name": "Cornell Branch",
+        "address": "3201 Bur Oak Avenue",
+        "city": "Markham",
+        "locality": "Markham",
+        "website": "https://markhampubliclibrary.ca/locations/CL",
+        "directory": {
+          "file": "markham-directory-candidates.json",
+          "id": "CL",
+          "expectedProperties": {
+            "name": "Cornell Branch",
+            "address": "3201 Bur Oak Avenue",
+            "website": "https://markhampubliclibrary.ca/locations/CL"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://markham.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.22996080000001,
+          43.8849972
+        ]
+      },
+      {
+        "id": "lib-markham-mv",
+        "name": "Markham Village Branch",
+        "address": "6031 Highway 7",
+        "city": "Markham",
+        "locality": "Markham",
+        "website": "https://markhampubliclibrary.ca/locations/MV",
+        "directory": {
+          "file": "markham-directory-candidates.json",
+          "id": "MV",
+          "expectedProperties": {
+            "name": "Markham Village Branch",
+            "address": "6031 Highway 7",
+            "website": "https://markhampubliclibrary.ca/locations/MV"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://markham.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.25847479999999,
+          43.8732112
+        ]
+      },
+      {
+        "id": "lib-markham-mm",
+        "name": "Milliken Mills Branch",
+        "address": "7600 Kennedy Road, Unit 1",
+        "city": "Markham",
+        "locality": "Markham",
+        "website": "https://markhampubliclibrary.ca/locations/MM",
+        "directory": {
+          "file": "markham-directory-candidates.json",
+          "id": "MM",
+          "expectedProperties": {
+            "name": "Milliken Mills Branch",
+            "address": "7600 Kennedy Road, Unit 1",
+            "website": "https://markhampubliclibrary.ca/locations/MM"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://markham.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.30500649999999,
+          43.8402283
+        ]
+      },
+      {
+        "id": "lib-markham-tc",
+        "name": "Thornhill Community Centre Branch",
+        "address": "7755 Bayview Avenue",
+        "city": "Markham",
+        "locality": "Thornhill",
+        "website": "https://markhampubliclibrary.ca/locations/TC",
+        "directory": {
+          "file": "markham-directory-candidates.json",
+          "id": "TC",
+          "expectedProperties": {
+            "name": "Thornhill Comm. Ctr. Branch",
+            "address": "7755 Bayview Avenue",
+            "website": "https://markhampubliclibrary.ca/locations/TC"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://markham.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.39987339999999,
+          43.8200327
+        ]
+      },
+      {
+        "id": "lib-markham-tv",
+        "name": "Thornhill Village Branch",
+        "address": "10 Colborne Street",
+        "city": "Markham",
+        "locality": "Thornhill",
+        "website": "https://markhampubliclibrary.ca/locations/TV",
+        "directory": {
+          "file": "markham-directory-candidates.json",
+          "id": "TV",
+          "expectedProperties": {
+            "name": "Thornhill Village Branch",
+            "address": "10 Colborne Street",
+            "website": "https://markhampubliclibrary.ca/locations/TV"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://markham.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.42345410000001,
+          43.815629
+        ]
+      },
+      {
+        "id": "lib-markham-ul",
+        "name": "Unionville Branch",
+        "address": "15 Library Lane",
+        "city": "Markham",
+        "locality": "Unionville",
+        "website": "https://markhampubliclibrary.ca/locations/UL",
+        "directory": {
+          "file": "markham-directory-candidates.json",
+          "id": "UL",
+          "expectedProperties": {
+            "name": "Unionville Branch",
+            "address": "15 Library Lane",
+            "website": "https://markhampubliclibrary.ca/locations/UL"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://markham.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.31056890000002,
+          43.8696741
+        ]
+      }
+    ]
+  },
+  {
+    "key": "richmond-hill",
+    "system": "Richmond Hill Public Library",
+    "area": "York",
+    "source": "https://www.rhpl.ca/hours-and-locations",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 4,
+    "expectedSourceRecords": 4,
+    "branches": [
+      {
+        "id": "lib-richmond-hill-l39861",
+        "name": "Central Branch",
+        "address": "1 Atkinson Street",
+        "city": "Richmond Hill",
+        "locality": "Richmond Hill",
+        "website": "https://www.rhpl.ca/hours-and-locations/central-branch",
+        "directory": {
+          "file": "richmond-hill-directory-candidates.json",
+          "id": "l39861",
+          "expectedProperties": {
+            "name": "Central Branch",
+            "address": "1 Atkinson Street",
+            "website": "https://www.rhpl.ca/hours-and-locations/central-branch"
+          }
+        },
+        "geocodeQuery": "Richmond Hill Public Library Central Branch, Richmond Hill, Ontario"
+      },
+      {
+        "id": "lib-richmond-hill-l41987",
+        "name": "Oak Ridges Branch",
+        "address": "34 Regatta Avenue",
+        "city": "Richmond Hill",
+        "locality": "Richmond Hill",
+        "website": "https://www.rhpl.ca/hours-and-locations/oak-ridges-branch",
+        "directory": {
+          "file": "richmond-hill-directory-candidates.json",
+          "id": "l41987",
+          "expectedProperties": {
+            "name": "Oak Ridges Branch",
+            "address": "34 Regatta Avenue",
+            "website": "https://www.rhpl.ca/hours-and-locations/oak-ridges-branch"
+          }
+        },
+        "geocodeQuery": "Oak Ridges Library, Richmond Hill, Ontario"
+      },
+      {
+        "id": "lib-richmond-hill-l41989",
+        "name": "Richmond Green Branch",
+        "address": "1 William F. Bell Parkway",
+        "city": "Richmond Hill",
+        "locality": "Richmond Hill",
+        "website": "https://www.rhpl.ca/hours-and-locations/richmond-green-branch",
+        "directory": {
+          "file": "richmond-hill-directory-candidates.json",
+          "id": "l41989",
+          "expectedProperties": {
+            "name": "Richmond Green Branch",
+            "address": "1 William F. Bell Parkway",
+            "website": "https://www.rhpl.ca/hours-and-locations/richmond-green-branch"
+          }
+        }
+      },
+      {
+        "id": "lib-richmond-hill-l41357",
+        "name": "Richvale Branch",
+        "address": "40 Pearson Avenue",
+        "city": "Richmond Hill",
+        "locality": "Richmond Hill",
+        "website": "https://www.rhpl.ca/hours-and-locations/richvale-branch",
+        "directory": {
+          "file": "richmond-hill-directory-candidates.json",
+          "id": "l41357",
+          "expectedProperties": {
+            "name": "Richvale Branch",
+            "address": "40 Pearson Avenue",
+            "website": "https://www.rhpl.ca/hours-and-locations/richvale-branch"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "aurora",
+    "system": "Aurora Public Library",
+    "area": "York",
+    "source": "https://aurora.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 1,
+    "expectedSourceRecords": 2,
+    "branches": [
+      {
+        "id": "lib-aurora-aurora",
+        "name": "Aurora Public Library",
+        "address": "15145 Yonge Street",
+        "city": "Aurora",
+        "locality": "Aurora",
+        "website": "https://aurorapl.ca/locations/AURORA",
+        "directory": {
+          "file": "aurora-directory-candidates.json",
+          "id": "AURORA",
+          "expectedProperties": {
+            "name": "Aurora Public Library",
+            "address": "15145 Yonge Street",
+            "website": "https://aurorapl.ca/locations/AURORA"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://aurora.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.4666091,
+          43.9971682
+        ]
+      }
+    ]
+  },
+  {
+    "key": "newmarket",
+    "system": "Newmarket Public Library",
+    "area": "York",
+    "source": "https://www.newmarketpl.ca/",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 1,
+    "expectedSourceRecords": 1,
+    "branches": [
+      {
+        "id": "lib-newmarket-newmarket-public-library",
+        "name": "Newmarket Public Library",
+        "address": "438 Park Ave.",
+        "city": "Newmarket",
+        "locality": "Newmarket",
+        "website": "https://www.newmarketpl.ca/",
+        "directory": {
+          "file": "newmarket-directory-candidates.json",
+          "id": "newmarket-public-library",
+          "expectedProperties": {
+            "name": "Newmarket Public Library",
+            "address": "438 Park Ave.",
+            "website": "https://www.newmarketpl.ca/"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "king",
+    "system": "King Township Public Library",
+    "area": "York",
+    "source": "https://www.kinglibrary.ca/using-library/branch-locations",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 3,
+    "expectedSourceRecords": 4,
+    "branches": [
+      {
+        "id": "lib-king-king-city",
+        "name": "King City Library",
+        "address": "1970 King Rd.",
+        "city": "King",
+        "locality": "King City",
+        "website": "https://www.kinglibrary.ca/using-library/branch-locations",
+        "directory": {
+          "file": "king-directory-candidates.json",
+          "id": "king-city",
+          "expectedProperties": {
+            "name": "King City",
+            "address": "1970 King Rd.",
+            "website": "https://www.kinglibrary.ca/using-library/branch-locations"
+          }
+        }
+      },
+      {
+        "id": "lib-king-nobleton",
+        "name": "Nobleton Library",
+        "address": "8 Sheardown Dr.",
+        "city": "King",
+        "locality": "Nobleton",
+        "website": "https://www.kinglibrary.ca/using-library/branch-locations",
+        "directory": {
+          "file": "king-directory-candidates.json",
+          "id": "nobleton",
+          "expectedProperties": {
+            "name": "Nobleton",
+            "address": "8 Sheardown Dr.",
+            "website": "https://www.kinglibrary.ca/using-library/branch-locations"
+          }
+        }
+      },
+      {
+        "id": "lib-king-schomberg",
+        "name": "Schomberg Library",
+        "address": "77 Main St.",
+        "city": "King",
+        "locality": "Schomberg",
+        "website": "https://www.kinglibrary.ca/using-library/branch-locations",
+        "directory": {
+          "file": "king-directory-candidates.json",
+          "id": "schomberg",
+          "expectedProperties": {
+            "name": "Schomberg",
+            "address": "77 Main St.",
+            "website": "https://www.kinglibrary.ca/using-library/branch-locations"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "georgina",
+    "system": "Georgina Public Library",
+    "area": "York",
+    "source": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 4,
+    "expectedSourceRecords": 4,
+    "branches": [
+      {
+        "id": "lib-georgina-discovery-branch",
+        "name": "Discovery Branch",
+        "address": "261 Garrett Styles Drive",
+        "city": "Georgina",
+        "locality": "Keswick",
+        "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_1",
+        "directory": {
+          "file": "georgina-directory-candidates.json",
+          "id": "discovery-branch",
+          "expectedProperties": {
+            "name": "Discovery Branch",
+            "address": "261 Garrett Styles Drive",
+            "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_1"
+          }
+        },
+        "locationNote": "Located in the Multi-Use Recreation Complex (MURC).",
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.4436705,
+          44.2083495
+        ]
+      },
+      {
+        "id": "lib-georgina-keswick-branch",
+        "name": "Keswick Branch",
+        "address": "90 Wexford Drive",
+        "city": "Georgina",
+        "locality": "Keswick",
+        "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_2",
+        "directory": {
+          "file": "georgina-directory-candidates.json",
+          "id": "keswick-branch",
+          "expectedProperties": {
+            "name": "Keswick Branch",
+            "address": "90 Wexford Drive",
+            "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_2"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.4512528,
+          44.2416327
+        ]
+      },
+      {
+        "id": "lib-georgina-pefferlaw-branch",
+        "name": "Pefferlaw Branch",
+        "address": "76 Pete's Lane",
+        "city": "Georgina",
+        "locality": "Pefferlaw",
+        "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_3",
+        "directory": {
+          "file": "georgina-directory-candidates.json",
+          "id": "pefferlaw-branch",
+          "expectedProperties": {
+            "name": "Pefferlaw Branch",
+            "address": "76 Pete's Lane",
+            "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_3"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.194147,
+          44.3093992
+        ]
+      },
+      {
+        "id": "lib-georgina-peter-gzowski-sutton-branch",
+        "name": "Peter Gzowski (Sutton) Branch",
+        "address": "5279 Black River Road",
+        "city": "Georgina",
+        "locality": "Sutton",
+        "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_4",
+        "directory": {
+          "file": "georgina-directory-candidates.json",
+          "id": "peter-gzowski-sutton-branch",
+          "expectedProperties": {
+            "name": "Peter Gzowski (Sutton) Branch",
+            "address": "5279 Black River Road",
+            "website": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/#collapse_e9952073-6cef-4576-9c0b-8d3508d8c332_4"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://www.georginalibrary.ca/about-your-library/about-us/hours-and-locations/",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.3676877,
+          44.3089759
+        ]
+      }
+    ]
+  },
+  {
+    "key": "east-gwillimbury",
+    "system": "East Gwillimbury Public Library",
+    "area": "York",
+    "source": "https://www.egpl.ca/about-your-library/hours-location",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 3,
+    "expectedSourceRecords": 4,
+    "branches": [
+      {
+        "id": "lib-east-gwillimbury-holland-landing-branch",
+        "name": "Holland Landing Branch",
+        "address": "19513 Yonge Street",
+        "city": "East Gwillimbury",
+        "locality": "Holland Landing",
+        "website": "https://www.egpl.ca/about-your-library/hours-location",
+        "directory": {
+          "file": "east-gwillimbury-directory-candidates.json",
+          "id": "holland-landing-branch",
+          "expectedProperties": {
+            "name": "Holland Landing Branch",
+            "address": "19513 Yonge Street",
+            "website": "https://www.egpl.ca/about-your-library/hours-location"
+          }
+        }
+      },
+      {
+        "id": "lib-east-gwillimbury-mount-albert-branch",
+        "name": "Mount Albert Branch",
+        "address": "19300 Centre Street",
+        "city": "East Gwillimbury",
+        "locality": "Mount Albert",
+        "website": "https://www.egpl.ca/about-your-library/hours-location",
+        "directory": {
+          "file": "east-gwillimbury-directory-candidates.json",
+          "id": "mount-albert-branch",
+          "expectedProperties": {
+            "name": "Mount Albert Branch",
+            "address": "19300 Centre Street",
+            "website": "https://www.egpl.ca/about-your-library/hours-location"
+          }
+        }
+      },
+      {
+        "id": "lib-east-gwillimbury-queensville-branch",
+        "name": "Queensville Branch",
+        "address": "160 Jim Mortson Drive",
+        "city": "East Gwillimbury",
+        "locality": "Queensville",
+        "website": "https://www.egpl.ca/about-your-library/hours-location",
+        "directory": {
+          "file": "east-gwillimbury-directory-candidates.json",
+          "id": "queensville-branch",
+          "expectedProperties": {
+            "name": "Queensville Branch",
+            "address": "160 Jim Mortson Drive",
+            "website": "https://www.egpl.ca/about-your-library/hours-location"
+          }
+        },
+        "locationNote": "Inside the Health and Active Living Plaza. The pin follows the building address in the library’s published directions.",
+        "geocodeQuery": "East Gwillimbury Health and Active Living Plaza, Queensville, Ontario",
+        "point": {
+          "file": "queensville-published-directions.geojson",
+          "id": "queensville",
+          "expectedProperties": {
+            "name": "Queensville Branch",
+            "address": "160 Jim Mortson Drive",
+            "municipality": "East Gwillimbury",
+            "facility": "Health and Active Living Plaza"
+          }
+        },
+        "coordinateSource": "https://maps.app.goo.gl/EogCN1mofwpNkqGS7",
+        "coordinatePrecision": "address",
+        "expectedCoordinates": [
+          -79.4518022,
+          44.1279288
+        ]
+      }
+    ]
+  },
+  {
+    "key": "whitchurch-stouffville",
+    "system": "Stouffville Library",
+    "area": "York",
+    "source": "https://wsplibrary.ca/hours-and-information/",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 1,
+    "expectedSourceRecords": 1,
+    "branches": [
+      {
+        "id": "lib-whitchurch-stouffville-stouffville-library",
+        "name": "Stouffville Library",
+        "address": "2 Park Drive",
+        "city": "Whitchurch-Stouffville",
+        "locality": "Stouffville",
+        "website": "https://wsplibrary.ca/hours-and-information/",
+        "directory": {
+          "file": "whitchurch-stouffville-directory-candidates.json",
+          "id": "stouffville-library",
+          "expectedProperties": {
+            "name": "Stouffville Library",
+            "address": "2 Park Drive",
+            "website": "https://wsplibrary.ca/hours-and-information/"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "ajax",
+    "system": "Ajax Public Library",
+    "area": "Durham",
+    "source": "https://ajaxlibrary.ca/locations-hours",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 4,
+    "expectedSourceRecords": 5,
+    "branches": [
+      {
+        "id": "lib-ajax-main-branch",
+        "name": "Main Branch",
+        "address": "55 Harwood Ave. S.",
+        "city": "Ajax",
+        "locality": "Ajax",
+        "website": "https://ajaxlibrary.ca/locations-hours",
+        "directory": {
+          "file": "ajax-directory-candidates.json",
+          "id": "main-branch",
+          "expectedProperties": {
+            "name": "Main Branch",
+            "address": "55 Harwood Ave. S.",
+            "website": "https://ajaxlibrary.ca/locations-hours"
+          }
+        }
+      },
+      {
+        "id": "lib-ajax-audley-branch",
+        "name": "Audley Branch",
+        "address": "1955 Audley Rd. N.",
+        "city": "Ajax",
+        "locality": "Ajax",
+        "website": "https://ajaxlibrary.ca/locations-hours",
+        "directory": {
+          "file": "ajax-directory-candidates.json",
+          "id": "audley-branch",
+          "expectedProperties": {
+            "name": "Audley Branch",
+            "address": "1955 Audley Rd. N.",
+            "website": "https://ajaxlibrary.ca/locations-hours"
+          }
+        },
+        "locationNote": "Inside Audley Recreation Centre."
+      },
+      {
+        "id": "lib-ajax-mclean-branch-makerspace",
+        "name": "McLean Branch & Makerspace",
+        "address": "95 Magill Dr.",
+        "city": "Ajax",
+        "locality": "Ajax",
+        "website": "https://ajaxlibrary.ca/locations-hours",
+        "directory": {
+          "file": "ajax-directory-candidates.json",
+          "id": "mclean-branch-makerspace",
+          "expectedProperties": {
+            "name": "McLean Branch & Makerspace",
+            "address": "95 Magill Dr.",
+            "website": "https://ajaxlibrary.ca/locations-hours"
+          }
+        },
+        "locationNote": "Inside McLean Community Centre; includes the library makerspace."
+      },
+      {
+        "id": "lib-ajax-grandview-kids-express-branch",
+        "name": "Grandview Kids Express Branch",
+        "address": "1461 Harwood Ave. N.",
+        "city": "Ajax",
+        "locality": "Ajax",
+        "website": "https://ajaxlibrary.ca/locations-hours",
+        "directory": {
+          "file": "ajax-directory-candidates.json",
+          "id": "grandview-kids-express-branch",
+          "expectedProperties": {
+            "name": "Grandview Kids Express Branch",
+            "address": "1461 Harwood Ave. N.",
+            "website": "https://ajaxlibrary.ca/locations-hours"
+          }
+        },
+        "locationNote": "Inside the Grandview Kids Jerry Coughlan Building. Primarily self-service, with a limited browsing collection. Check the official library page or call before visiting."
+      }
+    ]
+  },
+  {
+    "key": "pickering",
+    "system": "Pickering Public Library",
+    "area": "Durham",
+    "source": "https://pickering.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 4,
+    "expectedSourceRecords": 5,
+    "branches": [
+      {
+        "id": "lib-pickering-3",
+        "name": "Central Library",
+        "address": "1 The Esplanade",
+        "city": "Pickering",
+        "locality": "Pickering",
+        "website": "https://pickeringlibrary.ca/locations/3",
+        "directory": {
+          "file": "pickering-directory-candidates.json",
+          "id": "3",
+          "expectedProperties": {
+            "name": "Central Library",
+            "address": "1 The Esplanade",
+            "website": "https://pickeringlibrary.ca/locations/3"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://pickering.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.08312599199601,
+          43.83753781232074
+        ]
+      },
+      {
+        "id": "lib-pickering-4",
+        "name": "George Ashe Library",
+        "address": "470 Kingston Road",
+        "city": "Pickering",
+        "locality": "Pickering",
+        "website": "https://pickeringlibrary.ca/locations/4",
+        "directory": {
+          "file": "pickering-directory-candidates.json",
+          "id": "4",
+          "expectedProperties": {
+            "name": "George Ashe Library",
+            "address": "470 Kingston Road",
+            "website": "https://pickeringlibrary.ca/locations/4"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://pickering.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.12495351530951,
+          43.81239152244958
+        ]
+      },
+      {
+        "id": "lib-pickering-5",
+        "name": "Claremont Library",
+        "address": "4941 Old Brock Road",
+        "city": "Pickering",
+        "locality": "Claremont",
+        "website": "https://pickeringlibrary.ca/locations/5",
+        "directory": {
+          "file": "pickering-directory-candidates.json",
+          "id": "5",
+          "expectedProperties": {
+            "name": "Claremont Library",
+            "address": "4941 Old Brock Road",
+            "website": "https://pickeringlibrary.ca/locations/5"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://pickering.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.12902366508177,
+          43.970204180659685
+        ]
+      },
+      {
+        "id": "lib-pickering-8",
+        "name": "Greenwood Heritage Library",
+        "address": "2365 Concession Road 6",
+        "city": "Pickering",
+        "locality": "Pickering",
+        "website": "https://pickeringlibrary.ca/locations/8",
+        "directory": {
+          "file": "pickering-directory-candidates.json",
+          "id": "8",
+          "expectedProperties": {
+            "name": "Greenwood Heritage Library",
+            "address": "2365 Concession Road 6",
+            "website": "https://pickeringlibrary.ca/locations/8"
+          }
+        },
+        "locationNote": "Inside Dorsay Community Centre; includes self-checkout and holds lockers. Check the official library page for access and hours.",
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://pickering.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -79.0748449,
+          43.9257841
+        ]
+      }
+    ]
+  },
+  {
+    "key": "whitby",
+    "system": "Whitby Public Library",
+    "area": "Durham",
+    "source": "https://whitbylibrary.ca/hours",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 3,
+    "expectedSourceRecords": 3,
+    "branches": [
+      {
+        "id": "lib-whitby-central-library",
+        "name": "Central Library",
+        "address": "405 Dundas Street West",
+        "city": "Whitby",
+        "locality": "Whitby",
+        "website": "https://whitbylibrary.ca/hours",
+        "directory": {
+          "file": "whitby-directory-candidates.json",
+          "id": "central-library",
+          "expectedProperties": {
+            "name": "Central Library",
+            "address": "405 Dundas Street West",
+            "website": "https://whitbylibrary.ca/hours"
+          }
+        }
+      },
+      {
+        "id": "lib-whitby-brooklin-branch",
+        "name": "Brooklin Branch",
+        "address": "8 Vipond Road",
+        "city": "Whitby",
+        "locality": "Brooklin",
+        "website": "https://whitbylibrary.ca/hours",
+        "directory": {
+          "file": "whitby-directory-candidates.json",
+          "id": "brooklin-branch",
+          "expectedProperties": {
+            "name": "Brooklin Branch",
+            "address": "8 Vipond Road",
+            "website": "https://whitbylibrary.ca/hours"
+          }
+        }
+      },
+      {
+        "id": "lib-whitby-rossland-branch",
+        "name": "Rossland Branch",
+        "address": "701 Rossland Road East",
+        "city": "Whitby",
+        "locality": "Whitby",
+        "website": "https://whitbylibrary.ca/hours",
+        "directory": {
+          "file": "whitby-directory-candidates.json",
+          "id": "rossland-branch",
+          "expectedProperties": {
+            "name": "Rossland Branch",
+            "address": "701 Rossland Road East",
+            "website": "https://whitbylibrary.ca/hours"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "oshawa",
+    "system": "Oshawa Public Libraries",
+    "area": "Durham",
+    "source": "https://oshlib.bibliocommons.com/v2/locations",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 4,
+    "expectedSourceRecords": 5,
+    "branches": [
+      {
+        "id": "lib-oshawa-delpark",
+        "name": "Delpark Homes Centre Branch",
+        "address": "1661 Harmony Road N.",
+        "city": "Oshawa",
+        "locality": "Oshawa",
+        "website": "https://oshawalibrary.ca/locations/DELPARK",
+        "directory": {
+          "file": "oshawa-directory-candidates.json",
+          "id": "DELPARK",
+          "expectedProperties": {
+            "name": "Delpark Homes Centre Branch",
+            "address": "1661 Harmony Road N.",
+            "website": "https://oshawalibrary.ca/locations/DELPARK"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://oshlib.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -78.8511813,
+          43.9485111
+        ]
+      },
+      {
+        "id": "lib-oshawa-jess-hann",
+        "name": "Jess Hann Branch",
+        "address": "199 Wentworth Street W.",
+        "city": "Oshawa",
+        "locality": "Oshawa",
+        "website": "https://oshawalibrary.ca/locations/JESS_HANN",
+        "directory": {
+          "file": "oshawa-directory-candidates.json",
+          "id": "JESS_HANN",
+          "expectedProperties": {
+            "name": "Jess Hann Branch",
+            "address": "199 Wentworth Street W.",
+            "website": "https://oshawalibrary.ca/locations/JESS_HANN"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://oshlib.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -78.84994280000001,
+          43.8698517
+        ]
+      },
+      {
+        "id": "lib-oshawa-northview",
+        "name": "John Aker Northview Branch",
+        "address": "250 Beatrice Street E.",
+        "city": "Oshawa",
+        "locality": "Oshawa",
+        "website": "https://oshawalibrary.ca/locations/NORTHVIEW",
+        "directory": {
+          "file": "oshawa-directory-candidates.json",
+          "id": "NORTHVIEW",
+          "expectedProperties": {
+            "name": "John Aker Northview Branch",
+            "address": "250 Beatrice Street E.",
+            "website": "https://oshawalibrary.ca/locations/NORTHVIEW"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://oshlib.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -78.86776739999999,
+          43.930447
+        ]
+      },
+      {
+        "id": "lib-oshawa-mclaughlin",
+        "name": "McLaughlin Branch",
+        "address": "65 Debwewin Miikan",
+        "city": "Oshawa",
+        "locality": "Oshawa",
+        "website": "https://oshawalibrary.ca/locations/MCLAUGHLIN",
+        "directory": {
+          "file": "oshawa-directory-candidates.json",
+          "id": "MCLAUGHLIN",
+          "expectedProperties": {
+            "name": "McLaughlin Branch",
+            "address": "65 Debwewin Miikan (formerly Bagot Street)",
+            "website": "https://oshawalibrary.ca/locations/MCLAUGHLIN"
+          }
+        },
+        "coordinatesFromDirectory": true,
+        "coordinateSource": "https://oshlib.bibliocommons.com/v2/locations",
+        "coordinatePrecision": "mapped",
+        "expectedCoordinates": [
+          -78.8649812,
+          43.8947735
+        ]
+      }
+    ]
+  },
+  {
+    "key": "clarington",
+    "system": "Clarington Library, Museums & Archives",
+    "area": "Durham",
+    "source": "https://www.cplma.ca/about-us/locations-hours/",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 4,
+    "expectedSourceRecords": 4,
+    "branches": [
+      {
+        "id": "lib-clarington-bowmanville-library",
+        "name": "Bowmanville Library",
+        "address": "163 Church Street",
+        "city": "Clarington",
+        "locality": "Bowmanville",
+        "website": "https://www.cplma.ca/about-us/locations-hours/",
+        "directory": {
+          "file": "clarington-directory-candidates.json",
+          "id": "bowmanville-library",
+          "expectedProperties": {
+            "name": "Bowmanville Library",
+            "address": "163 Church Street",
+            "website": "https://www.cplma.ca/about-us/locations-hours/"
+          }
+        }
+      },
+      {
+        "id": "lib-clarington-courtice-library",
+        "name": "Courtice Library",
+        "address": "2950 Courtice Road",
+        "city": "Clarington",
+        "locality": "Courtice",
+        "website": "https://www.cplma.ca/about-us/locations-hours/",
+        "directory": {
+          "file": "clarington-directory-candidates.json",
+          "id": "courtice-library",
+          "expectedProperties": {
+            "name": "Courtice Library",
+            "address": "2950 Courtice Road",
+            "website": "https://www.cplma.ca/about-us/locations-hours/"
+          }
+        }
+      },
+      {
+        "id": "lib-clarington-newcastle-library",
+        "name": "Newcastle Library",
+        "address": "150 King Ave E.",
+        "city": "Clarington",
+        "locality": "Newcastle",
+        "website": "https://www.cplma.ca/about-us/locations-hours/",
+        "directory": {
+          "file": "clarington-directory-candidates.json",
+          "id": "newcastle-library",
+          "expectedProperties": {
+            "name": "Newcastle Library",
+            "address": "150 King Ave E.",
+            "website": "https://www.cplma.ca/about-us/locations-hours/"
+          }
+        }
+      },
+      {
+        "id": "lib-clarington-orono-library",
+        "name": "Orono Library",
+        "address": "127 Church Street",
+        "city": "Clarington",
+        "locality": "Orono",
+        "website": "https://www.cplma.ca/about-us/locations-hours/",
+        "directory": {
+          "file": "clarington-directory-candidates.json",
+          "id": "orono-library",
+          "expectedProperties": {
+            "name": "Orono Library",
+            "address": "127 Church Street",
+            "website": "https://www.cplma.ca/about-us/locations-hours/"
+          }
+        },
+        "geocodeQuery": "127 Church Street, Orono, Ontario"
+      }
+    ]
+  },
+  {
+    "key": "scugog",
+    "system": "Scugog Public Library",
+    "area": "Durham",
+    "source": "https://www.scugoglibrary.ca/about/hours-location/",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 1,
+    "expectedSourceRecords": 1,
+    "branches": [
+      {
+        "id": "lib-scugog-scugog-public-library",
+        "name": "Scugog Public Library",
+        "address": "231 Water Street",
+        "city": "Scugog",
+        "locality": "Port Perry",
+        "website": "https://www.scugoglibrary.ca/about/hours-location/",
+        "directory": {
+          "file": "scugog-directory-candidates.json",
+          "id": "scugog-public-library",
+          "expectedProperties": {
+            "name": "Scugog Public Library",
+            "address": "231 Water Street",
+            "website": "https://www.scugoglibrary.ca/about/hours-location/"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "uxbridge",
+    "system": "Uxbridge Public Library",
+    "area": "Durham",
+    "source": "https://uxlib.com/about-us/hours-and-locations/",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 2,
+    "expectedSourceRecords": 2,
+    "branches": [
+      {
+        "id": "lib-uxbridge-uxbridge-public-library",
+        "name": "Uxbridge Public Library",
+        "address": "9 Toronto Street South",
+        "city": "Uxbridge",
+        "locality": "Uxbridge",
+        "website": "https://uxlib.com/about-us/hours-and-locations/",
+        "directory": {
+          "file": "uxbridge-directory-candidates.json",
+          "id": "uxbridge-public-library",
+          "expectedProperties": {
+            "name": "Uxbridge Public Library",
+            "address": "9 Toronto Street South",
+            "website": "https://uxlib.com/about-us/hours-and-locations/"
+          }
+        }
+      },
+      {
+        "id": "lib-uxbridge-zephyr-public-library",
+        "name": "Zephyr Public Library",
+        "address": "13000 Durham Road 39",
+        "city": "Uxbridge",
+        "locality": "Zephyr",
+        "website": "https://uxlib.com/about-us/hours-and-locations/",
+        "directory": {
+          "file": "uxbridge-directory-candidates.json",
+          "id": "zephyr-public-library",
+          "expectedProperties": {
+            "name": "Zephyr Public Library",
+            "address": "13000 Durham Road 39",
+            "website": "https://uxlib.com/about-us/hours-and-locations/"
+          }
+        },
+        "geocodeQuery": "Zephyr Public Library, Zephyr, Ontario"
+      }
+    ]
+  },
+  {
+    "key": "brock",
+    "system": "Brock Township Public Library",
+    "area": "Durham",
+    "source": "https://brocklibraries.ca/hours-and-locations/",
+    "reviewedOn": "2026-12-30",
+    "expectedLocations": 3,
+    "expectedSourceRecords": 3,
+    "branches": [
+      {
+        "id": "lib-brock-beaverton-branch",
+        "name": "Beaverton Branch",
+        "address": "401 Simcoe Street",
+        "city": "Brock",
+        "locality": "Beaverton",
+        "website": "https://brocklibraries.ca/hours-and-locations/",
+        "directory": {
+          "file": "brock-directory-candidates.json",
+          "id": "beaverton-branch",
+          "expectedProperties": {
+            "name": "Beaverton Branch",
+            "address": "401 Simcoe Street",
+            "website": "https://brocklibraries.ca/hours-and-locations/"
+          }
+        }
+      },
+      {
+        "id": "lib-brock-timothy-findley-memorial-branch-cannington",
+        "name": "Timothy Findley Memorial Branch (Cannington)",
+        "address": "38 Laidlaw Street South",
+        "city": "Brock",
+        "locality": "Cannington",
+        "website": "https://brocklibraries.ca/hours-and-locations/",
+        "directory": {
+          "file": "brock-directory-candidates.json",
+          "id": "timothy-findley-memorial-branch-cannington",
+          "expectedProperties": {
+            "name": "Timothy Findley Memorial Branch (Cannington)",
+            "address": "38 Laidlaw Street South",
+            "website": "https://brocklibraries.ca/hours-and-locations/"
+          }
+        }
+      },
+      {
+        "id": "lib-brock-sunderland-branch",
+        "name": "Sunderland Branch",
+        "address": "41 Albert Street South",
+        "city": "Brock",
+        "locality": "Sunderland",
+        "website": "https://brocklibraries.ca/hours-and-locations/",
+        "directory": {
+          "file": "brock-directory-candidates.json",
+          "id": "sunderland-branch",
+          "expectedProperties": {
+            "name": "Sunderland Branch",
+            "address": "41 Albert Street South",
+            "website": "https://brocklibraries.ca/hours-and-locations/"
+          }
+        }
+      }
+    ]
+  }
+]

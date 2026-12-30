@@ -1,0 +1,21 @@
+{
+  "key": "uxbridge",
+  "source": "https://uxlib.com/about-us/hours-and-locations/",
+  "fetchedOn": "2026-12-30",
+  "records": [
+    {
+      "name": "Uxbridge Public Library",
+      "address": "9 Toronto Street South",
+      "locality": "Uxbridge",
+      "website": "https://uxlib.com/about-us/hours-and-locations/",
+      "id": "uxbridge-public-library"
+    },
+    {
+      "name": "Zephyr Public Library",
+      "address": "13000 Durham Road 39",
+      "locality": "Zephyr",
+      "website": "https://uxlib.com/about-us/hours-and-locations/",
+      "id": "zephyr-public-library"
+    }
+  ]
+}
